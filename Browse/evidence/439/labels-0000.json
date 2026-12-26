@@ -1,0 +1,50 @@
+[
+  {
+    "serial": 1,
+    "public_handle": "vHack_System",
+    "displayed_reference": "#90869",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 2,
+    "public_handle": "Maxxed",
+    "displayed_reference": "#116626",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 3,
+    "public_handle": "fishchunks",
+    "displayed_reference": "#126306",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 4,
+    "public_handle": "WiFiPunk",
+    "displayed_reference": "#129378",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 5,
+    "public_handle": "tankxsy",
+    "displayed_reference": "#129589",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 100,
+    "public_handle": "bossberg",
+    "displayed_reference": "#90857",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  }
+]

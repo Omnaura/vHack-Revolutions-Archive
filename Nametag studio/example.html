@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nametag example</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+ body {color:#e9eef4;background:#10151c;font:16px system-ui;display:grid;place-content:center;justify-items:center;min-height:85vh}
+ canvas {max-width:94vw} a {color:#7ce8ca}
+</style>
+<canvas id="name" aria-label="Example of a star nametag"></canvas>
+<a href="index.html">Open Nametag studio</a>
+<script src="measurements.js"></script>
+<script src="nametags.js"></script>
+<script>
+Nametags.ready.then(() => {
+  const canvas = document.getElementById('name');
+  const tag = Nametags.layout({
+    text: 'Your name',
+    effect: 'star',
+    color: '#f5f8fe',
+    font: 'Unispace',
+    layer: 'behind'
+  });
+  function paint(time) {
+    tag.render(canvas, time, 2);
+    requestAnimationFrame(paint);
+  }
+  requestAnimationFrame(paint);
+});
+</script>
+</html>

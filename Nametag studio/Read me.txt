@@ -1,0 +1,155 @@
+NAMETAG STUDIO
+vHack Revolutions community archive    /    25 December 2026
+
+Getting started
+
+Open index.html in a recent Chrome or Edge browser. Everything runs locally.
+Keep all the files together after extraction. No installation, recording or
+game login is required. The viewer starts on Stars.
+
+Choose an effect and type a name or line of text. You can change the font and
+colour, pause playback, use the time slider, or return to a representative
+moment with the circular arrow. The three squares change the preview backdrop.
+All downloads have transparent backgrounds, including the dark preview.
+
+The Typeface picker offers Normal, Unispace, Pixel, Roboto, Oxygen and
+OpenSans. Normal follows your system interface font. Roboto and Oxygen
+use the mono variants found in the Windows client. Five fonts travel
+with the studio in fonts.css. See Font notices.txt for credits and terms.
+System fonts are also available. Both export buttons use the selected face.
+
+Eight overlays can appear in front of the lettering, behind it, or alone.
+Turn on Effect only for a layer sized to your text. A longer name spreads
+particle positions out. Short names bring them closer together. The Matrix
+field repeats for long labels. The initial layer order is an estimate.
+The Spider position adapts to the right edge of the new name.
+
+Glitch, Typed, Wobble and Waves animate the lettering you enter. Waves lights
+up one letter at a time and gently brightens its neighbours. It opens in
+the blue measured from the second recording. Select Use recorded blue to
+restore it. Pure white lettering hides the highlight. Waves remembers its
+own colour while you switch between effects during a session.
+
+Exports
+
+Save frame makes a still PNG. Save animated PNG writes a lossless, transparent
+APNG with the .png extension. Open that file in a browser to check the motion.
+Some image viewers only show its first frame. The selected playback speed
+applies to the preview. The exported file keeps the measured timing.
+A larger export increases canvas resolution. It cannot add detail that the
+camera did not capture.
+
+The Transparent layers folder includes eight ready-to-use animated PNGs
+with no sample text. Each has a transparent background. At their original
+1x size, the intended text origin and vertical centre are given in pixels.
+The width is the reference text width before the transparent margins.
+
+File          Text origin X    Centre Y   Text width
+star.png                 40         104          266
+snow.png                 40         112          310
+matrix.png               80         138          316
+spider.png               24         118          225
+stripes.png              58          65          286
+blue.png                 40         111          328
+pink.png                 40         111          328
+purple.png               40         111          328
+
+For use in another project
+
+Open example.html for a working example. Load fonts.css before the scripts.
+Include measurements.js and nametags.js in that order and wait for
+Nametags.ready. Use the picker names for the font setting. The renderer draws
+to a standard browser canvas. It is independent of the studio interface.
+Nametags.effects lists the keys. They are star, snow, matrix, spider, glitch,
+stripes, typed, wobble, blue, pink, purple and waves. The catalogue numbers
+are matches by name. Spider is associated with SPIDERWEB. The three bubble
+previews are associated with BUBBLES.
+
+Nametags.layout accepts text, effect, font, color, layer and hideText.
+Layer options are auto, front and behind. Use hideText with an overlay and
+set layerWidth in pixels to fit an existing label. The returned object has
+width, height, duration and schedule. Times are in milliseconds. Call
+model.render(canvas, time, scale) to replace a standalone canvas or
+model.draw(context, time, scale) to draw at the current canvas origin.
+If you include export.js, await Nametags.animation(model, scale) for a PNG
+Blob. Font availability and shaping depend on the browser. Test unusual
+scripts with your chosen font. Per-letter Wobble can separate joined scripts.
+For Waves, use effect 'waves' and omit color for the recorded blue. The
+renderer draws the whole line as a mask and uses measured text advances to
+place the highlights. Ligatures and mixed writing directions can shift the
+boundaries. The wave follows the full width of your text, including spaces.
+
+How the recording was used
+
+The menu source was ScreenRecording_12-25-2026 09-04-10_1.mp4, HEVC, 1206 by 2622,
+with 1,215 frames. SHA-256 of the unmodified input follows.
+f431be323d903ec416716a970f8a1b6b0f12292b9e7e5016a2623572d8053d12
+
+The analysis used original presentation timestamps. The main intervals are
+0.00 to 4.32 seconds and 5.76 to 14.94 seconds. It followed the selected
+row border to remove small scroll changes. The studio uses measurements
+from those previews. It does not include the source recording, the chat bar,
+any login, or a live connection to the game.
+
+Waves used ScreenRecording_12-25-2026 10-25-07_1.mp4, HEVC, 1206 by 2622,
+with 344 frames. SHA-256 of the unmodified input follows.
+022813ab76ee4418283d4ccf50e4177555f8ea00f28ea9bbf51cd1d501285606
+
+The lower six-letter nametag showed two complete passes at 1.917 to 2.642
+and 4.242 to 4.968 seconds. The letters stay in place while the colour moves
+from left to right. The first pass took 725 ms, then the name rested for
+1,600 ms. The studio uses about 121 ms per character and the same pause for
+other lengths. Only the six-letter timing was observed.
+
+Measurements of 685 interior pixels across six letters gave a base blue
+near #329be9. The brightest letter moved about 44% of the way towards white
+and its immediate neighbours about 22%. The renderer applies those proportions
+to other colours. Only blue was measured. Neither recording is bundled here.
+
+The goal is to preserve the visible behaviour. Motion outside the recording,
+the game's randomisation rules, completely hidden details, exact opacity
+and the original font cannot be recovered with certainty. Recorded sections
+repeat and can jump at the boundary. A loop length can be the length of a
+usable excerpt. It does not necessarily represent a complete game cycle.
+
+Glitch compares each scan line with the resting text and measures its offset.
+Stripes uses the difference from a stationary row, adjusted for brightness.
+Typed uses measured prefix timings, about 139 ms per character, then holds.
+Wobble uses a measured median lift of 24 source pixels. The next character
+starts about 99 ms later. Schedules extend for longer input.
+
+Stars uses a clear four-point sample and template matching to follow the
+visible centres. Snow combines 456 unobstructed instances of the flake and
+matches it back to each frame. One missed position was interpolated between
+consistent neighbours. The three bubble templates use clear rings. Fitted
+vertical paths run only between observations for each track. Their speed,
+onset and positions were measured separately. There are 14 blue, 13 pink
+and 14 purple tracks. The spider comes from the region to the right of the
+sample name. Its transparency is estimated from an empty background and
+the thread and body colours.
+
+Matrix uses the green signal and nearby frames. Visible portions of a
+column are aligned at candidate vertical offsets. Where the old label
+blocked the trail, the renderer uses measurements from matched frames.
+Unsupported details can remain incomplete. Some faint edges are uncertain.
+
+Verification
+
+For Waves, the first pass supplied the step and colour estimates. After
+aligning the start of the second pass, the largest timing difference was
+21.4 ms or less. The three model colours were within 3 levels per channel
+of the second pass medians on an 8-bit RGB scale.
+
+measurements.json records timing, paths and sample counts. validation.json
+contains additional checks. The bubble test withheld the middle portion
+of each fitted track, refit the outer points, and compared the estimated
+centres with those held out. Median distances were 0.33, 0.45 and 0.38
+source pixels. These values measure consistency of detected positions.
+
+For Matrix, a mask shaped like the old label was placed over a visible
+section of the same moving field. On a normalized intensity scale, the
+root mean square error fell from 0.1201 for empty pixels to 0.0416 for
+reconstructed pixels. Of 11,723 samples brighter than 0.18, 10,365 were
+recovered above 0.12. There were 443 estimates above 0.12 on samples
+below 0.05. This check cannot establish the true values of pixels that
+were always hidden in the recording.

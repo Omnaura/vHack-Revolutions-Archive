@@ -1,0 +1,170 @@
+{
+  "id": 745,
+  "name": "FLASHLIGHT",
+  "rarity": "LEGENDARY",
+  "series": "SERIES FIVE",
+  "supply_limit": 50,
+  "image": "745.png",
+  "observed_at": "2026-12-25T03:03:36+10:00",
+  "header": {
+    "name": "FLASHLIGHT",
+    "selected_serial": 1,
+    "selected_handle": "xXxG4NJ4M4NNxXx",
+    "effect": "-5% vTC COSTS, +20% ON VOUCHER, +15% FROM vTC PACKAGES",
+    "minimum": "4.89M",
+    "maximum": "17.5M",
+    "source": "Windows accessibility labels"
+  },
+  "archive_effect": "-5% vTC COSTS, +20% ON VOUCHER, +15% FROM vTC PACKAGES",
+  "owners": [
+    {
+      "serial": 1,
+      "public_handle": "xXxG4NJ4M4NNxXx",
+      "displayed_reference": "#203340",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 2,
+      "public_handle": "Ihackxit",
+      "displayed_reference": "#203341",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 3,
+      "public_handle": "MADmann",
+      "displayed_reference": "#203342",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 4,
+      "public_handle": "YUKARI_SAN",
+      "displayed_reference": "#203343",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 5,
+      "public_handle": "Gizmo01",
+      "displayed_reference": "#203344",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 6,
+      "public_handle": "Dexty",
+      "displayed_reference": "#203345",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 7,
+      "public_handle": "_Kitsune_",
+      "displayed_reference": "#203346",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 8,
+      "public_handle": "b00tl00p",
+      "displayed_reference": "#203347",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 9,
+      "public_handle": "Emmanuel",
+      "displayed_reference": "#203348",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 10,
+      "public_handle": "__________",
+      "displayed_reference": "#203349",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 11,
+      "public_handle": "binxxx",
+      "displayed_reference": "#203350",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 12,
+      "public_handle": "Firebreach",
+      "displayed_reference": "#203351",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 13,
+      "public_handle": "SOUNDWAVE",
+      "displayed_reference": "#203352",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 14,
+      "public_handle": "Kazuto",
+      "displayed_reference": "#203353",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 15,
+      "public_handle": "Deltak",
+      "displayed_reference": "#203354",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 16,
+      "public_handle": "Triebchen",
+      "displayed_reference": "#203355",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 17,
+      "public_handle": "yassinessam",
+      "displayed_reference": "#203356",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 18,
+      "public_handle": "_Vinicius_",
+      "displayed_reference": "#203357",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    }
+  ],
+  "notes": [],
+  "history_pages": [],
+  "history_status": "not displayed",
+  "chart": "not collected",
+  "owners_status": "loaded rows only"
+}

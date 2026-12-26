@@ -1,0 +1,756 @@
+﻿id,name,rarity,series,supply_limit,effect,screen_effect,displayed_min,displayed_max,owner_observations,latest_rows,saved_screen,possible_row_limit,observed_at,owners_status,history_status,source
+1,TOP SUPPORTER,UNIQUE,SERIES ONE,1,VIP TIER 5,VIP TIER 5,2M,10M,1,1,True,False,2026-12-25T03:20:10+10:00,fits owner panel,not requested,Windows accessibility labels
+2,OG PLAYER,EPIC,SERIES ONE,500,VIP TIER 1,VIP TIER 1,290K,1.04M,500,500,True,False,2026-12-25T03:32:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+3,SOON TM,RARE,SERIES ONE,100,,,72.2K,258K,100,100,True,False,2026-12-25T03:46:05+10:00,end of loaded rows,not requested,Windows accessibility labels
+4,NUB,COMMON,SERIES ONE,1000,,,8.14K,29.1K,1000,1000,True,False,2026-12-25T04:09:18+10:00,end of loaded rows,not requested,Windows accessibility labels
+5,RIGGED,UNCOMMON,SERIES ONE,500,,,9.09K,32.5K,500,500,True,False,2026-12-25T03:55:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+6,LURKER,UNCOMMON,SERIES ONE,600,,,50.3K,180K,600,600,True,False,2026-12-25T03:53:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+7,GG,RARE,SERIES ONE,100,,,180K,644K,118,100,True,False,2026-12-25T03:43:04+10:00,end of loaded rows,not requested,Windows accessibility labels
+8,MINER,EPIC,SERIES ONE,50,'+1 NETCOIN / BLOCK,'+1 NETCOIN / BLOCK,493K,1.76M,50,50,True,False,2026-12-25T03:32:04+10:00,end of loaded rows,not requested,Windows accessibility labels
+9,THE HAMMER,RARE,SERIES ONE,100,,,107K,381K,100,100,True,False,2026-12-25T03:46:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+10,SPAM,COMMON,SERIES ONE,1000,,,4.55K,16.3K,1000,1000,True,False,2026-12-25T04:15:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+11,JACKPOT,RARE,SERIES ONE,100,'+50% ON 777 JACKPOT WINNINGS,'+50% ON 777 JACKPOT WINNINGS,446K,1.59M,100,100,True,False,2026-12-25T03:44:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+12,THE BANK,RARE,SERIES ONE,100,,,156K,557K,100,100,True,False,2026-12-25T03:46:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+13,ELITE,UNCOMMON,SERIES ONE,500,,,11.9K,42.3K,500,500,True,False,2026-12-25T03:50:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+14,I HACK THIS,UNCOMMON,SERIES ONE,500,,,5.17K,18.5K,500,500,True,False,2026-12-25T03:52:32+10:00,end of loaded rows,not requested,Windows accessibility labels
+15,DAILY,COMMON,SERIES ONE,1000,,,14.9K,53.3K,1000,1000,True,False,2026-12-25T04:01:46+10:00,end of loaded rows,not requested,Windows accessibility labels
+16,VOUCHER,EPIC,SERIES ONE,50,'+15% BONUS ON EVERY VOUCHER,'+15% BONUS ON EVERY VOUCHER,368K,1.31M,50,50,True,False,2026-12-25T03:35:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+17,ANNIVERSARY,EPIC,SERIES ONE,500,,,92.7K,331K,500,500,True,False,2026-12-25T03:20:53+10:00,end of loaded rows,not requested,Windows accessibility labels
+18,LOYALTY,EPIC,SERIES ONE,50,'+20% ON vUSD PURCHASES,'+20% ON vUSD PURCHASES,426K,1.52M,50,50,True,False,2026-12-25T03:29:29+10:00,end of loaded rows,not requested,Windows accessibility labels
+19,SNIPER,RARE,SERIES ONE,100,,,101K,362K,100,100,True,False,2026-12-25T03:45:58+10:00,end of loaded rows,not requested,Windows accessibility labels
+20,BOTNET,RARE,SERIES ONE,100,'+10% vTC REWARDS ON CHAPTERS,'+10% vTC REWARDS ON CHAPTERS,284K,1.01M,100,100,True,False,2026-12-25T03:37:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+21,AUTOPLAY,RARE,SERIES ONE,100,'+10% vTC REWARDS ON CHAPTERS,'+10% vTC REWARDS ON CHAPTERS,352K,1.26M,100,100,True,False,2026-12-25T03:36:46+10:00,end of loaded rows,not requested,Windows accessibility labels
+22,ANCIENT MYTHS,COMMON,SERIES ONE,1000,'+5 vUSD / DAY,'+5 vUSD / DAY,32.7K,117K,1000,1000,True,False,2026-12-25T03:57:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+23,MR.ROBOT,UNCOMMON,SERIES ONE,500,'+5% vTC ON BOTNET AUTOPLAY,'+5% vTC ON BOTNET AUTOPLAY,32.9K,117K,500,500,True,False,2026-12-25T03:54:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+24,JIGGLE JIGGLE,RARE,SERIES ONE,100,,,92.6K,331K,100,100,True,False,2026-12-25T03:44:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+25,ADDICTED,UNCOMMON,SERIES ONE,500,,,14.6K,52.1K,500,500,True,False,2026-12-25T03:47:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+26,TRILLIONAIRE,UNCOMMON,SERIES ONE,500,,,56.7K,202K,500,500,True,False,2026-12-25T03:56:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+27,CORRUPT,COMMON,SERIES ONE,1000,,,4.28K,15.3K,1000,1000,True,False,2026-12-25T04:01:24+10:00,end of loaded rows,not requested,Windows accessibility labels
+28,THE WALL,RARE,SERIES ONE,100,,,28.3K,101K,100,100,True,False,2026-12-25T03:46:28+10:00,end of loaded rows,not requested,Windows accessibility labels
+29,TR.TRANSFER,RARE,SERIES ONE,100,'+10% ON TR.TRANSFER,'+10% ON TR.TRANSFER,445K,1.59M,100,100,True,False,2026-12-25T03:46:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+30,CRACK IT,EPIC,SERIES ONE,50,'-30% BRUTEFORCE TIME,'-30% BRUTEFORCE TIME,537K,1.92M,50,50,True,False,2026-12-25T03:25:18+10:00,end of loaded rows,not requested,Windows accessibility labels
+31,CRACK IT,UNIQUE,SERIES ONE,1,'-40% BRUTEFORCE TIME,'-40% BRUTEFORCE TIME,2M,10M,1,1,True,False,2026-12-25T03:17:30+10:00,fits owner panel,not requested,Windows accessibility labels
+32,INCOGNITO,RARE,SERIES ONE,100,,,94.3K,337K,131,100,True,False,2026-12-25T03:43:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+33,SPYWARE,RARE,SERIES ONE,100,,,122K,437K,100,100,True,False,2026-12-25T03:46:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+34,MALWARE,RARE,SERIES ONE,100,,,85.8K,306K,100,100,True,False,2026-12-25T03:44:41+10:00,end of loaded rows,not requested,Windows accessibility labels
+35,SCAN,UNCOMMON,SERIES ONE,500,,,35.4K,127K,500,500,True,False,2026-12-25T03:55:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+36,DETECTED,UNCOMMON,SERIES ONE,500,,,7.45K,26.6K,500,500,True,False,2026-12-25T03:50:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+37,FOCUS,COMMON,SERIES ONE,1000,,,4.33K,15.5K,1000,1000,True,False,2026-12-25T04:04:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+38,AUCTION,UNIQUE,SERIES ONE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:33+10:00,fits owner panel,not requested,Windows accessibility labels
+39,GLITCH,EFFECT,SERIES ONE,100,,,1.02M,3.65M,100,100,True,False,2026-12-25T03:15:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+40,STRIPES,EFFECT,SERIES ONE,50,,,1.27M,4.52M,50,50,True,False,2026-12-25T03:16:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+41,BUBBLES,EFFECT,SERIES ONE,50,,,541K,1.93M,50,50,True,False,2026-12-25T03:15:46+10:00,end of loaded rows,not requested,Windows accessibility labels
+42,TYPED,EFFECT,SERIES ONE,50,,,864K,3.09M,50,50,True,False,2026-12-25T03:16:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+43,WAVES,EFFECT,SERIES ONE,50,,,1.24M,4.43M,50,50,True,False,2026-12-25T03:16:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+44,CASHBACK,EPIC,SERIES ONE,50,'+15% CASHBACK,'+15% CASHBACK,499K,1.78M,50,50,True,False,2026-12-25T03:25:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+45,CASHBACK,UNIQUE,SERIES ONE,1,'+20% CASHBACK,'+20% CASHBACK,2.1M,7.5M,1,1,True,False,2026-12-25T03:17:10+10:00,fits owner panel,not requested,Windows accessibility labels
+46,IRONSOURCE,RARE,SERIES ONE,100,'+20% vUSD ON VIDEOS AND OFFERS,'+20% vUSD ON VIDEOS AND OFFERS,158K,566K,100,100,True,False,2026-12-25T03:44:24+10:00,end of loaded rows,not requested,Windows accessibility labels
+47,BONUS,UNCOMMON,SERIES ONE,500,'+20% 'DAILY' COMMAND BONUS,'+20% 'DAILY' COMMAND BONUS,64.4K,230K,500,500,True,False,2026-12-25T03:48:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+48,VIP,EPIC,SERIES ONE,50,VIP TIER 2,VIP TIER 2,486K,1.74M,50,50,True,False,2026-12-25T03:35:00+10:00,end of loaded rows,not requested,Windows accessibility labels
+49,PEPPER,RARE,SERIES ONE,100,,,386K,1.38M,100,100,True,False,2026-12-25T03:45:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+50,BINARY,EPIC,SERIES ONE,50,VIP TIER 4,VIP TIER 4,1.29M,4.62M,50,50,True,False,2026-12-25T03:24:46+10:00,end of loaded rows,not requested,Windows accessibility labels
+51,FORTUNE,EPIC,SERIES TWO,50,SUPER JACKPOT CHANCE X3 (WHEEL),SUPER JACKPOT CHANCE X3 (WHEEL),385K,1.38M,50,50,True,False,2026-12-25T03:26:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+52,TRACER,UNCOMMON,SERIES TWO,500,,,11.4K,40.8K,500,500,True,False,2026-12-25T03:56:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+53,SURVEILLANCE,UNCOMMON,SERIES TWO,500,,,8.35K,29.8K,500,500,True,False,2026-12-25T03:56:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+54,ESSENCES,RARE,SERIES TWO,100,'+5 SPINS / DAY,'+5 SPINS / DAY,425K,1.52M,118,100,True,False,2026-12-25T03:40:20+10:00,end of loaded rows,not requested,Windows accessibility labels
+55,SALTY,RARE,SERIES TWO,100,,,50.1K,179K,100,100,True,False,2026-12-25T03:45:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+56,OVERCLOCKER,UNIQUE,SERIES TWO,1,Whitelist spot,Whitelist spot,2M,10M,1,1,True,False,2026-12-25T03:19:11+10:00,fits owner panel,not requested,Windows accessibility labels
+57,MINER,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:52+10:00,fits owner panel,not requested,Windows accessibility labels
+58,HALLOWEEN,EPIC,SERIES TWO,50,1 CANDY EVERY DAY,1 CANDY EVERY DAY,828K,2.96M,50,50,True,False,2026-12-25T03:27:39+10:00,end of loaded rows,not requested,Windows accessibility labels
+59,KEBAB,RARE,SERIES TWO,100,,,58.8K,210K,100,100,True,False,2026-12-25T03:44:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+60,TERMINAL,RARE,SERIES TWO,100,,,55.2K,197K,100,100,True,False,2026-12-25T03:46:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+61,PHISHING,UNCOMMON,SERIES TWO,500,,,10.9K,38.9K,500,500,True,False,2026-12-25T03:54:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+62,SPOTLIGHT,UNCOMMON,SERIES TWO,500,,,29.3K,105K,500,500,True,False,2026-12-25T03:56:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+63,CLOVER,EPIC,SERIES TWO,50,ALL WHEEL WINNINGS +15%,ALL WHEEL WINNINGS +15%,437K,1.56M,50,50,True,False,2026-12-25T03:25:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+64,TEDDY,UNIQUE,SERIES TWO,1,X-NET,X-NET,2M,10M,1,1,True,False,2026-12-25T03:20:01+10:00,fits owner panel,not requested,Windows accessibility labels
+65,S-SPECIALIST,EPIC,SERIES TWO,50,'+15% ON SOFTWARE UPGRADES,'+15% ON SOFTWARE UPGRADES,2.78M,9.94M,50,50,True,False,2026-12-25T03:33:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+66,CHOCOLATE,RARE,SERIES TWO,100,'-1 SECOND ON MINER,'-1 SECOND ON MINER,221K,788K,100,100,True,False,2026-12-25T03:37:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+67,XMAS 2022,EPIC,SERIES TWO,228,VIP TIER 1,VIP TIER 1,211K,755K,228,228,True,False,2026-12-25T03:35:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+68,B-SPECIALIST,EPIC,SERIES TWO,50,'-15% vTC PRICE ON UPGRADES,'-15% vTC PRICE ON UPGRADES,1.8M,6.44M,50,50,True,False,2026-12-25T03:24:42+10:00,end of loaded rows,not requested,Windows accessibility labels
+69,PRESTIGE 1000,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:26+10:00,fits owner panel,not requested,Windows accessibility labels
+70,WOBBLE,EFFECT,SERIES TWO,50,,,1.36M,4.84M,50,50,True,False,2026-12-25T03:16:15+10:00,end of loaded rows,not requested,Windows accessibility labels
+71,SNOW,EFFECT,SERIES TWO,50,,,1.36M,4.85M,50,50,True,False,2026-12-25T03:15:57+10:00,end of loaded rows,not requested,Windows accessibility labels
+72,NUB,UNIQUE,SERIES TWO,1,,,7.88M,28.1M,1,1,True,False,2026-12-25T03:19:08+10:00,fits owner panel,not requested,Windows accessibility labels
+73,SPOTLIGHT,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:56+10:00,fits owner panel,not requested,Windows accessibility labels
+74,CORRUPT,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:28+10:00,fits owner panel,not requested,Windows accessibility labels
+75,vNFT PACK #1,EPIC,SERIES TWO,565,,,208K,742K,17,17,True,False,2026-12-25T03:35:04+10:00,no movement confirmed,not requested,Windows accessibility labels
+76,BUG,COMMON,SERIES TWO,1000,,,9.07K,32.4K,1000,1000,True,False,2026-12-25T04:00:15+10:00,end of loaded rows,not requested,Windows accessibility labels
+77,FIREWORKS,UNCOMMON,SERIES TWO,500,,,15.7K,56.1K,500,500,True,False,2026-12-25T03:51:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+78,DAILY,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:34+10:00,fits owner panel,not requested,Windows accessibility labels
+79,FOCUS,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:02+10:00,fits owner panel,not requested,Windows accessibility labels
+80,TRILLIONAIRE,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:12+10:00,fits owner panel,not requested,Windows accessibility labels
+81,TRACER,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:11+10:00,fits owner panel,not requested,Windows accessibility labels
+82,SPAM,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:53+10:00,fits owner panel,not requested,Windows accessibility labels
+83,PHISHING,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:22+10:00,fits owner panel,not requested,Windows accessibility labels
+84,MR.ROBOT,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:04+10:00,fits owner panel,not requested,Windows accessibility labels
+85,FRAGMENTS,RARE,SERIES TWO,100,FRAGMENTS DROP CHANCE X2,FRAGMENTS DROP CHANCE X2,195K,695K,100,100,True,False,2026-12-25T03:38:04+10:00,end of loaded rows,not requested,Windows accessibility labels
+86,SAFE CRACKER,EPIC,SERIES TWO,50,'+30% ON SAFE CRACKER EARNINGS,'+30% ON SAFE CRACKER EARNINGS,1.2M,4.29M,50,50,True,False,2026-12-25T03:33:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+87,FIREWORKS,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:57+10:00,fits owner panel,not requested,Windows accessibility labels
+88,ELITE,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:49+10:00,fits owner panel,not requested,Windows accessibility labels
+89,CRYING,UNCOMMON,SERIES TWO,500,,,27K,96.3K,500,500,True,False,2026-12-25T03:49:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+90,BUG,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:50+10:00,fits owner panel,not requested,Windows accessibility labels
+91,FRAGMENTS,UNCOMMON,SERIES TWO,500,FRAGMENTS DROP CHANCE X1.5,FRAGMENTS DROP CHANCE X1.5,79.7K,285K,500,500,True,False,2026-12-25T03:51:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+92,LOVE,UNCOMMON,SERIES TWO,500,,,16.6K,59.4K,500,500,True,False,2026-12-25T03:53:22+10:00,end of loaded rows,not requested,Windows accessibility labels
+93,REROLL,EPIC,SERIES TWO,50,1 FREE REROLL / DAY,1 FREE REROLL / DAY,300K,875K,50,50,True,False,2026-12-25T03:33:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+94,BALLOON,RARE,SERIES TWO,100,,,76K,271K,100,100,True,False,2026-12-25T03:36:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+95,HIGH FIVE,RARE,SERIES TWO,100,'+5 FRAGMENTS / DAY,'+5 FRAGMENTS / DAY,346K,1.24M,118,100,True,False,2026-12-25T03:43:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+96,WHITELIST,EPIC,SERIES TWO,15,,,,,0,0,False,False,,,,Catalogue
+97,AALAZAAR,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:25+10:00,fits owner panel,not requested,Windows accessibility labels
+98,JACKPOT,UNIQUE,SERIES TWO,1,'+75% ON 777 JACKPOT WINNINGS,'+75% ON 777 JACKPOT WINNINGS,2M,10M,1,1,True,False,2026-12-25T03:18:34+10:00,fits owner panel,not requested,Windows accessibility labels
+99,FIRE,COMMON,SERIES TWO,1000,,,12.2K,43.5K,1000,1000,True,False,2026-12-25T04:03:51+10:00,end of loaded rows,not requested,Windows accessibility labels
+100,AV LOVER,COMMON,SERIES TWO,1000,,,10.7K,38.3K,1000,1000,True,False,2026-12-25T03:58:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+101,KEY,UNCOMMON,SERIES TWO,500,,,12.6K,45K,500,500,True,False,2026-12-25T03:52:56+10:00,end of loaded rows,not requested,Windows accessibility labels
+102,CRACKER,RARE,SERIES TWO,100,,,114K,408K,118,100,True,False,2026-12-25T03:40:10+10:00,end of loaded rows,not requested,Windows accessibility labels
+103,RUN,RARE,SERIES TWO,100,'-1 SECOND ON MINER,'-1 SECOND ON MINER,514K,1.84M,100,100,True,False,2026-12-25T03:45:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+104,BADGE,RARE,SERIES TWO,250,UPLOAD A REGULAR BADGE,UPLOAD A REGULAR BADGE,1.4M,4.99M,250,250,True,False,2026-12-25T03:36:53+10:00,end of loaded rows,not requested,Windows accessibility labels
+105,A. BADGE,EPIC,SERIES TWO,100,UPLOAD AN ANIMATED BADGE,UPLOAD AN ANIMATED BADGE,4.2M,15M,100,100,True,False,2026-12-25T03:20:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+106,SALE,EPIC,SERIES TWO,50,'-25% SAFE REROLL PRICE,'-25% SAFE REROLL PRICE,507K,1.81M,50,50,True,False,2026-12-25T03:33:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+107,SALE,UNIQUE,SERIES TWO,1,'-50% SAFE REROLL PRICE,'-50% SAFE REROLL PRICE,2M,10M,1,1,True,False,2026-12-25T03:19:41+10:00,fits owner panel,not requested,Windows accessibility labels
+108,FORTUNE,UNIQUE,SERIES TWO,1,SUPER JACKPOT CHANCE X4,SUPER JACKPOT CHANCE X4,2M,10M,1,1,True,False,2026-12-25T03:18:04+10:00,fits owner panel,not requested,Windows accessibility labels
+109,SAFE CRACKER,UNIQUE,SERIES TWO,1,'+40% ON SAFE CRACKER EARNINGS,'+40% ON SAFE CRACKER EARNINGS,2M,10M,1,1,True,False,2026-12-25T03:19:40+10:00,fits owner panel,not requested,Windows accessibility labels
+110,WIFI,RARE,SERIES TWO,100,'-10% vTC COSTS ON UPGRADES,'-10% vTC COSTS ON UPGRADES,698K,2.49M,100,100,True,False,2026-12-25T03:46:52+10:00,end of loaded rows,not requested,Windows accessibility labels
+111,TEDDY,RARE,SERIES TWO,100,,,184K,658K,100,100,True,False,2026-12-25T03:46:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+112,CREDIT CARD,UNCOMMON,SERIES TWO,500,,,7.63K,27.3K,500,500,True,False,2026-12-25T03:49:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+113,BACKDOOR,COMMON,SERIES TWO,1000,,,6.62K,23.6K,1000,1000,True,False,2026-12-25T03:58:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+114,I HACK THIS,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:28+10:00,fits owner panel,not requested,Windows accessibility labels
+115,CLOVER,UNIQUE,SERIES TWO,1,ALL WHEEL WINNINGS +25%,ALL WHEEL WINNINGS +25%,2M,10M,1,1,True,False,2026-12-25T03:17:20+10:00,fits owner panel,not requested,Windows accessibility labels
+116,WIFI,UNIQUE,SERIES TWO,1,'-15% vTC COSTS ON UPGRADES,'-15% vTC COSTS ON UPGRADES,2M,10M,1,1,True,False,2026-12-25T03:20:27+10:00,fits owner panel,not requested,Windows accessibility labels
+117,DETECTOR,UNCOMMON,SERIES TWO,500,,,11.6K,41.3K,500,500,True,False,2026-12-25T03:50:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+118,GAME OVER,RARE,SERIES TWO,100,,,64.8K,231K,118,100,True,False,2026-12-25T03:40:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+119,AI,RARE,SERIES TWO,100,'-10% vTC COSTS ON UPGRADES,'-10% vTC COSTS ON UPGRADES,537K,1.92M,100,100,True,False,2026-12-25T03:36:43+10:00,end of loaded rows,not requested,Windows accessibility labels
+120,BINARY,UNIQUE,SERIES TWO,1,VIP TIER 5,VIP TIER 5,2M,10M,1,1,True,False,2026-12-25T03:16:45+10:00,fits owner panel,not requested,Windows accessibility labels
+121,EASTER 2023,EPIC,SERIES TWO,50,VIP TIER 2,VIP TIER 2,761K,2.72M,50,50,True,False,2026-12-25T03:25:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+122,EASTER 2023,UNIQUE,SERIES TWO,1,VIP TIER 3,VIP TIER 3,5.63M,20.1M,1,1,True,False,2026-12-25T03:17:42+10:00,fits owner panel,not requested,Windows accessibility labels
+123,DOUBLE SPINS,UNIQUE,SERIES TWO,1,TRIGGER SPINS X2.5,TRIGGER SPINS X2.5,2M,10M,1,1,True,False,2026-12-25T03:17:38+10:00,fits owner panel,not requested,Windows accessibility labels
+124,DOUBLE SPINS,EPIC,SERIES TWO,50,DOUBLE TRIGGER SPINS,DOUBLE TRIGGER SPINS,300K,815K,50,50,True,False,2026-12-25T03:25:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+125,BIG BOMB,UNIQUE,SERIES TWO,1,'+15% vTC ON BOMB PACKS,'+15% vTC ON BOMB PACKS,2M,10M,1,1,True,False,2026-12-25T03:16:43+10:00,fits owner panel,not requested,Windows accessibility labels
+126,CHERRY,RARE,SERIES TWO,100,,,68.7K,245K,100,100,True,False,2026-12-25T03:37:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+127,S-JACKPOT,EPIC,SERIES TWO,50,'+50% ON SUPER JACKPOTS,'+50% ON SUPER JACKPOTS,362K,1.29M,50,50,True,False,2026-12-25T03:33:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+128,BOMB,EPIC,SERIES TWO,50,'+10% vTC ON BOMB PACKS,'+10% vTC ON BOMB PACKS,611K,2.18M,50,50,True,False,2026-12-25T03:24:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+129,P5K,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:16+10:00,fits owner panel,not requested,Windows accessibility labels
+130,AI,UNIQUE,SERIES TWO,1,'-15% vTC COSTS ON UPGRADES,'-15% vTC COSTS ON UPGRADES,2M,10M,1,1,True,False,2026-12-25T03:16:29+10:00,fits owner panel,not requested,Windows accessibility labels
+131,S-JACKPOT,UNIQUE,SERIES TWO,1,'+70% ON SUPER JACKPOTS,'+70% ON SUPER JACKPOTS,2M,10M,1,1,True,False,2026-12-25T03:19:38+10:00,fits owner panel,not requested,Windows accessibility labels
+132,SLOT,UNIQUE,SERIES TWO,1,'+70% ON SLOT WINNINGS,'+70% ON SLOT WINNINGS,2M,10M,1,1,True,False,2026-12-25T03:19:49+10:00,fits owner panel,not requested,Windows accessibility labels
+133,SLOT [E],EPIC,SERIES TWO,50,'+50% ON SLOT WINNINGS,'+50% ON SLOT WINNINGS,313K,1.12M,50,50,True,False,2026-12-25T03:33:28+10:00,end of loaded rows,not requested,Windows accessibility labels
+134,SLOT [R],RARE,SERIES TWO,100,'+25% ON SLOT WINNINGS,'+25% ON SLOT WINNINGS,435K,1.55M,100,100,True,False,2026-12-25T03:45:55+10:00,end of loaded rows,not requested,Windows accessibility labels
+135,TURD,RARE,SERIES TWO,100,'+1 SLOT SPIN / HOUR,'+1 SLOT SPIN / HOUR,108K,385K,100,100,True,False,2026-12-25T03:46:42+10:00,end of loaded rows,not requested,Windows accessibility labels
+136,REGGAE,UNCOMMON,SERIES TWO,500,,,5.01K,17.9K,500,500,True,False,2026-12-25T03:55:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+137,TURTLE,UNCOMMON,SERIES TWO,500,,,117K,417K,500,500,True,False,2026-12-25T03:57:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+138,BROKE,COMMON,SERIES TWO,1000,,,9.25K,33K,1000,1000,True,False,2026-12-25T03:59:52+10:00,end of loaded rows,not requested,Windows accessibility labels
+139,SLOT REFILL,RARE,SERIES TWO,250,SLOT REFILL (CONSUMABLE),SLOT REFILL (CONSUMABLE),127K,453K,250,250,True,False,2026-12-25T03:45:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+140,FORTUNE (R),RARE,SERIES TWO,100,SUPER JACKPOT CHANCE X2 (WHEEL),SUPER JACKPOT CHANCE X2 (WHEEL),245K,875K,119,100,True,False,2026-12-25T03:40:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+141,FREE SPIN,EPIC,SERIES TWO,50,15% TO TRIGGER A FREE SLOT RESPIN,15% TO TRIGGER A FREE SLOT RESPIN,508K,1.81M,50,50,True,False,2026-12-25T03:26:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+142,vTC BOOST,EPIC,SERIES TWO,50,5M vTC (CONSUMABLE),5M vTC (CONSUMABLE),471K,1.68M,50,50,True,False,2026-12-25T03:35:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+143,FREE SPIN,UNIQUE,SERIES TWO,1,18% TO TRIGGER A FREE SLOT RESPIN,18% TO TRIGGER A FREE SLOT RESPIN,2M,10M,1,1,True,False,2026-12-25T03:18:06+10:00,fits owner panel,not requested,Windows accessibility labels
+144,B-SPECIALIST,UNIQUE,SERIES TWO,1,'+18% ON SOFTWARE UPGRADES,'+18% ON SOFTWARE UPGRADES,2M,10M,1,1,True,False,2026-12-25T03:16:35+10:00,fits owner panel,not requested,Windows accessibility labels
+145,S-SPECIALIST,UNIQUE,SERIES TWO,1,'-18% vTC PRICE ON UPGRADES,'-18% vTC PRICE ON UPGRADES,2M,10M,1,1,True,False,2026-12-25T03:19:39+10:00,fits owner panel,not requested,Windows accessibility labels
+146,P10K,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:12+10:00,fits owner panel,not requested,Windows accessibility labels
+147,P15K,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:13+10:00,fits owner panel,not requested,Windows accessibility labels
+148,P20K,UNIQUE,SERIES TWO,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:14+10:00,fits owner panel,not requested,Windows accessibility labels
+149,ESSENCE,UNIQUE,SERIES TWO,1,'+20 WHEEL SPINS / DAY,'+20 WHEEL SPINS / DAY,2M,10M,1,1,True,False,2026-12-25T03:17:53+10:00,fits owner panel,not requested,Windows accessibility labels
+150,FIVE STARS,EPIC,SERIES TWO,50,ONE 5-STAR SAFE GUARANTEED,ONE 5-STAR SAFE GUARANTEED,637K,2.27M,50,50,True,False,2026-12-25T03:26:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+151,ICE CREAM,RARE,SERIES THREE,100,,,97.6K,348K,118,100,True,False,2026-12-25T03:39:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+152,SNORKEL,UNCOMMON,SERIES THREE,500,,,20K,71.5K,500,500,True,False,2026-12-25T03:56:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+153,BEACH BALL,RARE,SERIES THREE,100,,,79.7K,285K,100,100,True,False,2026-12-25T03:37:10+10:00,end of loaded rows,not requested,Windows accessibility labels
+154,SUNGLASSES,EPIC,SERIES THREE,50,NO 1 STAR SAFE FOR ME,NO 1 STAR SAFE FOR ME,1.1M,3.92M,50,50,True,False,2026-12-25T03:34:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+155,COCKTAIL,UNCOMMON,SERIES THREE,500,,,10.3K,36.8K,500,500,True,False,2026-12-25T03:49:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+156,BARBECUE,RARE,SERIES THREE,100,,,198K,708K,100,100,True,False,2026-12-25T03:37:02+10:00,end of loaded rows,not requested,Windows accessibility labels
+157,LEMONADE,EPIC,SERIES THREE,50,JACKPOT BLOCK REWARDS X2,JACKPOT BLOCK REWARDS X2,1.76M,6.3M,50,50,True,False,2026-12-25T03:29:22+10:00,end of loaded rows,not requested,Windows accessibility labels
+158,POPSICLE,UNCOMMON,SERIES THREE,500,,,7.03K,25.1K,500,500,True,False,2026-12-25T03:55:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+159,AC,EPIC,SERIES THREE,50,'-1 SECOND ON MINER,'-1 SECOND ON MINER,322K,1.15M,50,50,True,False,2026-12-25T03:20:50+10:00,end of loaded rows,not requested,Windows accessibility labels
+160,HEAT,COMMON,SERIES THREE,1000,,,7.58K,27.1K,1000,1000,True,False,2026-12-25T04:06:28+10:00,end of loaded rows,not requested,Windows accessibility labels
+161,SUNGLASSES,UNIQUE,SERIES THREE,1,NO 1 OR 2 STAR SAFE FOR ME,NO 1 OR 2 STAR SAFE FOR ME,2M,10M,1,1,True,False,2026-12-25T03:19:58+10:00,fits owner panel,not requested,Windows accessibility labels
+162,LEMONADE,UNIQUE,SERIES THREE,1,JACKPOT BLOCK REWARDS X2.5,JACKPOT BLOCK REWARDS X2.5,2M,10M,1,1,True,False,2026-12-25T03:18:40+10:00,fits owner panel,not requested,Windows accessibility labels
+163,MYSTERY BOX,EPIC,SERIES THREE,50,DAILY MYSTERY GIFT,DAILY MYSTERY GIFT,902K,3.22M,50,50,True,False,2026-12-25T03:32:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+164,MYSTERY BOX,UNIQUE,SERIES THREE,1,DAILY MYSTERY GIFT (+15%),DAILY MYSTERY GIFT (+15%),2M,10M,1,1,True,False,2026-12-25T03:19:05+10:00,fits owner panel,not requested,Windows accessibility labels
+165,THE EYE,UNIQUE,SERIES THREE,1,'+12 SPYWARE SLOTS,'+12 SPYWARE SLOTS,2M,10M,1,1,True,False,2026-12-25T03:20:04+10:00,fits owner panel,not requested,Windows accessibility labels
+166,THE EYE,EPIC,SERIES THREE,50,'+10 SPYWARE SLOTS,'+10 SPYWARE SLOTS,358K,1.28M,50,50,True,False,2026-12-25T03:34:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+167,BACON,RARE,SERIES THREE,100,,,144K,513K,100,100,True,False,2026-12-25T03:36:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+168,COFFEE,UNCOMMON,SERIES THREE,500,,,10.2K,36.4K,500,500,True,False,2026-12-25T03:49:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+169,RIGGED,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:34+10:00,fits owner panel,not requested,Windows accessibility labels
+170,COCKTAIL,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:21+10:00,fits owner panel,not requested,Windows accessibility labels
+171,HIGH FIVE,UNIQUE,SERIES THREE,1,'+8 FRAGMENTS / DAY,'+8 FRAGMENTS / DAY,4.42M,15.8M,1,1,True,False,2026-12-25T03:18:23+10:00,fits owner panel,not requested,Windows accessibility labels
+172,ONE DOLLAR,EPIC,SERIES THREE,50,ENABLES $1 UPGRADES FOR 30 MINUTES,ENABLES $1 UPGRADES FOR 30 MINUTES,975K,3.48M,250,250,True,False,2026-12-25T03:32:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+173,FRAGMENTS,UNIQUE,SERIES THREE,1,FRAGMENTS DROP CHANCE X3,FRAGMENTS DROP CHANCE X3,2M,10M,1,1,True,False,2026-12-25T03:18:05+10:00,fits owner panel,not requested,Windows accessibility labels
+174,KING,UNIQUE,SERIES THREE,1,Whitelist spot,Whitelist spot,2M,10M,1,1,True,False,2026-12-25T03:18:38+10:00,fits owner panel,not requested,Windows accessibility labels
+175,TIKIGOD,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:08+10:00,fits owner panel,not requested,Windows accessibility labels
+176,QUEEN,UNIQUE,SERIES THREE,1,Whitelist spot,Whitelist spot,2M,10M,1,1,True,False,2026-12-25T03:19:30+10:00,fits owner panel,not requested,Windows accessibility labels
+177,JACK,UNIQUE,SERIES THREE,1,Whitelist spot,Whitelist spot,2M,10M,1,1,True,False,2026-12-25T03:18:33+10:00,fits owner panel,not requested,Windows accessibility labels
+178,403,UNCOMMON,SERIES THREE,500,,,45.8K,164K,500,500,True,False,2026-12-25T03:46:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+179,CALCULATOR,UNCOMMON,SERIES THREE,500,,,38.2K,136K,500,500,True,False,2026-12-25T03:48:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+180,CARDS,RARE,SERIES THREE,100,,,92.3K,330K,100,100,True,False,2026-12-25T03:37:29+10:00,end of loaded rows,not requested,Windows accessibility labels
+181,KANDYPAINTER,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:37+10:00,fits owner panel,not requested,Windows accessibility labels
+182,COFFEE,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:22+10:00,fits owner panel,not requested,Windows accessibility labels
+183,JOKER,UNIQUE,SERIES THREE,1,Whitelist spot,Whitelist spot,2M,10M,1,1,True,False,2026-12-25T03:18:36+10:00,fits owner panel,not requested,Windows accessibility labels
+184,FIRE,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:56+10:00,fits owner panel,not requested,Windows accessibility labels
+185,Quadra Bomb,UNIQUE,SERIES THREE,1,'+10% vTC ON BOMB PACKS,'+10% vTC ON BOMB PACKS,2M,10M,1,1,True,False,2026-12-25T03:19:29+10:00,fits owner panel,not requested,Windows accessibility labels
+186,M-BOOST,EPIC,SERIES THREE,50,'+50% ON BOOSTED PACKS (WEBSHOP),'+50% ON BOOSTED PACKS (WEBSHOP),447K,1.6M,51,51,True,False,2026-12-25T03:30:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+187,HUNDRED,RARE,SERIES THREE,100,'+100 WHEEL/SLOT SPINS ON RESET,'+100 WHEEL/SLOT SPINS ON RESET,268K,958K,118,100,True,False,2026-12-25T03:43:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+188,HUNDRED,UNIQUE,SERIES THREE,1,'+150 WHEEL/SLOT SPINS ON RESET,'+150 WHEEL/SLOT SPINS ON RESET,2M,10M,1,1,True,False,2026-12-25T03:18:27+10:00,fits owner panel,not requested,Windows accessibility labels
+189,DUCK,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:41+10:00,fits owner panel,not requested,Windows accessibility labels
+190,THE BANK,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:03+10:00,fits owner panel,not requested,Windows accessibility labels
+191,M-BOOST,UNIQUE,SERIES THREE,1,'+70% ON BOOSTED PACKS (WEBSHOP),'+70% ON BOOSTED PACKS (WEBSHOP),2M,10M,1,1,True,False,2026-12-25T03:18:48+10:00,fits owner panel,not requested,Windows accessibility labels
+192,HALLOWEEN,UNIQUE,SERIES THREE,1,BIGGER CANDY,BIGGER CANDY,2M,10M,1,1,True,False,2026-12-25T03:18:16+10:00,fits owner panel,not requested,Windows accessibility labels
+193,MASK,UNIQUE,SERIES THREE,1,'+15% IP-SPOOFING,'+15% IP-SPOOFING,2M,10M,1,1,True,False,2026-12-25T03:18:51+10:00,fits owner panel,not requested,Windows accessibility labels
+194,HALLOWEEN '23,UNIQUE,SERIES THREE,1,EXTRA CANDY BONUS (+150%),EXTRA CANDY BONUS (+150%),2M,10M,1,1,True,False,2026-12-25T03:18:17+10:00,fits owner panel,not requested,Windows accessibility labels
+195,POTION,UNIQUE,SERIES THREE,1,TR.TRANSFER REFILL ON MT,TR.TRANSFER REFILL ON MT,2M,10M,1,1,True,False,2026-12-25T03:19:25+10:00,fits owner panel,not requested,Windows accessibility labels
+196,CANDY,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:24:33+10:00,fits owner panel,not requested,Windows accessibility labels
+197,BATS,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:38+10:00,fits owner panel,not requested,Windows accessibility labels
+198,SKELETON,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:45+10:00,fits owner panel,not requested,Windows accessibility labels
+199,SPIDER,UNIQUE,SERIES THREE,1,'+2 NETCOINS / BLOCK,'+2 NETCOINS / BLOCK,2M,10M,1,1,True,False,2026-12-25T03:19:54+10:00,fits owner panel,not requested,Windows accessibility labels
+200,CAULDRON,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:13+10:00,fits owner panel,not requested,Windows accessibility labels
+201,WITCH,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:29+10:00,fits owner panel,not requested,Windows accessibility labels
+202,ZOMBIE,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:33+10:00,fits owner panel,not requested,Windows accessibility labels
+203,GHOST,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:11+10:00,fits owner panel,not requested,Windows accessibility labels
+204,HALLOWEEN '23,EPIC,SERIES THREE,50,EXTRA CANDY BONUS (+100%),EXTRA CANDY BONUS (+100%),543K,1.94M,50,50,True,False,2026-12-25T03:27:42+10:00,end of loaded rows,not requested,Windows accessibility labels
+205,POTION,EPIC,SERIES THREE,50,TR.TRANSFER REFILL ON MT,TR.TRANSFER REFILL ON MT,1.13M,4.04M,50,50,True,False,2026-12-25T03:32:53+10:00,end of loaded rows,not requested,Windows accessibility labels
+206,CANDY,RARE,SERIES THREE,100,,,92.5K,330K,100,100,True,False,2026-12-25T03:37:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+207,BATS,RARE,SERIES THREE,100,,,60.3K,215K,100,100,True,False,2026-12-25T03:37:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+208,SKELETON,COMMON,SERIES THREE,1600,,,6.73K,24.1K,1600,1600,True,False,2026-12-25T04:13:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+209,SPIDER,EPIC,SERIES THREE,50,'+ 1 NETCOIN / BLOCK,'+ 1 NETCOIN / BLOCK,585K,2.09M,50,50,True,False,2026-12-25T03:33:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+210,CAULDRON,RARE,SERIES THREE,100,,,69.8K,249K,100,100,True,False,2026-12-25T03:37:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+211,WITCH,RARE,SERIES THREE,100,,,68.9K,246K,100,100,True,False,2026-12-25T03:46:56+10:00,end of loaded rows,not requested,Windows accessibility labels
+212,ZOMBIE,UNCOMMON,SERIES THREE,500,,,65.4K,234K,500,500,True,False,2026-12-25T03:57:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+213,GHOST,COMMON,SERIES THREE,1000,,,14.9K,53.4K,1000,1000,True,False,2026-12-25T04:06:04+10:00,end of loaded rows,not requested,Windows accessibility labels
+214,HALLOWEEN PACK,EPIC,SERIES THREE,1000,,,29.7K,106K,1196,1196,True,False,2026-12-25T03:27:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+215,P25K,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:15+10:00,fits owner panel,not requested,Windows accessibility labels
+216,DISCOUNT,UNIQUE,SERIES THREE,1,REDUCES THE vTC UPGRADE PRICE BY 18%,REDUCES THE vTC UPGRADE PRICE BY 18%,2M,10M,1,1,True,False,2026-12-25T03:17:37+10:00,fits owner panel,not requested,Windows accessibility labels
+217,DISCOUNT,EPIC,SERIES THREE,50,REDUCES THE vTC UPGRADE PRICE BY 15%,REDUCES THE vTC UPGRADE PRICE BY 15%,715K,2.55M,50,50,True,False,2026-12-25T03:25:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+218,CHRISTMAS PACK,EPIC,SERIES THREE,1000,,,33.3K,119K,997,997,True,False,2026-12-25T03:21:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+219,CHRISTMAS BALL,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:18+10:00,fits owner panel,not requested,Windows accessibility labels
+220,REINDEER,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:33+10:00,fits owner panel,not requested,Windows accessibility labels
+221,WREATH,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:30+10:00,fits owner panel,not requested,Windows accessibility labels
+222,SNOWMAN,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:52+10:00,fits owner panel,not requested,Windows accessibility labels
+223,SLEIGH,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:48+10:00,fits owner panel,not requested,Windows accessibility labels
+224,XMAS TREE,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:31+10:00,fits owner panel,not requested,Windows accessibility labels
+225,SNOW FLAKE,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:51+10:00,fits owner panel,not requested,Windows accessibility labels
+226,CANDY STICK,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:05+10:00,fits owner panel,not requested,Windows accessibility labels
+227,SANTA,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:43+10:00,fits owner panel,not requested,Windows accessibility labels
+228,CHRISTMAS BALL,EPIC,SERIES THREE,50,,,183K,653K,50,50,True,False,2026-12-25T03:25:08+10:00,end of loaded rows,not requested,Windows accessibility labels
+229,REINDEER,RARE,SERIES THREE,100,,,76.5K,273K,100,100,True,False,2026-12-25T03:45:28+10:00,end of loaded rows,not requested,Windows accessibility labels
+230,WREATH,UNCOMMON,SERIES THREE,500,,,9.97K,35.6K,500,500,True,False,2026-12-25T03:57:24+10:00,end of loaded rows,not requested,Windows accessibility labels
+231,SNOWMAN,COMMON,SERIES THREE,1050,,,3.35K,12K,1050,1050,True,False,2026-12-25T04:14:57+10:00,end of loaded rows,not requested,Windows accessibility labels
+232,SLEIGH,EPIC,SERIES THREE,50,,,183K,654K,50,50,True,False,2026-12-25T03:33:26+10:00,end of loaded rows,not requested,Windows accessibility labels
+233,XMAS TREE,COMMON,SERIES THREE,1050,,,5.4K,19.3K,1050,1050,True,False,2026-12-25T04:18:20+10:00,end of loaded rows,not requested,Windows accessibility labels
+234,SNOW FLAKE,RARE,SERIES THREE,100,,,135K,482K,100,100,True,False,2026-12-25T03:46:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+235,CANDY STICK,EPIC,SERIES THREE,50,,,234K,836K,50,50,True,False,2026-12-25T03:24:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+236,SANTA,EPIC,SERIES THREE,50,,,38.9K,139K,50,50,True,False,2026-12-25T03:33:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+239,TURKEY,UNIQUE,SERIES THREE,1,SLOT WINNINGS +85%,SLOT WINNINGS +85%,2M,10M,1,1,True,False,2026-12-25T03:20:15+10:00,fits owner panel,not requested,Windows accessibility labels
+240,TURKEY,EPIC,SERIES THREE,50,SLOT WINNINGS +75%,SLOT WINNINGS +75%,337K,1.2M,50,50,True,False,2026-12-25T03:44:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+241,PEPPER,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:20+10:00,fits owner panel,not requested,Windows accessibility labels
+242,STARS,EFFECT,SERIES THREE,50,,,1.25M,4.45M,50,50,True,False,2026-12-25T03:16:03+10:00,end of loaded rows,not requested,Windows accessibility labels
+243,WHISKEY,UNIQUE,SERIES THREE,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:25+10:00,fits owner panel,not requested,Windows accessibility labels
+244,MONTH PASS,ULTIMATE,SERIES THREE,10,UNLIMITED MONTH PASS,UNLIMITED MONTH PASS,499K,1.78M,10,10,True,False,2026-12-25T03:14:01+10:00,fits owner panel,not requested,Windows accessibility labels
+245,TOP 5,ULTIMATE,SERIES THREE,5,'+20% vTC ON WEBSHOP,'+20% vTC ON WEBSHOP,350K,10M,5,5,True,False,2026-12-25T03:15:09+10:00,fits owner panel,not requested,Windows accessibility labels
+246,TOP 50,EPIC,SERIES THREE,50,VIP TIER 4,VIP TIER 4,1.05M,3.75M,50,50,True,False,2026-12-25T03:34:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+247,BINARY,ULTIMATE,SERIES THREE,1,VIP TIER 6 (+20% ON TIER 5),VIP TIER 6 (+20% ON TIER 5),350K,10M,2,1,True,False,2026-12-25T03:08:11+10:00,fits owner panel,not requested,Windows accessibility labels
+248,AALAZAAR,ULTIMATE,SERIES THREE,1,VIP TIER 6 (+20% ON TIER 5),VIP TIER 6 (+20% ON TIER 5),350K,10M,1,1,True,False,2026-12-25T03:07:58+10:00,fits owner panel,not requested,Windows accessibility labels
+249,KANDYPAINTER,ULTIMATE,SERIES THREE,1,,,,,0,0,False,False,,,,Catalogue
+250,OVERCLOCKER,ULTIMATE,SERIES THREE,1,VIP TIER 6 (+20% ON TIER 5),VIP TIER 6 (+20% ON TIER 5),350K,10M,1,1,True,False,2026-12-25T03:14:16+10:00,fits owner panel,not requested,Windows accessibility labels
+251,LOLLIPOP,ULTIMATE,SERIES THREE,1,VIP TIER 6 (+20% ON TIER 5),VIP TIER 6 (+20% ON TIER 5),350K,10M,1,1,True,False,2026-12-25T03:12:38+10:00,fits owner panel,not requested,Windows accessibility labels
+252,PUNCH,ULTIMATE,SERIES THREE,5,VIP TIER 5,VIP TIER 5,6.09M,21.8M,5,5,True,False,2026-12-25T03:14:40+10:00,fits owner panel,not requested,Windows accessibility labels
+253,XMAS '23,EPIC,SERIES THREE,300,VIP TIER 1,VIP TIER 1,183K,655K,300,300,True,False,2026-12-25T03:35:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+254,S-HEIST,EPIC,SERIES FOUR,50,'+35% vUSD ON HEISTS,'+35% vUSD ON HEISTS,489K,1.75M,50,50,True,False,2026-12-25T03:33:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+255,HEIST,RARE,SERIES FOUR,100,'+15% vUSD ON HEISTS,'+15% vUSD ON HEISTS,128K,459K,118,100,True,False,2026-12-25T03:43:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+256,COLORED,ULTIMATE,SERIES FOUR,10,CUSTOM HEIST COLOR,CUSTOM HEIST COLOR,1.71M,6.09M,10,10,True,False,2026-12-25T03:08:44+10:00,fits owner panel,not requested,Windows accessibility labels
+257,MOHAMMED,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:02+10:00,fits owner panel,not requested,Windows accessibility labels
+258,BANKER,ULTIMATE,SERIES FOUR,5,DAILY INCOME (10% OF YOUR BANKMAX),DAILY INCOME (10% OF YOUR BANKMAX),350K,1M,5,5,True,False,2026-12-25T03:08:03+10:00,fits owner panel,not requested,Windows accessibility labels
+259,P50K,ULTIMATE,SERIES FOUR,5,'-10% vTC UPGRADE PRICE,'-10% vTC UPGRADE PRICE,350K,10M,5,5,True,False,2026-12-25T03:14:21+10:00,fits owner panel,not requested,Windows accessibility labels
+260,5G,ULTIMATE,SERIES FOUR,10,'-15% vTC UPGRADE PRICE,'-15% vTC UPGRADE PRICE,1.48M,5.3M,10,10,True,False,2026-12-25T03:07:57+10:00,fits owner panel,not requested,Windows accessibility labels
+261,4G,UNCOMMON,SERIES FOUR,500,'-8% vTC UPGRADE PRICE,'-8% vTC UPGRADE PRICE,145K,516K,500,500,True,False,2026-12-25T03:47:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+262,HEIST,UNIQUE,SERIES FOUR,1,'+50% vUSD ON HEISTS,'+50% vUSD ON HEISTS,2M,10M,1,1,True,False,2026-12-25T03:18:20+10:00,fits owner panel,not requested,Windows accessibility labels
+263,NODES,EPIC,SERIES FOUR,50,'+50% ON BOTNET CHAPTERS,'+50% ON BOTNET CHAPTERS,625K,2.23M,50,50,True,False,2026-12-25T03:32:16+10:00,end of loaded rows,not requested,Windows accessibility labels
+264,NODES,UNIQUE,SERIES FOUR,1,'+65% ON BOTNET CHAPTERS,'+65% ON BOTNET CHAPTERS,2M,10M,1,1,True,False,2026-12-25T03:19:06+10:00,fits owner panel,not requested,Windows accessibility labels
+265,FLYSHA,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:01+10:00,fits owner panel,not requested,Windows accessibility labels
+266,BOMBv2,ULTIMATE,SERIES FOUR,25,'+15% ON ALL BOMBS,'+15% ON ALL BOMBS,948K,3.38M,25,25,True,False,2026-12-25T03:08:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+267,MULTIPLIER,ULTIMATE,SERIES FOUR,10,X1.5 ON ALL SLOT/WHEEL WINNINGS,X1.5 ON ALL SLOT/WHEEL WINNINGS,350K,1.23M,10,10,True,False,2026-12-25T03:14:04+10:00,fits owner panel,not requested,Windows accessibility labels
+268,ALIEN,UNCOMMON,SERIES FOUR,500,,,12.9K,46.3K,500,500,True,False,2026-12-25T03:47:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+269,LUCKY CHARM,RARE,SERIES FOUR,100,'+15% ON ALL SLOT/WHEEL WINNINGS,'+15% ON ALL SLOT/WHEEL WINNINGS,111K,395K,100,100,True,False,2026-12-25T03:44:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+270,LUCKY CHARM,EPIC,SERIES FOUR,50,'+35% ON ALL SLOT/WHEEL WINNINGS,'+35% ON ALL SLOT/WHEEL WINNINGS,300K,945K,50,50,True,False,2026-12-25T03:30:26+10:00,end of loaded rows,not requested,Windows accessibility labels
+271,VOUCHERv2,EPIC,SERIES FOUR,50,'+15% BONUS ON EVERY VOUCHER,'+15% BONUS ON EVERY VOUCHER,777K,2.78M,50,50,True,False,2026-12-25T03:35:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+272,VOUCHERv2,RARE,SERIES FOUR,100,'+10% BONUS ON EVERY VOUCHER,'+10% BONUS ON EVERY VOUCHER,356K,1.27M,100,100,True,False,2026-12-25T03:46:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+273,PASSBOOST,EPIC,SERIES FOUR,50,'+50% ON MONTH PASS REWARDS,'+50% ON MONTH PASS REWARDS,1.06M,3.78M,50,50,True,False,2026-12-25T03:32:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+274,BUCKET,RARE,SERIES FOUR,100,,,86.6K,309K,100,100,True,False,2026-12-25T03:37:16+10:00,end of loaded rows,not requested,Windows accessibility labels
+275,BUCKET,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:49+10:00,fits owner panel,not requested,Windows accessibility labels
+276,PASSBOOST,UNIQUE,SERIES FOUR,1,'+60% ON MONTH PASS REWARDS,'+60% ON MONTH PASS REWARDS,2M,10M,1,1,True,False,2026-12-25T03:19:19+10:00,fits owner panel,not requested,Windows accessibility labels
+277,TISSUE,COMMON,SERIES FOUR,1000,,,6.41K,22.9K,1000,1000,True,False,2026-12-25T04:16:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+278,CLOVER,UNCOMMON,SERIES FOUR,500,ALL WHEEL WINNINGS +12%,ALL WHEEL WINNINGS +12%,34.8K,124K,500,500,True,False,2026-12-25T03:48:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+279,CASHBACK,UNCOMMON,SERIES FOUR,500,'+12% ON CASHBACK,'+12% ON CASHBACK,62.5K,223K,500,500,True,False,2026-12-25T03:48:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+280,JACKPOT,UNCOMMON,SERIES FOUR,500,'+45% ON 777 JACKPOT WINNINGS,'+45% ON 777 JACKPOT WINNINGS,145K,518K,500,500,True,False,2026-12-25T03:52:44+10:00,end of loaded rows,not requested,Windows accessibility labels
+281,P100K,ULTIMATE,SERIES FOUR,5,'-20% UPGRADE COSTS (DOLLAR),'-20% UPGRADE COSTS (DOLLAR),350K,1.1M,5,5,True,False,2026-12-25T03:14:18+10:00,fits owner panel,not requested,Windows accessibility labels
+282,ENERGY,ULTIMATE,SERIES FOUR,10,'+250 MAX BOTNET ENERGY,'+250 MAX BOTNET ENERGY,7M,25M,10,10,True,False,2026-12-25T03:09:12+10:00,fits owner panel,not requested,Windows accessibility labels
+283,BATTERY,EPIC,SERIES FOUR,50,'+250 MAX BOTNET ENERGY,'+250 MAX BOTNET ENERGY,585K,2.09M,50,50,True,False,2026-12-25T03:24:44+10:00,end of loaded rows,not requested,Windows accessibility labels
+284,PICKAXE,RARE,SERIES FOUR,100,'+1 vUSD / MINED BLOCK,'+1 vUSD / MINED BLOCK,587K,2.1M,100,100,True,False,2026-12-25T03:45:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+285,DAFFODIL,UNCOMMON,SERIES FOUR,500,'+150 MAX BOTNET ENERGY,'+150 MAX BOTNET ENERGY,92.3K,330K,500,500,True,False,2026-12-25T03:50:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+286,EGG HUNT,COMMON,SERIES FOUR,1000,,,3.11K,11.1K,1000,1000,True,False,2026-12-25T04:02:54+10:00,end of loaded rows,not requested,Windows accessibility labels
+287,COLORING,RARE,SERIES FOUR,100,,,119K,426K,193,100,True,False,2026-12-25T03:40:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+288,EASTER BASKET,EPIC,SERIES FOUR,85,EGG BONUS ON DAILY COMMAND,EGG BONUS ON DAILY COMMAND,509K,1.82M,85,85,True,False,2026-12-25T03:25:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+289,BUNNY,RARE,SERIES FOUR,100,,,105K,377K,100,100,True,False,2026-12-25T03:37:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+290,CARROTS,UNCOMMON,SERIES FOUR,500,,,10.2K,36.5K,500,500,True,False,2026-12-25T03:48:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+291,CHICK,COMMON,SERIES FOUR,1000,'+20 vUSD / DAY,'+20 vUSD / DAY,31.4K,112K,1000,1000,True,False,2026-12-25T04:01:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+292,EASTER PACK,EPIC,SERIES FOUR,1100,LONG TAP TO OPEN ON EASTER,LONG TAP TO OPEN ON EASTER,51.6K,184K,1096,1096,True,False,2026-12-25T03:25:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+293,DAFFODIL,ULTIMATE,SERIES FOUR,5,'+250 MAX BOTNET ENERGY,'+250 MAX BOTNET ENERGY,389K,1.39M,5,5,True,False,2026-12-25T03:08:54+10:00,fits owner panel,not requested,Windows accessibility labels
+294,CHICK,ULTIMATE,SERIES FOUR,5,'+100 vUSD / DAY,'+100 vUSD / DAY,467K,1.67M,5,5,True,False,2026-12-25T03:08:38+10:00,fits owner panel,not requested,Windows accessibility labels
+295,EGG HUNT,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:48+10:00,fits owner panel,not requested,Windows accessibility labels
+296,COLORING,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:26+10:00,fits owner panel,not requested,Windows accessibility labels
+297,EASTER BASKET,UNIQUE,SERIES FOUR,1,BETTER EGG BONUS ON DAILY COMMAND,BETTER EGG BONUS ON DAILY COMMAND,2M,10M,1,1,True,False,2026-12-25T03:17:43+10:00,fits owner panel,not requested,Windows accessibility labels
+298,BUNNY,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:51+10:00,fits owner panel,not requested,Windows accessibility labels
+299,CARROTS,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:09+10:00,fits owner panel,not requested,Windows accessibility labels
+300,SAFEBOX,EPIC,SERIES FOUR,50,ALL SAFE REWARDS X2,ALL SAFE REWARDS X2,588K,2.1M,50,50,True,False,2026-12-25T03:33:16+10:00,end of loaded rows,not requested,Windows accessibility labels
+301,S-SPECIALIST,UNCOMMON,SERIES FOUR,500,ALL SOFTWARE UPGRADES +12%,ALL SOFTWARE UPGRADES +12%,94K,336K,500,500,True,False,2026-12-25T03:55:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+302,INSTANTPLAY,ULTIMATE,SERIES FOUR,75,ENABLES /INSTANTPLAY COMMAND,ENABLES /INSTANTPLAY COMMAND,1.79M,6.39M,75,75,True,False,2026-12-25T03:10:52+10:00,end of loaded rows,not requested,Windows accessibility labels
+303,RECHARGE,EPIC,SERIES FOUR,50,'+50% DAILY ENERGY TRIGGER,'+50% DAILY ENERGY TRIGGER,301K,1.07M,50,50,True,False,2026-12-25T03:32:56+10:00,end of loaded rows,not requested,Windows accessibility labels
+304,PILE OF FRAGS,ULTIMATE,SERIES FOUR,10,FRAGMENTS REFILL ON RESET,FRAGMENTS REFILL ON RESET,1.69M,6.04M,10,10,True,False,2026-12-25T03:14:35+10:00,fits owner panel,not requested,Windows accessibility labels
+305,HOARDER,ULTIMATE,SERIES FOUR,10,'+1B BANK MAX,'+1B BANK MAX,350K,1.08M,10,10,True,False,2026-12-25T03:10:47+10:00,fits owner panel,not requested,Windows accessibility labels
+306,INSTANTWHEEL,EPIC,SERIES FOUR,50,ENABLES /INSTANTSPIN FOR WHEEL,ENABLES /INSTANTSPIN FOR WHEEL,827K,2.95M,50,50,True,False,2026-12-25T03:29:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+307,GRAVEKEEPER,ULTIMATE,SERIES FOUR,1000,'+15% vUSD WHEN SELLING vNFTs TO GY,'+15% vUSD WHEN SELLING vNFTs TO GY,350K,10M,22,22,True,False,2026-12-25T03:10:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+308,EASTER BASKET,ULTIMATE,SERIES FOUR,5,,,250K,802K,5,5,True,False,2026-12-25T03:09:01+10:00,fits owner panel,not requested,Windows accessibility labels
+309,LURKER,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:47+10:00,fits owner panel,not requested,Windows accessibility labels
+310,SOLAR ECLIPSE,ULTIMATE,SERIES FOUR,30,ADDS SLOT TO /INSTANTSPIN,ADDS SLOT TO /INSTANTSPIN,706K,2.52M,30,30,True,False,2026-12-25T03:15:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+311,MONEY RAIN,EPIC,SERIES FOUR,50,ALL WHEEL WINNINGS X2,ALL WHEEL WINNINGS X2,765K,2.73M,51,51,True,False,2026-12-25T03:32:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+312,MONEY RAIN,UNIQUE,SERIES FOUR,1,WHEEL WINNINGS X2.5,WHEEL WINNINGS X2.5,2M,10M,1,1,True,False,2026-12-25T03:19:03+10:00,fits owner panel,not requested,Windows accessibility labels
+313,BANDIT,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:37+10:00,fits owner panel,not requested,Windows accessibility labels
+314,ROUTER,EPIC,SERIES FOUR,50,"'-8% vTC COSTS, +40% vTC ON BOTNET CHAPTERS","'-8% vTC COSTS, +40% vTC ON BOTNET CHAPTERS",799K,2.85M,51,51,True,False,2026-12-25T03:33:03+10:00,end of loaded rows,not requested,Windows accessibility labels
+315,AC,UNCOMMON,SERIES FOUR,500,'-1 SECOND ON MINER,'-1 SECOND ON MINER,307K,1.1M,500,500,True,False,2026-12-25T03:47:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+316,B-SPECIALIST,UNCOMMON,SERIES FOUR,500,'-12% vTC COSTS,'-12% vTC COSTS,134K,479K,500,500,True,False,2026-12-25T03:47:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+317,5STARSv2,EPIC,SERIES FOUR,50,5 STARS SAFE GUARANTEED,5 STARS SAFE GUARANTEED,875K,3.12M,50,50,True,False,2026-12-25T03:20:42+10:00,end of loaded rows,not requested,Windows accessibility labels
+318,MEGA JACKPOT,ULTIMATE,SERIES FOUR,10,X3 MEGA JACKPOT CHANCE,X3 MEGA JACKPOT CHANCE,707K,2.53M,10,10,True,False,2026-12-25T03:13:49+10:00,fits owner panel,not requested,Windows accessibility labels
+319,S-ENGINEER,ULTIMATE,SERIES FOUR,10,1x BOOSTED PACK #1 EVERY MONTH (vUSD AND vTC VALUE),1x BOOSTED PACK #1 EVERY MONTH (vUSD AND vTC VALUE),1.75M,6.25M,10,10,True,False,2026-12-25T03:14:46+10:00,fits owner panel,not requested,Windows accessibility labels
+320,HUNDRED,UNCOMMON,SERIES FOUR,500,80 WHEEL/SLOT SPINS ON RESET,80 WHEEL/SLOT SPINS ON RESET,118K,420K,500,500,True,False,2026-12-25T03:52:20+10:00,end of loaded rows,not requested,Windows accessibility labels
+321,TURKEY,UNCOMMON,SERIES FOUR,500,SLOT WINNINGS +50%,SLOT WINNINGS +50%,83.7K,299K,500,500,True,False,2026-12-25T03:57:01+10:00,end of loaded rows,not requested,Windows accessibility labels
+322,FUEL,EPIC,SERIES FOUR,50,'+200 BOTNET ENERGY / DAY,'+200 BOTNET ENERGY / DAY,411K,1.47M,50,50,True,False,2026-12-25T03:26:26+10:00,end of loaded rows,not requested,Windows accessibility labels
+323,vHACK,ULTIMATE,SERIES FOUR,75,'-15% vTC UPGRADE PRICE,'-15% vTC UPGRADE PRICE,2M,7.16M,100,100,True,False,2026-12-25T03:15:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+324,M-BOOST,UNCOMMON,SERIES FOUR,500,'+40% ON BOOSTED PACKS (WEBSHOP),'+40% ON BOOSTED PACKS (WEBSHOP),49.6K,177K,500,500,True,False,2026-12-25T03:53:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+325,CATALYST,EPIC,SERIES FOUR,50,"'-6% vTC UPGRADE COSTS, +40% MISSION REWARDS","'-6% vTC UPGRADE COSTS, +40% MISSION REWARDS",921K,3.29M,50,50,True,False,2026-12-25T03:25:03+10:00,end of loaded rows,not requested,Windows accessibility labels
+326,COLLECTOR,ULTIMATE,SERIES FOUR,10,'+10% LP ON WEBSHOP,'+10% LP ON WEBSHOP,350K,1.25M,10,10,True,False,2026-12-25T03:08:43+10:00,fits owner panel,not requested,Windows accessibility labels
+327,PARROT,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:18+10:00,fits owner panel,not requested,Windows accessibility labels
+328,CRACK IT,UNCOMMON,SERIES FOUR,500,'-25% BRUTEFORCE TIME,'-25% BRUTEFORCE TIME,22.4K,79.8K,500,500,True,False,2026-12-25T03:49:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+329,EDITOR,EPIC,SERIES FOUR,50,'-60% LOG EDITING TIME,'-60% LOG EDITING TIME,600K,2.14M,50,50,True,False,2026-12-25T03:26:04+10:00,end of loaded rows,not requested,Windows accessibility labels
+330,P500K,ULTIMATE,SERIES FOUR,5,'+1B BANK MAX,'+1B BANK MAX,350K,10M,5,5,True,False,2026-12-25T03:14:19+10:00,fits owner panel,not requested,Windows accessibility labels
+331,POWER UP,ULTIMATE,SERIES FOUR,5,'+10% ON SOFTWARE UPGRADES,'+10% ON SOFTWARE UPGRADES,350K,10M,5,5,True,False,2026-12-25T03:14:39+10:00,fits owner panel,not requested,Windows accessibility labels
+332,PACKAGE [R],RARE,SERIES FOUR,1000,,,212K,756K,1000,1000,True,False,2026-12-25T03:44:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+333,PACKAGE [E],EPIC,SERIES FOUR,500,CONSUME TO GET A vTC PRIZE,CONSUME TO GET A vTC PRIZE,513K,1.83M,500,500,True,False,2026-12-25T03:32:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+334,PACKAGE [U],ULTIMATE,SERIES FOUR,250,CONSUME TO GET A vTC PRIZE,CONSUME TO GET A vTC PRIZE,3.99M,14.3M,250,250,True,False,2026-12-25T03:14:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+335,POOL,RARE,SERIES FOUR,100,'-1 SECOND ON MINER,'-1 SECOND ON MINER,790K,2.82M,100,100,True,False,2026-12-25T03:45:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+336,SUMMER,ULTIMATE,SERIES FOUR,10,1 RARE PACKAGE ON WEEKLY RESET (AUTO CONSUME),1 RARE PACKAGE ON WEEKLY RESET (AUTO CONSUME),1.4M,5M,10,10,True,False,2026-12-25T03:15:05+10:00,fits owner panel,not requested,Windows accessibility labels
+337,EC2024,RARE,SERIES FOUR,100,100 Wheel spins on reset,100 Wheel spins on reset,480K,1.71M,119,100,True,False,2026-12-25T03:40:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+338,EC2024,UNIQUE,SERIES FOUR,1,150 Wheel spins on reset,150 Wheel spins on reset,2M,10M,1,1,True,False,2026-12-25T03:17:45+10:00,fits owner panel,not requested,Windows accessibility labels
+339,IMCUSO,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:30+10:00,fits owner panel,not requested,Windows accessibility labels
+340,JACKHAMMER,ULTIMATE,SERIES FOUR,30,'+1 vUSD / BLOCK (MINER),'+1 vUSD / BLOCK (MINER),1.56M,5.59M,50,50,True,False,2026-12-25T03:10:57+10:00,end of loaded rows,not requested,Windows accessibility labels
+341,GUY FAWKES,ULTIMATE,SERIES FOUR,10,'+15% SDK (APPLIED ON ATTACKS),'+15% SDK (APPLIED ON ATTACKS),377K,1.34M,10,10,True,False,2026-12-25T03:10:46+10:00,fits owner panel,not requested,Windows accessibility labels
+342,WATER GUN,EPIC,SERIES FOUR,50,"'+1 LP / DAY, -15% vTC COSTS","'+1 LP / DAY, -15% vTC COSTS",578K,2.07M,50,50,True,False,2026-12-25T03:35:15+10:00,end of loaded rows,not requested,Windows accessibility labels
+343,EFFICIENCY,EPIC,SERIES FOUR,50,DOUBLE LP ON DAILYS AND MONEY TOURNAMENTS,DOUBLE LP ON DAILYS AND MONEY TOURNAMENTS,1.01M,3.59M,50,50,True,False,2026-12-25T03:26:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+344,WATER BOMB,ULTIMATE,SERIES FOUR,25,'+10% vTC AND vUSD ON FIRECRACKERS AND BOMBS,'+10% vTC AND vUSD ON FIRECRACKERS AND BOMBS,1.63M,5.81M,25,25,True,False,2026-12-25T03:15:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+345,BEAST,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:42+10:00,fits owner panel,not requested,Windows accessibility labels
+346,TANKXSY,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:00+10:00,fits owner panel,not requested,Windows accessibility labels
+347,DRE,UNIQUE,SERIES FOUR,1,VIP TIER 5,VIP TIER 5,2M,10M,1,1,True,False,2026-12-25T03:17:40+10:00,fits owner panel,not requested,Windows accessibility labels
+348,MJOLBEER,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:24:36+10:00,fits owner panel,not requested,Windows accessibility labels
+349,OPERA MASK,ULTIMATE,SERIES FOUR,10,'+15% FW (APPLIED ON ATTACKS),'+15% FW (APPLIED ON ATTACKS),473K,1.69M,10,10,True,False,2026-12-25T03:14:10+10:00,fits owner panel,not requested,Windows accessibility labels
+350,vMINER,RARE,SERIES FOUR,100,'+1K vTC ON EVERY BLOCK ON MINER,'+1K vTC ON EVERY BLOCK ON MINER,571K,2.04M,100,100,True,False,2026-12-25T03:46:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+351,VIP PASS,EPIC,SERIES FOUR,50,MONTH PASS REWARDS X2,MONTH PASS REWARDS X2,993K,3.55M,50,50,True,False,2026-12-25T03:35:02+10:00,end of loaded rows,not requested,Windows accessibility labels
+352,ONE MILLION,ULTIMATE,SERIES FOUR,5,'+2 LOYALTY EXTRA STACKS,'+2 LOYALTY EXTRA STACKS,350K,10M,5,5,True,False,2026-12-25T03:14:09+10:00,fits owner panel,not requested,Windows accessibility labels
+353,CD-RW,COMMON,SERIES FOUR,1000,,,5.86K,20.9K,1000,1000,True,False,2026-12-25T04:00:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+354,USB STICK,ULTIMATE,SERIES FOUR,5,'-5% vTC UPGRADE PRICE,'-5% vTC UPGRADE PRICE,350K,10M,5,5,True,False,2026-12-25T03:15:13+10:00,fits owner panel,not requested,Windows accessibility labels
+355,POWER BANK,RARE,SERIES FOUR,100,'-1 ENERGY PRICE ON CHAPTERS,'-1 ENERGY PRICE ON CHAPTERS,136K,485K,100,100,True,False,2026-12-25T03:45:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+356,GPU,EPIC,SERIES FOUR,50,"'-1 SEC ON MINER, +10% ON ALL SPINS","'-1 SEC ON MINER, +10% ON ALL SPINS",618K,2.21M,50,50,True,False,2026-12-25T03:27:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+357,UNDERCOVER,ULTIMATE,SERIES FOUR,10,'+15% IP-SPOOFING (APPLIED ON ATTACKS),'+15% IP-SPOOFING (APPLIED ON ATTACKS),758K,2.71M,10,10,True,False,2026-12-25T03:15:12+10:00,fits owner panel,not requested,Windows accessibility labels
+358,DECLAN,LEGENDARY,SERIES FOUR,1,VIP TIER 5,VIP TIER 5,1.5M,20M,1,1,True,False,2026-12-25T03:04:56+10:00,supply limit reached,not requested,Windows accessibility labels
+359,RADIANT,ULTIMATE,SERIES FOUR,15,'+10% vTC AND vUSD ON WEBSHOP,'+10% vTC AND vUSD ON WEBSHOP,871K,3.11M,15,15,True,False,2026-12-25T03:14:41+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+360,TWILIGHT LOOP,EPIC,SERIES FOUR,50,'+2 LP AND 100 vUSD / DAY,'+2 LP AND 100 vUSD / DAY,1.02M,3.66M,50,50,True,False,2026-12-25T03:34:54+10:00,end of loaded rows,not requested,Windows accessibility labels
+363,RADIANT,UNIQUE,SERIES FOUR,1,'+15% vTC AND vUSD ON WEBSHOP,'+15% vTC AND vUSD ON WEBSHOP,2M,10M,1,1,True,False,2026-12-25T03:19:31+10:00,fits owner panel,not requested,Windows accessibility labels
+364,TWILIGHT LOOP,UNIQUE,SERIES FOUR,1,'+2 LP AND 150 vUSD / DAY,'+2 LP AND 150 vUSD / DAY,2M,10M,1,1,True,False,2026-12-25T03:20:16+10:00,fits owner panel,not requested,Windows accessibility labels
+365,HELIX CUBE,UNIQUE,SERIES FOUR,1,'+2 OVERTAKE / HOUR,'+2 OVERTAKE / HOUR,2M,10M,1,1,True,False,2026-12-25T03:18:21+10:00,fits owner panel,not requested,Windows accessibility labels
+366,EMERALD-X,UNIQUE,SERIES FOUR,1,'+12% vUSD ON SECTORS,'+12% vUSD ON SECTORS,2M,10M,1,1,True,False,2026-12-25T03:17:50+10:00,fits owner panel,not requested,Windows accessibility labels
+367,[SYSTEM],UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:35+10:00,fits owner panel,not requested,Windows accessibility labels
+368,CHICK,UNIQUE,SERIES FOUR,1,'+150 vUSD / DAY,'+150 vUSD / DAY,2M,10M,1,1,True,False,2026-12-25T03:17:17+10:00,fits owner panel,not requested,Windows accessibility labels
+369,JIGGLE JIGGLE,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:35+10:00,fits owner panel,not requested,Windows accessibility labels
+370,CD-RW,UNIQUE,SERIES FOUR,1,,,1.05M,3.75M,1,1,True,False,2026-12-25T03:17:14+10:00,fits owner panel,not requested,Windows accessibility labels
+371,CARDS,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:08+10:00,fits owner panel,not requested,Windows accessibility labels
+372,GAME OVER,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:08+10:00,fits owner panel,not requested,Windows accessibility labels
+373,CHERRY,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:16+10:00,fits owner panel,not requested,Windows accessibility labels
+374,TURD,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:14+10:00,fits owner panel,not requested,Windows accessibility labels
+375,TISSUE,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:20:09+10:00,fits owner panel,not requested,Windows accessibility labels
+376,PACKDEALER,ULTIMATE,SERIES FOUR,10,1 ULTIMATE PACK ON MONTHLY RESET,1 ULTIMATE PACK ON MONTHLY RESET,959K,3.43M,10,10,True,False,2026-12-25T03:14:32+10:00,fits owner panel,not requested,Windows accessibility labels
+377,FLOPPY DISK,RARE,SERIES FOUR,100,1.44 * 50 vUSD ON DAILY RESET,1.44 * 50 vUSD ON DAILY RESET,358K,1.28M,118,100,True,False,2026-12-25T03:40:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+378,FLOPPY DISK,UNIQUE,SERIES FOUR,1,1.44 * 75 vUSD ON DAILY RESET,1.44 * 75 vUSD ON DAILY RESET,2M,10M,1,1,True,False,2026-12-25T03:18:00+10:00,fits owner panel,not requested,Windows accessibility labels
+379,CHEESE,EPIC,SERIES FOUR,50,"VIP TIER 3, -5% vTC COSTS","VIP TIER 3, -5% vTC COSTS",666K,2.38M,50,50,True,False,2026-12-25T03:25:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+380,OUTLAW,UNIQUE,SERIES FOUR,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:10+10:00,fits owner panel,not requested,Windows accessibility labels
+381,DISCOUNT,BASIC,SERIES FIVE,0,REDUCES THE vTC UPGRADE PRICE BY 12%,REDUCES THE vTC UPGRADE PRICE BY 12%,0,0,2500,2500,True,True,2026-12-25T04:22:07+10:00,end of loaded rows,not requested,Windows accessibility labels
+382,RUN,BASIC,SERIES FIVE,0,'-1 SECOND ON MINER,'-1 SECOND ON MINER,0,0,2500,2500,True,True,2026-12-25T04:28:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+383,CASHBACK,BASIC,SERIES FIVE,0,'+12% ON CASHBACK,'+12% ON CASHBACK,0,0,2500,2500,True,True,2026-12-25T04:19:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+384,B-SPECIALIST,BASIC,SERIES FIVE,0,'-12% vTC PRICE ON UPGRADES,'-12% vTC PRICE ON UPGRADES,0,0,2500,2500,True,True,2026-12-25T04:18:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+385,SAFE CRACKER,BASIC,SERIES FIVE,0,'+25% ON SAFE CRACKER EARNINGS,'+25% ON SAFE CRACKER EARNINGS,0,0,2221,2221,True,False,2026-12-25T04:29:07+10:00,end of loaded rows,not requested,Windows accessibility labels
+386,DOUBLE SPINS,BASIC,SERIES FIVE,0,TRIGGER SPINS X1.8,TRIGGER SPINS X1.8,0,0,2089,2089,True,False,2026-12-25T04:23:02+10:00,end of loaded rows,not requested,Windows accessibility labels
+387,SPOOKY PACK,EPIC,SERIES FIVE,2021,CONTAINS 3 HALLOWEEN vNFTs,CONTAINS 3 HALLOWEEN vNFTs,344K,1.23M,2021,2021,True,False,2026-12-25T03:33:41+10:00,end of loaded rows,not requested,Windows accessibility labels
+388,LEAFLESS TREE,UNCOMMON,SERIES FIVE,600,'+10 vUSD / DAY,'+10 vUSD / DAY,61.3K,219K,600,600,True,False,2026-12-25T03:53:08+10:00,end of loaded rows,not requested,Windows accessibility labels
+389,SPIDERWEB,EFFECT,SERIES FIVE,50,,,1.15M,4.1M,51,51,True,False,2026-12-25T03:16:00+10:00,end of loaded rows,not requested,Windows accessibility labels
+390,TOMBSTONE,RARE,SERIES FIVE,100,'+10% vUSD ON SECTORS,'+10% vUSD ON SECTORS,475K,1.7M,100,100,True,False,2026-12-25T03:46:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+391,VOODOO DOLL,EPIC,SERIES FIVE,50,'-5% vTC COSTS ON UPGRADES,'-5% vTC COSTS ON UPGRADES,852K,3.04M,50,50,True,False,2026-12-25T03:35:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+392,POISON,UNCOMMON,SERIES FIVE,600,'+8% ON BOTNET AUTOPLAY,'+8% ON BOTNET AUTOPLAY,81.8K,292K,600,600,True,False,2026-12-25T03:54:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+393,OWL,COMMON,SERIES FIVE,1500,'+1 OVERTAKE / HOUR ON SECTORS,'+1 OVERTAKE / HOUR ON SECTORS,43.3K,155K,1500,1500,True,False,2026-12-25T04:10:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+394,WITCH HAT,COMMON,SERIES FIVE,1500,'+250K vTC / DAY,'+250K vTC / DAY,82.5K,295K,1500,1500,True,False,2026-12-25T04:17:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+395,UNDEAD HAND,COMMON,SERIES FIVE,1500,'+10% DAILY MISSION REWARDS,'+10% DAILY MISSION REWARDS,45.4K,162K,1500,1500,True,False,2026-12-25T04:16:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+396,HOCKEY MASK,RARE,SERIES FIVE,100,'+15% vUSD ON HEISTS,'+15% vUSD ON HEISTS,349K,1.25M,118,100,True,False,2026-12-25T03:43:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+397,LEAFLESS TREE,ULTIMATE,SERIES FIVE,10,'+15% vUSD ON HEISTS,'+15% vUSD ON HEISTS,1.18M,4.2M,10,10,True,False,2026-12-25T03:12:37+10:00,fits owner panel,not requested,Windows accessibility labels
+398,SPIDERWEB,UNIQUE,SERIES FIVE,1,,,7.29M,26M,1,1,True,False,2026-12-25T03:19:55+10:00,fits owner panel,not requested,Windows accessibility labels
+399,TOMBSTONE,ULTIMATE,SERIES FIVE,10,'+15% vUSD ON SECTORS,'+15% vUSD ON SECTORS,948K,3.39M,10,10,True,False,2026-12-25T03:15:07+10:00,fits owner panel,not requested,Windows accessibility labels
+400,VOODO DOLL,UNIQUE,SERIES FIVE,1,'-8% vTC COSTS ON UPGRADES,'-8% vTC COSTS ON UPGRADES,2M,10M,1,1,True,False,2026-12-25T03:20:22+10:00,fits owner panel,not requested,Windows accessibility labels
+401,POISON,ULTIMATE,SERIES FIVE,10,'+10% ON BOTNET AUTOPLAY,'+10% ON BOTNET AUTOPLAY,1.05M,3.75M,10,10,True,False,2026-12-25T03:14:37+10:00,fits owner panel,not requested,Windows accessibility labels
+402,OWL,ULTIMATE,SERIES FIVE,10,'+2 OVERTAKES / HOUR ON SECTORS,'+2 OVERTAKES / HOUR ON SECTORS,1.73M,6.17M,10,10,True,False,2026-12-25T03:14:17+10:00,fits owner panel,not requested,Windows accessibility labels
+403,WITCH HAT,ULTIMATE,SERIES FIVE,10,'+1M vTC / DAY,'+1M vTC / DAY,628K,2.24M,10,10,True,False,2026-12-25T03:15:40+10:00,fits owner panel,not requested,Windows accessibility labels
+404,UNDEAD HAND,ULTIMATE,SERIES FIVE,10,'+15% DAILY MISSION REWARDS,'+15% DAILY MISSION REWARDS,350K,1.18M,10,10,True,False,2026-12-25T03:15:11+10:00,fits owner panel,not requested,Windows accessibility labels
+405,HOCKEY MASK,UNIQUE,SERIES FIVE,1,'+20% vUSD ON HEISTS,'+20% vUSD ON HEISTS,2.1M,7.5M,1,1,True,False,2026-12-25T03:18:25+10:00,fits owner panel,not requested,Windows accessibility labels
+406,LOAN,EPIC,SERIES FIVE,50,"'-5% vTC COSTS, +3 LEND/BORROW SLOTS","'-5% vTC COSTS, +3 LEND/BORROW SLOTS",372K,1.33M,50,50,True,False,2026-12-25T03:29:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+407,HANG LOOSE,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:18+10:00,fits owner panel,not requested,Windows accessibility labels
+408,SUPER CHICK,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:59+10:00,fits owner panel,not requested,Windows accessibility labels
+409,DRAGON,UNIQUE,SERIES FIVE,1,,,7M,25M,1,1,True,False,2026-12-25T03:17:39+10:00,fits owner panel,not requested,Windows accessibility labels
+410,SKULL,UNIQUE,SERIES FIVE,1,,,2.04M,7.28M,1,1,True,False,2026-12-25T03:19:46+10:00,fits owner panel,not requested,Windows accessibility labels
+411,A NEW NAME FAST,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:24+10:00,fits owner panel,not requested,Windows accessibility labels
+412,GLENDA,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:13+10:00,fits owner panel,not requested,Windows accessibility labels
+413,VOUCHER,BASIC,SERIES FIVE,0,'+12% BONUS ON EVERY VOUCHER,'+12% BONUS ON EVERY VOUCHER,0,0,1975,1975,True,False,2026-12-25T04:30:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+414,DEADDY,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:36+10:00,fits owner panel,not requested,Windows accessibility labels
+415,ROUTE 66,ULTIMATE,SERIES FIVE,15,'+15% vTC AND vUSD ON WEBSHOP,'+15% vTC AND vUSD ON WEBSHOP,350K,1.16M,15,15,True,False,2026-12-25T03:14:44+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+416,BOURBON,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:48+10:00,fits owner panel,not requested,Windows accessibility labels
+417,VALINOR,UNIQUE,SERIES FIVE,1,"Whitelist spot, +15% vUSD AND vTC ON WEBSHOP","Whitelist spot, +15% vUSD AND vTC ON WEBSHOP",2M,10M,1,1,True,False,2026-12-25T03:20:22+10:00,fits owner panel,not requested,Windows accessibility labels
+418,CPU,EPIC,SERIES FIVE,50,"'+50% SECTOR REWARDS, +50% vTC ON VOUCHER","'+50% SECTOR REWARDS, +50% vTC ON VOUCHER",486K,1.74M,50,50,True,False,2026-12-25T03:25:15+10:00,end of loaded rows,not requested,Windows accessibility labels
+419,CUSTOMS,UNIQUE,SERIES FIVE,1,,,38.8M,139M,1,1,True,False,2026-12-25T03:17:32+10:00,fits owner panel,not requested,Windows accessibility labels
+420,ARCADE,ULTIMATE,SERIES FIVE,5,'+50% ON vTC MINER,'+50% ON vTC MINER,1.06M,3.8M,6,6,True,False,2026-12-25T03:08:02+10:00,fits owner panel,not requested,Windows accessibility labels
+421,BURGER,ULTIMATE,SERIES FOUR,10,"'-12% vTC COSTS, + 30 SECTOR CREDITS DAILY","'-12% vTC COSTS, + 30 SECTOR CREDITS DAILY",350K,10M,10,10,True,False,2026-12-25T03:08:20+10:00,fits owner panel,not requested,Windows accessibility labels
+422,BURGER,EPIC,SERIES FIVE,50,"'-10% vTC COSTS, + 25 SECTOR CREDITS DAILY","'-10% vTC COSTS, + 25 SECTOR CREDITS DAILY",661K,2.36M,50,50,True,False,2026-12-25T03:24:51+10:00,end of loaded rows,not requested,Windows accessibility labels
+423,DONUT,ULTIMATE,SERIES FOUR,10,'+150 vUSD / DAY,'+150 vUSD / DAY,563K,2.01M,10,10,True,False,2026-12-25T03:08:58+10:00,fits owner panel,not requested,Windows accessibility labels
+424,DONUT,EPIC,SERIES FIVE,50,'+100 vUSD / DAY,'+100 vUSD / DAY,774K,2.76M,50,50,True,False,2026-12-25T03:25:29+10:00,end of loaded rows,not requested,Windows accessibility labels
+425,FRIES,UNIQUE,SERIES FOUR,1,X3 ALL VTC AND NETCOIN REWARDS ON NETCOIN MINER,X3 ALL VTC AND NETCOIN REWARDS ON NETCOIN MINER,2M,10M,1,1,True,False,2026-12-25T03:18:07+10:00,fits owner panel,not requested,Windows accessibility labels
+426,FRIES,RARE,SERIES FIVE,100,X2 ALL VTC AND NETCOIN REWARDS ON NETCOIN MINER,X2 ALL VTC AND NETCOIN REWARDS ON NETCOIN MINER,669K,2.39M,118,100,True,False,2026-12-25T03:40:30+10:00,end of loaded rows,not requested,Windows accessibility labels
+427,SANDWICH,UNIQUE,SERIES FOUR,1,'+25% OVERTAKE REWARDS ON SECTORS,'+25% OVERTAKE REWARDS ON SECTORS,2M,10M,1,1,True,False,2026-12-25T03:19:42+10:00,fits owner panel,not requested,Windows accessibility labels
+428,SANDWICH,RARE,SERIES FIVE,100,'+15% OVERTAKE REWARDS ON SECTORS,'+15% OVERTAKE REWARDS ON SECTORS,306K,1.09M,100,100,True,False,2026-12-25T03:45:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+429,PIZZA,BASIC,SERIES FIVE,0,'+30% SLOT AND WHEEL WINNINGS,'+30% SLOT AND WHEEL WINNINGS,0,0,1637,1637,True,False,2026-12-25T04:27:20+10:00,end of loaded rows,not requested,Windows accessibility labels
+430,PIZZA,ULTIMATE,SERIES FOUR,10,'+40% SLOT AND WHEEL WINNINGS,'+40% SLOT AND WHEEL WINNINGS,455K,1.63M,10,10,True,False,2026-12-25T03:14:36+10:00,fits owner panel,not requested,Windows accessibility labels
+431,MILKSHAKE,BASIC,SERIES FIVE,0,'+1 LP ON MONEY TOURNAMENT (100K SCORE OR ABOVE),'+1 LP ON MONEY TOURNAMENT (100K SCORE OR ABOVE),0,0,1402,1402,True,False,2026-12-25T04:25:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+432,MILKSHAKE,ULTIMATE,SERIES FOUR,10,'+2 LP ON MONEY TOURNAMENT (100K SCORE OR ABOVE),'+2 LP ON MONEY TOURNAMENT (100K SCORE OR ABOVE),7M,25M,10,10,True,False,2026-12-25T03:13:53+10:00,fits owner panel,not requested,Windows accessibility labels
+433,HOTDOG,BASIC,SERIES FIVE,0,'+15 SECTOR CREDITS DAILY,'+15 SECTOR CREDITS DAILY,0,0,1561,1561,True,False,2026-12-25T04:24:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+434,HOTDOG,UNIQUE,SERIES FOUR,1,'+25 SECTOR CREDITS DAILY,'+25 SECTOR CREDITS DAILY,8.47M,30.3M,1,1,True,False,2026-12-25T03:18:26+10:00,fits owner panel,not requested,Windows accessibility labels
+435,COKE,UNIQUE,SERIES FOUR,1,'-2 SECOND ON MINER,'-2 SECOND ON MINER,2M,10M,1,1,True,False,2026-12-25T03:17:23+10:00,fits owner panel,not requested,Windows accessibility labels
+436,COKE,BASIC,SERIES FIVE,0,'-1 SECOND ON MINER,'-1 SECOND ON MINER,0,0,2497,2497,True,False,2026-12-25T04:20:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+437,RUM,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:37+10:00,fits owner panel,not requested,Windows accessibility labels
+438,XMAS PACK,EPIC,SERIES FIVE,2500,LONG TAP TO OPEN (CONTAINING 3 vNFTs),LONG TAP TO OPEN (CONTAINING 3 vNFTs),97.5K,348K,2500,2500,True,False,2026-12-25T03:35:49+10:00,end of loaded rows,not requested,Windows accessibility labels
+439,56K MODEM,ULTIMATE,SERIES FIVE,5,"'-5% vTC PRICE, +2B BANK MAX","'-5% vTC PRICE, +2B BANK MAX",6.5M,23.2M,6,6,True,False,2026-12-25T03:07:56+10:00,fits owner panel,not requested,Windows accessibility labels
+440,TEA BAG,ULTIMATE,SERIES FIVE,10,"MT vUSD REWARD X3, +30% LP ON WEEKLY DEFACE TOURNAMENT","MT vUSD REWARD X3, +30% LP ON WEEKLY DEFACE TOURNAMENT",8.73M,31.2M,11,11,True,False,2026-12-25T03:15:06+10:00,fits owner panel,not requested,Windows accessibility labels
+441,FAN,EPIC,SERIES FIVE,50,"'+25% vTC FROM PACKAGES, +15% SOFTWARE UPGRADES","'+25% vTC FROM PACKAGES, +15% SOFTWARE UPGRADES",573K,2.05M,50,50,True,False,2026-12-25T03:26:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+442,PACKAGE [C],COMMON,SERIES FIVE,25000,LONG TAP TO OPEN,LONG TAP TO OPEN,1K,15K,2500,2500,True,True,2026-12-25T04:10:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+443,BOTNET,UNIQUE,SERIES FIVE,1,'+15% vTC REWARDS ON CHAPTERS,'+15% vTC REWARDS ON CHAPTERS,2M,10M,1,1,True,False,2026-12-25T03:16:47+10:00,fits owner panel,not requested,Windows accessibility labels
+444,LUCKY CHARM,UNIQUE,SERIES FIVE,1,'+40% ON ALL SLOT/WHEEL WINNINGS,'+40% ON ALL SLOT/WHEEL WINNINGS,2M,10M,1,1,True,False,2026-12-25T03:18:45+10:00,fits owner panel,not requested,Windows accessibility labels
+445,VOUCHER,UNIQUE,SERIES FIVE,1,'+20% ON EVERY VOUCHER,'+20% ON EVERY VOUCHER,2.2M,7.87M,1,1,True,False,2026-12-25T03:20:23+10:00,fits owner panel,not requested,Windows accessibility labels
+446,4G,UNIQUE,SERIES FIVE,1,'-10% vTC UPGRADE PRICE,'-10% vTC UPGRADE PRICE,2M,10M,1,1,True,False,2026-12-25T03:16:22+10:00,fits owner panel,not requested,Windows accessibility labels
+447,MISTLETOE,EPIC,SERIES FIVE,50,'-5% vTC COSTS ON UPGRADES,'-5% vTC COSTS ON UPGRADES,694K,2.48M,50,50,True,False,2026-12-25T03:32:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+448,ELF,COMMON,SERIES FIVE,1500,'+5% REWARDS ON SECTOR OVERTAKES,'+5% REWARDS ON SECTOR OVERTAKES,35.3K,126K,1500,1500,True,False,2026-12-25T04:03:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+449,GB HOUSE,RARE,SERIES FIVE,100,5 COMMON PACKAGES ON WEEKLY RESET,5 COMMON PACKAGES ON WEEKLY RESET,386K,1.38M,118,100,True,False,2026-12-25T03:40:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+450,GB MAN,COMMON,SERIES FIVE,1500,'+5 LP ON MONTHLY RESET,'+5 LP ON MONTHLY RESET,33K,118K,1500,1500,True,False,2026-12-25T04:05:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+451,STOCKING,COMMON,SERIES FIVE,1500,'+25 vUSD ON DAILY RESET,'+25 vUSD ON DAILY RESET,35.7K,127K,1500,1500,True,False,2026-12-25T04:15:44+10:00,end of loaded rows,not requested,Windows accessibility labels
+452,WRAPPING PAPER,COMMON,SERIES FIVE,1500,'+5% vTC ON BOTNET AUTOPLAY,'+5% vTC ON BOTNET AUTOPLAY,21.9K,78.3K,1500,1500,True,False,2026-12-25T04:17:46+10:00,end of loaded rows,not requested,Windows accessibility labels
+453,MITTENS,RARE,SERIES FIVE,100,DOUBLE 777 AND CLOVER WINNINGS ON SLOT,DOUBLE 777 AND CLOVER WINNINGS ON SLOT,225K,802K,100,100,True,False,2026-12-25T03:44:44+10:00,end of loaded rows,not requested,Windows accessibility labels
+454,FIREPLACE,EPIC,SERIES FIVE,50,'+10% ON vTC MINER,'+10% ON vTC MINER,612K,2.19M,50,50,True,False,2026-12-25T03:26:16+10:00,end of loaded rows,not requested,Windows accessibility labels
+455,NUTCRACKER,COMMON,SERIES FIVE,1500,'+25% vTC ON SAFES,'+25% vTC ON SAFES,32.3K,115K,1500,1500,True,False,2026-12-25T04:09:41+10:00,end of loaded rows,not requested,Windows accessibility labels
+456,MISTLETOE,ULTIMATE,SERIES FIVE,15,'-8% vTC COSTS ON UPGRADES,'-8% vTC COSTS ON UPGRADES,1.34M,4.77M,15,15,True,False,2026-12-25T03:13:54+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+457,ELF,ULTIMATE,SERIES FIVE,15,'+8% REWARDS ON SECTOR OVERTAKES,'+8% REWARDS ON SECTOR OVERTAKES,693K,2.47M,15,15,True,False,2026-12-25T03:09:10+10:00,no movement confirmed,not requested,Windows accessibility labels
+458,GB HOUSE,ULTIMATE,SERIES FIVE,15,10 COMMON PACKAGES ON WEEKLY RESET,10 COMMON PACKAGES ON WEEKLY RESET,806K,2.88M,15,15,True,False,2026-12-25T03:09:34+10:00,no movement confirmed,not requested,Windows accessibility labels
+459,GB MAN,ULTIMATE,SERIES FIVE,15,'+10 LP ON MONTHLY RESET,'+10 LP ON MONTHLY RESET,1.69M,6.05M,15,15,True,False,2026-12-25T03:09:37+10:00,no movement confirmed,not requested,Windows accessibility labels
+460,STOCKING,ULTIMATE,SERIES FIVE,15,'+50 vUSD ON DAILY RESET,'+50 vUSD ON DAILY RESET,1.28M,4.58M,15,15,True,False,2026-12-25T03:15:03+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+461,WRAPPING PAPER,ULTIMATE,SERIES FIVE,15,'+10% vTC ON BOTNET AUTOPLAY,'+10% vTC ON BOTNET AUTOPLAY,431K,1.54M,15,15,True,False,2026-12-25T03:15:41+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+462,MITTENS,ULTIMATE,SERIES FIVE,15,X2.5 777 AND CLOVER WINNINGS ON SLOT,X2.5 777 AND CLOVER WINNINGS ON SLOT,2.04M,7.27M,15,15,True,False,2026-12-25T03:13:56+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+463,FIREPLACE,ULTIMATE,SERIES FIVE,15,'+12% ON vTC MINER,'+12% ON vTC MINER,495K,1.77M,15,15,True,False,2026-12-25T03:09:21+10:00,no movement confirmed,not requested,Windows accessibility labels
+464,NUTCRACKER,ULTIMATE,SERIES FIVE,15,'+35% vTC ON SAFES,'+35% vTC ON SAFES,532K,1.9M,15,15,True,False,2026-12-25T03:14:07+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+465,PENROSE TRIANGLE,EPIC,SERIES FIVE,50,"'+33% ON vTC MINER, -33% DEFACE COOLDOWN","'+33% ON vTC MINER, -33% DEFACE COOLDOWN",327K,1.17M,50,50,True,False,2026-12-25T03:32:51+10:00,end of loaded rows,not requested,Windows accessibility labels
+466,SKULL MUG,ULTIMATE,SERIES FOUR,10,"'+20% vTC ON ALL PACKAGES, +2B BANK MAX","'+20% vTC ON ALL PACKAGES, +2B BANK MAX",1.45M,5.17M,10,10,True,False,2026-12-25T03:14:54+10:00,fits owner panel,not requested,Windows accessibility labels
+467,ACEEE,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:27+10:00,fits owner panel,not requested,Windows accessibility labels
+468,RIP DOME,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:35+10:00,fits owner panel,not requested,Windows accessibility labels
+469,PENROSE TRIANGLE,BASIC,SERIES FIVE,0,'-33% DEFACE COOLDOWN,'-33% DEFACE COOLDOWN,0,0,1458,1458,True,False,2026-12-25T04:26:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+470,IBOT,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:29+10:00,fits owner panel,not requested,Windows accessibility labels
+471,THANKSGIVING,UNIQUE,SERIES FIVE,1,'+12% ON vTC MINER,'+12% ON vTC MINER,2M,10M,1,1,True,False,2026-12-25T03:20:02+10:00,fits owner panel,not requested,Windows accessibility labels
+472,THANKSGIVING,EPIC,SERIES FIVE,50,'+10% ON vTC MINER,'+10% ON vTC MINER,516K,1.84M,51,51,True,False,2026-12-25T03:34:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+473,EMERALD-X,UNCOMMON,SERIES FIVE,500,'+8% vUSD ON SECTORS,'+8% vUSD ON SECTORS,102K,365K,500,500,True,False,2026-12-25T03:50:59+10:00,end of loaded rows,not requested,Windows accessibility labels
+474,HELIX CUBE,RARE,SERIES FIVE,100,'+1 OVERTAKE / HOUR,'+1 OVERTAKE / HOUR,99.9K,357K,118,100,True,False,2026-12-25T03:43:18+10:00,end of loaded rows,not requested,Windows accessibility labels
+475,DROPLET,ULTIMATE,SERIES FIVE,15,'+1 DROPLET ON WEEKLY RESET,'+1 DROPLET ON WEEKLY RESET,438K,1.56M,15,15,True,False,2026-12-25T03:08:59+10:00,no movement confirmed,not requested,Windows accessibility labels
+476,VM-BOT,ULTIMATE,SERIES FIVE,10,"AUTOCLAIM ON vTC MINER, +20% vTC MINER","AUTOCLAIM ON vTC MINER, +20% vTC MINER",2.95M,10.5M,10,10,True,False,2026-12-25T03:15:30+10:00,fits owner panel,not requested,Windows accessibility labels
+477,FREE SPIN,BASIC,SERIES FIVE,0,10% TO TRIGGER A FREE SLOT RESPIN,10% TO TRIGGER A FREE SLOT RESPIN,0,0,1433,1433,True,False,2026-12-25T04:24:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+478,NODES,BASIC,SERIES FIVE,0,'+40% ON BOTNET CHAPTERS,'+40% ON BOTNET CHAPTERS,0,0,1634,1634,True,False,2026-12-25T04:26:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+479,WALNUT,ULTIMATE,SERIES FIVE,50,'-10% vTC COSTS,'-10% vTC COSTS,1.2M,4.29M,50,50,True,False,2026-12-25T03:15:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+480,SNOWMOBILE,ULTIMATE,SERIES FIVE,10,'+30% vTC ON INSTSTANTPLAY AND INSTANTSPIN,'+30% vTC ON INSTSTANTPLAY AND INSTANTSPIN,510K,1.82M,10,10,True,False,2026-12-25T03:15:00+10:00,fits owner panel,not requested,Windows accessibility labels
+481,FAIRY,EPIC,SERIES FIVE,50,"'+20% vTC ON BOTNET, +50% vUSD ON HEISTS","'+20% vTC ON BOTNET, +50% vUSD ON HEISTS",910K,3.25M,50,50,True,False,2026-12-25T03:26:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+482,MP-BOT,ULTIMATE,SERIES FIVE,25,MONTHPASS AUTOCLAIM,MONTHPASS AUTOCLAIM,956K,3.41M,25,25,True,False,2026-12-25T03:14:02+10:00,end of loaded rows,not requested,Windows accessibility labels
+483,MATRIX,EFFECT,SERIES FIVE,50,MATRIX TEXT EFFECT,MATRIX TEXT EFFECT,2.1M,7.51M,51,51,True,False,2026-12-25T03:15:54+10:00,end of loaded rows,not requested,Windows accessibility labels
+484,XMAS STAR,ULTIMATE,SERIES FIVE,5,UNLIMITED MONTH PASS,UNLIMITED MONTH PASS,10.9M,39.1M,5,5,True,False,2026-12-25T03:15:45+10:00,fits owner panel,not requested,Windows accessibility labels
+485,FISHCHUNX,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:58+10:00,fits owner panel,not requested,Windows accessibility labels
+486,2025,EPIC,SERIES FIVE,50,"'+1 vUSD / BLOCK, +40% ON vTC MINER","'+1 vUSD / BLOCK, +40% ON vTC MINER",599K,2.14M,50,50,True,False,2026-12-25T03:20:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+487,TOP 50 '24,EPIC,SERIES FIVE,50,'+10 LP ON WEEKLY RESET,'+10 LP ON WEEKLY RESET,815K,2.91M,50,50,True,False,2026-12-25T03:34:42+10:00,end of loaded rows,not requested,Windows accessibility labels
+488,CLINT,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:17:19+10:00,fits owner panel,not requested,Windows accessibility labels
+489,BASKETBALL,ULTIMATE,SERIES FIVE,15,"'+15% vTC AND vUSD ON WEBSHOP, +20% ON MONTH PASS","'+15% vTC AND vUSD ON WEBSHOP, +20% ON MONTH PASS",1.91M,6.81M,15,15,True,False,2026-12-25T03:08:04+10:00,no movement confirmed,not requested,Windows accessibility labels
+490,BSOD,ULTIMATE,SERIES FIVE,15,"'+40% vTC ON BOTNET, +20% ON vTC MINER","'+40% vTC ON BOTNET, +20% ON vTC MINER",2.2M,7.84M,15,15,True,False,2026-12-25T03:08:17+10:00,no movement confirmed,not requested,Windows accessibility labels
+491,DROPLET,LEGENDARY,SERIES FIVE,5,"'+1 DROPLET ON WEEKLY RESET, 50% CHANCE ON ANOTHER ONE","'+1 DROPLET ON WEEKLY RESET, 50% CHANCE ON ANOTHER ONE",12.3M,44M,5,5,True,False,2026-12-25T03:05:17+10:00,supply limit reached,not requested,Windows accessibility labels
+492,MAGIC LAMP,EPIC,SERIES FIVE,50,ENABLES THE LAMP COMMAND,ENABLES THE LAMP COMMAND,921K,3.29M,51,51,True,False,2026-12-25T03:30:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+493,MAGIC LAMP,UNIQUE,SERIES FIVE,1,'+20% ON vTC AND vUSD ON LAMP COMMAND,'+20% ON vTC AND vUSD ON LAMP COMMAND,2M,10M,1,1,True,False,2026-12-25T03:18:49+10:00,fits owner panel,not requested,Windows accessibility labels
+494,2025,UNIQUE,SERIES FIVE,1,"'+1 vUSD / BLOCK, +60% ON vTC MINER","'+1 vUSD / BLOCK, +60% ON vTC MINER",2M,10M,1,1,True,False,2026-12-25T03:16:19+10:00,fits owner panel,not requested,Windows accessibility labels
+495,GPU,UNIQUE,SERIES FIVE,1,"'-1 SEC ON MINER, +25% ON ALL SPINS","'-1 SEC ON MINER, +25% ON ALL SPINS",2M,10M,1,1,True,False,2026-12-25T03:18:14+10:00,fits owner panel,not requested,Windows accessibility labels
+496,EFFICIENCY,UNIQUE,SERIES FIVE,1,TRIPLE LP ON DAILYS AND MONEY TOURNAMENTS,TRIPLE LP ON DAILYS AND MONEY TOURNAMENTS,6.3M,22.5M,1,1,True,False,2026-12-25T03:17:47+10:00,fits owner panel,not requested,Windows accessibility labels
+497,GAMEPAD,ULTIMATE,SERIES FIVE,15,"'+25% ON MONTH PASS, +1 vUSD / BLOCK","'+25% ON MONTH PASS, +1 vUSD / BLOCK",1.5M,5.35M,15,15,True,False,2026-12-25T03:09:29+10:00,no movement confirmed,not requested,Windows accessibility labels
+498,KEYCARD,ULTIMATE,SERIES FIVE,25,VIP TIER 4,VIP TIER 4,3.1M,11.1M,25,25,True,False,2026-12-25T03:12:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+499,TYPO,LEGENDARY,SERIES FIVE,5,ALL TEXT EFFECTS (EXCL. CUSTOM ONES),ALL TEXT EFFECTS (EXCL. CUSTOM ONES),1.5M,20M,5,5,True,False,2026-12-25T03:07:37+10:00,fits owner panel,not requested,Windows accessibility labels
+500,GAMING CHAIR,EPIC,SERIES FIVE,50,"'-1 SECOND ON LOG EDITING AND MINER, +40% SAFE REWARDS","'-1 SECOND ON LOG EDITING AND MINER, +40% SAFE REWARDS",746K,2.67M,50,50,True,False,2026-12-25T03:26:28+10:00,end of loaded rows,not requested,Windows accessibility labels
+501,CRACK IT,BASIC,SERIES FIVE,0,'-20% BRUTEFORCE TIME,'-20% BRUTEFORCE TIME,0,0,1672,1672,True,False,2026-12-25T04:21:29+10:00,end of loaded rows,not requested,Windows accessibility labels
+502,SC-BOT,ULTIMATE,SERIES FIVE,15,AUTO CLAIM OF SAFES,AUTO CLAIM OF SAFES,350K,1.25M,15,15,True,False,2026-12-25T03:14:50+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+503,CROWBAR,ULTIMATE,SERIES FIVE,50,DOUBLE vUSD ON HEISTS,DOUBLE vUSD ON HEISTS,1.52M,5.41M,50,50,True,False,2026-12-25T03:08:50+10:00,end of loaded rows,not requested,Windows accessibility labels
+504,ANTENNA,EPIC,SERIES FIVE,50,'-5% vTC COSTS,'-5% vTC COSTS,362K,1.29M,50,50,True,False,2026-12-25T03:24:39+10:00,end of loaded rows,not requested,Windows accessibility labels
+505,PACKAGE [L],LEGENDARY,SERIES FIVE,100,,,2.92M,10.4M,118,100,True,False,2026-12-25T04:31:52+10:00,end of loaded rows,not requested,Windows accessibility labels
+506,BOUNTY HUNTER,ULTIMATE,SERIES FIVE,15,DOUBLE BOUNTY REWARDS,DOUBLE BOUNTY REWARDS,3.04M,10.9M,15,15,True,False,2026-12-25T03:08:14+10:00,no movement confirmed,not requested,Windows accessibility labels
+507,COMPETITOR,EPIC,SERIES FIVE,50,"'+25% vTC ON MT, DF AND CREW WEEKLY REWARDS","'+25% vTC ON MT, DF AND CREW WEEKLY REWARDS",340K,1.22M,50,50,True,False,2026-12-25T03:25:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+508,CMD-BOT,ULTIMATE,SERIES FIVE,10,"AUTOMATED DAILY, LAMP AND CANDY COMMANDS ON DAILY RESET","AUTOMATED DAILY, LAMP AND CANDY COMMANDS ON DAILY RESET",1.9M,6.79M,10,10,True,False,2026-12-25T03:08:42+10:00,fits owner panel,not requested,Windows accessibility labels
+509,LOFTUS-CHEEK,UNIQUE,SERIES FIVE,1,"'+1 DROPLET / WEEK, -15% vTC COSTS","'+1 DROPLET / WEEK, -15% vTC COSTS",7.17M,25.6M,1,1,True,False,2026-12-25T03:18:44+10:00,fits owner panel,not requested,Windows accessibility labels
+510,DIAMOND TICKET,LEGENDARY,SERIES FIVE,5,ALL MONTH PASS EFFECTS,ALL MONTH PASS EFFECTS,1.5M,20M,5,5,True,False,2026-12-25T03:04:57+10:00,supply limit reached,not requested,Windows accessibility labels
+511,SMARTPHONE,EPIC,SERIES FIVE,50,'+10% ON vTC MINER,'+10% ON vTC MINER,1.29M,4.59M,50,50,True,False,2026-12-25T03:33:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+512,AI-CHIP,LEGENDARY,SERIES FIVE,5,ALL BOT EFFECTS,ALL BOT EFFECTS,1.5M,20M,10,5,True,False,2026-12-25T03:23:44+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+513,X-NET,LEGENDARY,SERIES FIVE,5,ALL BOTNET EFFECTS,ALL BOTNET EFFECTS,1.5M,20M,5,5,True,False,2026-12-25T03:07:52+10:00,fits owner panel,not requested,Windows accessibility labels
+514,CARABINER,ULTIMATE,SERIES FIVE,15,"'+15% ON WEBSHOP, +30% ON vTC PACKAGES, +2 LP ON JACKPOT BLOCKS","'+15% ON WEBSHOP, +30% ON vTC PACKAGES, +2 LP ON JACKPOT BLOCKS",1.88M,6.7M,15,15,True,False,2026-12-25T03:08:34+10:00,no movement confirmed,not requested,Windows accessibility labels
+515,SPY,RARE,SERIES FIVE,100,'+5 SPYWARE SLOTS,'+5 SPYWARE SLOTS,204K,728K,100,100,True,False,2026-12-25T03:46:08+10:00,end of loaded rows,not requested,Windows accessibility labels
+516,ANTENNA,UNIQUE,SERIES FIVE,1,'-8% vTC COSTS,'-8% vTC COSTS,2M,10M,1,1,True,False,2026-12-25T03:16:31+10:00,fits owner panel,not requested,Windows accessibility labels
+517,COMPETITOR,UNIQUE,SERIES FIVE,1,"'+30% vTC ON MT, DF AND CREW WEEKLY REWARDS","'+30% vTC ON MT, DF AND CREW WEEKLY REWARDS",2M,10M,1,1,True,False,2026-12-25T03:17:27+10:00,fits owner panel,not requested,Windows accessibility labels
+518,FAN,UNIQUE,SERIES FIVE,1,"'+30% vTC FROM PACKAGES, +18% SOFTWARE UPGRADES","'+30% vTC FROM PACKAGES, +18% SOFTWARE UPGRADES",2M,10M,1,1,True,False,2026-12-25T03:17:55+10:00,fits owner panel,not requested,Windows accessibility labels
+519,CPU,UNIQUE,SERIES FIVE,1,"'+65% SECTOR REWARDS, +65% vTC ON VOUCHER","'+65% SECTOR REWARDS, +65% vTC ON VOUCHER",2M,10M,1,1,True,False,2026-12-25T03:17:29+10:00,fits owner panel,not requested,Windows accessibility labels
+520,LOAN,UNIQUE,SERIES FIVE,1,"'-6% vTC COSTS, +5 LEND/BORROW SLOTS","'-6% vTC COSTS, +5 LEND/BORROW SLOTS",2M,10M,1,1,True,False,2026-12-25T03:18:41+10:00,fits owner panel,not requested,Windows accessibility labels
+521,CHEESE,UNIQUE,SERIES FIVE,1,"VIP TIER 4, -5% vTC COSTS","VIP TIER 4, -5% vTC COSTS",2M,10M,1,1,True,False,2026-12-25T03:17:15+10:00,fits owner panel,not requested,Windows accessibility labels
+522,WATER GUN,UNIQUE,SERIES FIVE,1,"'+2 LP / DAY, -18% vTC COSTS","'+2 LP / DAY, -18% vTC COSTS",2M,10M,1,1,True,False,2026-12-25T03:20:24+10:00,fits owner panel,not requested,Windows accessibility labels
+523,POOL,UNIQUE,SERIES FIVE,1,'-2 SECOND ON MINER,'-2 SECOND ON MINER,2M,10M,1,1,True,False,2026-12-25T03:19:23+10:00,fits owner panel,not requested,Windows accessibility labels
+524,EDITOR,UNIQUE,SERIES FIVE,1,'-80% LOG EDITING TIME,'-80% LOG EDITING TIME,2M,10M,1,1,True,False,2026-12-25T03:17:46+10:00,fits owner panel,not requested,Windows accessibility labels
+525,CATALYST,UNIQUE,SERIES FIVE,1,"'-8% vTC UPGRADE COSTS, +50% MISSION REWARDS","'-8% vTC UPGRADE COSTS, +50% MISSION REWARDS",2M,10M,1,1,True,False,2026-12-25T03:17:12+10:00,fits owner panel,not requested,Windows accessibility labels
+526,ROUTER,UNIQUE,SERIES FIVE,1,"'-10% vTC COSTS, +45% vTC ON BOTNET CHAPTERS","'-10% vTC COSTS, +45% vTC ON BOTNET CHAPTERS",2M,10M,1,1,True,False,2026-12-25T03:19:36+10:00,fits owner panel,not requested,Windows accessibility labels
+527,BATTERY,UNIQUE,SERIES FIVE,1,'+350 MAX BOTNET ENERGY,'+350 MAX BOTNET ENERGY,2M,10M,1,1,True,False,2026-12-25T03:16:40+10:00,fits owner panel,not requested,Windows accessibility labels
+528,BOMB,UNIQUE,SERIES FIVE,1,'+15% vTC ON BOMB PACKS,'+15% vTC ON BOMB PACKS,2M,10M,1,1,True,False,2026-12-25T03:16:46+10:00,fits owner panel,not requested,Windows accessibility labels
+529,REPEATER,EPIC,SERIES FIVE,50,"'+20% ON BOTNET, JACKPOT BLOCKS AND MONTH PASS","'+20% ON BOTNET, JACKPOT BLOCKS AND MONTH PASS",406K,1.45M,50,50,True,False,2026-12-25T03:32:58+10:00,end of loaded rows,not requested,Windows accessibility labels
+530,FLIPPER,BASIC,SERIES FIVE,0,5% CHANCE TO REFILL A MINED BLOCK,5% CHANCE TO REFILL A MINED BLOCK,0,0,1308,1308,True,False,2026-12-25T04:23:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+531,FLIPPER,ULTIMATE,SERIES FIVE,15,15% CHANCE TO REFILL A MINED BLOCK,15% CHANCE TO REFILL A MINED BLOCK,735K,2.63M,15,15,True,False,2026-12-25T03:09:24+10:00,no movement confirmed,not requested,Windows accessibility labels
+532,KEYLOGGER,EPIC,SERIES FIVE,50,"'-5% vTC COSTS, -1 SEC ON MINER","'-5% vTC COSTS, -1 SEC ON MINER",393K,1.4M,50,50,True,False,2026-12-25T03:29:17+10:00,end of loaded rows,not requested,Windows accessibility labels
+533,COLORED,UNIQUE,SERIES FIVE,1,CUSTOM HEIST COLOR,CUSTOM HEIST COLOR,2M,10M,1,1,True,False,2026-12-25T03:17:24+10:00,fits owner panel,not requested,Windows accessibility labels
+534,WALLET,ULTIMATE,SERIES FIVE,15,'+15% LP ON WEBSHOP,'+15% LP ON WEBSHOP,1.29M,4.6M,15,15,True,False,2026-12-25T03:15:31+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+535,ACCELERATOR,ULTIMATE,SERIES FIVE,15,"'-10% vTC COSTS, +2 LP / DAY","'-10% vTC COSTS, +2 LP / DAY",1.68M,6.01M,15,15,True,False,2026-12-25T03:07:59+10:00,no movement confirmed,not requested,Windows accessibility labels
+536,LOCKPICKING,EPIC,SERIES FIVE,50,"'+5 LP / DAY, +1 vUSD / BLOCK","'+5 LP / DAY, +1 vUSD / BLOCK",1.16M,4.13M,50,50,True,False,2026-12-25T03:29:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+537,GASMASK,EPIC,SERIES FIVE,50,"'+50% ON VOUCHER, 1 EPIC PACKAGE / WEEK (AUTOCONSUME)","'+50% ON VOUCHER, 1 EPIC PACKAGE / WEEK (AUTOCONSUME)",501K,1.79M,50,50,True,False,2026-12-25T03:26:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+538,GASMASK,UNIQUE,SERIES FIVE,1,"'+60% ON VOUCHER, 1 EPIC PACKAGE / WEEK (AUTOCONSUME)","'+60% ON VOUCHER, 1 EPIC PACKAGE / WEEK (AUTOCONSUME)",2M,10M,1,1,True,False,2026-12-25T03:18:10+10:00,fits owner panel,not requested,Windows accessibility labels
+539,EASTER EGG,EPIC,SERIES FIVE,2500,OPEN TO GET 3 RANDOM EASTER vNFTs,OPEN TO GET 3 RANDOM EASTER vNFTs,357K,1.27M,2494,2494,True,False,2026-12-25T03:21:57+10:00,end of loaded rows,not requested,Windows accessibility labels
+540,DANGER,EPIC,SERIES FIVE,50,"'+15% vTC ON VOUCHERS, 5% OFF ON LOYALTY vNFTs","'+15% vTC ON VOUCHERS, 5% OFF ON LOYALTY vNFTs",1.1M,3.92M,50,50,True,False,2026-12-25T03:25:24+10:00,end of loaded rows,not requested,Windows accessibility labels
+541,REDEEM,RARE,SERIES FIVE,100,'+15% vTC ON VOUCHER,'+15% vTC ON VOUCHER,395K,1.41M,100,100,True,False,2026-12-25T03:45:24+10:00,end of loaded rows,not requested,Windows accessibility labels
+542,EXCAVATOR,LEGENDARY,SERIES FIVE,5,ALL NETCOIN MINER EFFECTS,ALL NETCOIN MINER EFFECTS,2.1M,7.5M,6,6,True,False,2026-12-25T03:05:21+10:00,supply limit reached,not requested,Windows accessibility labels
+543,LUCKY DICE,EPIC,SERIES FIVE,50,DAILY DICE COMMAND,DAILY DICE COMMAND,1.65M,5.9M,50,50,True,False,2026-12-25T03:30:29+10:00,end of loaded rows,not requested,Windows accessibility labels
+544,3D PRINTER,EPIC,SERIES FIVE,50,PRINTING ONE RANDOM vTC PACKAGE PER DAY,PRINTING ONE RANDOM vTC PACKAGE PER DAY,2.02M,7.22M,50,50,True,False,2026-12-25T03:20:39+10:00,end of loaded rows,not requested,Windows accessibility labels
+545,LEI LEI,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:39+10:00,fits owner panel,not requested,Windows accessibility labels
+546,PANDA,UNIQUE,SERIES FIVE,1,"1 SNFT CREDIT / MONTH, +100 LP / MONTH","1 SNFT CREDIT / MONTH, +100 LP / MONTH",2M,10M,1,1,True,False,2026-12-25T03:19:17+10:00,fits owner panel,not requested,Windows accessibility labels
+547,MICRO SD,EPIC,SERIES FIVE,50,"'-10% vTC COSTS, +1 vUSD / BLOCK, +25% ON vTC PACKAGES","'-10% vTC COSTS, +1 vUSD / BLOCK, +25% ON vTC PACKAGES",658K,2.35M,50,50,True,False,2026-12-25T03:30:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+548,LOCKPICKING,UNIQUE,SERIES FIVE,1,"6 LP / DAY, +2 vUSD / BLOCK","6 LP / DAY, +2 vUSD / BLOCK",2M,10M,1,1,True,False,2026-12-25T03:18:43+10:00,fits owner panel,not requested,Windows accessibility labels
+549,DANGER,UNIQUE,SERIES FIVE,1,"'+20% ON vTC VOUCHER, 7% OFF ON LOYALTY vNFTs","'+20% ON vTC VOUCHER, 7% OFF ON LOYALTY vNFTs",2M,10M,1,1,True,False,2026-12-25T03:17:35+10:00,fits owner panel,not requested,Windows accessibility labels
+550,SMARTWATCH,EPIC,SERIES FIVE,50,'+40% ON MONTH PASS,'+40% ON MONTH PASS,1.39M,4.98M,50,50,True,False,2026-12-25T03:33:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+551,SMARTWATCH,ULTIMATE,SERIES FIVE,15,'+75% ON MONTH PASS,'+75% ON MONTH PASS,556K,1.99M,15,15,True,False,2026-12-25T03:14:55+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+552,SMARTWATCH,LEGENDARY,SERIES FIVE,10,'+100% ON MONTH PASS,'+100% ON MONTH PASS,2.1M,7.5M,10,10,True,False,2026-12-25T03:07:25+10:00,fits owner panel,not requested,Windows accessibility labels
+553,LAUNDERING,LEGENDARY,SERIES FIVE,5,ALL VOUCHER EFFECTS,ALL VOUCHER EFFECTS,1.5M,20M,5,5,True,False,2026-12-25T03:05:54+10:00,supply limit reached,not requested,Windows accessibility labels
+554,COUPON,ULTIMATE,SERIES FIVE,100,'+40% vTC ON VOUCHER,'+40% vTC ON VOUCHER,1.43M,5.1M,100,100,True,False,2026-12-25T03:08:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+555,VIP 2,ULTIMATE,SERIES FIVE,100,VIP TIER 2,VIP TIER 2,2.97M,10.6M,100,100,True,False,2026-12-25T03:15:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+556,VIP 3,ULTIMATE,SERIES FIVE,100,VIP TIER 3,VIP TIER 3,2.78M,9.94M,100,100,True,False,2026-12-25T03:15:24+10:00,end of loaded rows,not requested,Windows accessibility labels
+557,LUCKY DICE,UNIQUE,SERIES FIVE,1,6 LP / 7.5K vUSD / 750 vUSD / 7.5M vTC / 20M vTC,6 LP / 7.5K vUSD / 750 vUSD / 7.5M vTC / 20M vTC,2M,10M,1,1,True,False,2026-12-25T03:18:46+10:00,fits owner panel,not requested,Windows accessibility labels
+558,ACCELERATOR,UNIQUE,SERIES FIVE,1,"'-12% vTC COSTS, +4 LP / DAY","'-12% vTC COSTS, +4 LP / DAY",2.45M,8.75M,1,1,True,False,2026-12-25T03:16:26+10:00,fits owner panel,not requested,Windows accessibility labels
+559,LASER PEN,EPIC,SERIES FIVE,50,"'+20% ON PACKAGES, +15 LP / WEEK","'+20% ON PACKAGES, +15 LP / WEEK",1.71M,6.1M,50,50,True,False,2026-12-25T03:29:19+10:00,end of loaded rows,not requested,Windows accessibility labels
+560,PIGEON,COMMON,SERIES FIVE,2980,'+15% ON MISSION REWARDS,'+15% ON MISSION REWARDS,26.4K,94.2K,2500,2500,True,True,2026-12-25T04:11:43+10:00,end of loaded rows,not requested,Windows accessibility labels
+561,EASTER CHICK,RARE,SERIES FIVE,100,'-8% vTC COSTS,'-8% vTC COSTS,404K,1.44M,118,100,True,False,2026-12-25T03:40:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+562,EGG CUP,COMMON,SERIES FIVE,2000,'+5% ON vTC MINER,'+5% ON vTC MINER,26.4K,94.2K,2000,2000,True,False,2026-12-25T04:02:10+10:00,end of loaded rows,not requested,Windows accessibility labels
+563,CANDY BUNNY,RARE,SERIES FIVE,100,'+10% ON VOUCHER,'+10% ON VOUCHER,429K,1.53M,100,100,True,False,2026-12-25T03:37:26+10:00,end of loaded rows,not requested,Windows accessibility labels
+564,BUTTERFLY,EPIC,SERIES FIVE,50,'+10% ON MONTH PASS,'+10% ON MONTH PASS,612K,2.19M,50,50,True,False,2026-12-25T03:24:54+10:00,end of loaded rows,not requested,Windows accessibility labels
+565,LAMB,COMMON,SERIES FIVE,2000,'+25% vUSD ON SECTOR OVERTAKES,'+25% vUSD ON SECTOR OVERTAKES,46.8K,167K,2000,2000,True,False,2026-12-25T04:06:51+10:00,end of loaded rows,not requested,Windows accessibility labels
+566,TULIP,RARE,SERIES FIVE,100,'-1 SECOND ON MINER,'-1 SECOND ON MINER,796K,2.84M,100,100,True,False,2026-12-25T03:46:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+567,CANDLE,EPIC,SERIES FIVE,50,'+10% ON PACKAGES,'+10% ON PACKAGES,771K,2.75M,50,50,True,False,2026-12-25T03:24:56+10:00,end of loaded rows,not requested,Windows accessibility labels
+568,PIGEON,ULTIMATE,SERIES FIVE,15,'+25% ON MISSION REWARDS,'+25% ON MISSION REWARDS,805K,2.88M,15,15,True,False,2026-12-25T03:14:34+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+569,EASTER CHICK,ULTIMATE,SERIES FIVE,15,'-10% vTC COSTS,'-10% vTC COSTS,776K,2.77M,15,15,True,False,2026-12-25T03:09:02+10:00,no movement confirmed,not requested,Windows accessibility labels
+570,EGG CUP,ULTIMATE,SERIES FIVE,15,'+10% ON vTC MINER,'+10% ON vTC MINER,745K,2.66M,15,15,True,False,2026-12-25T03:09:07+10:00,no movement confirmed,not requested,Windows accessibility labels
+571,CANDY BUNNY,ULTIMATE,SERIES FIVE,15,'+15% ON VOUCHER,'+15% ON VOUCHER,1.05M,3.74M,15,15,True,False,2026-12-25T03:08:32+10:00,no movement confirmed,not requested,Windows accessibility labels
+572,BUTTERFLY,ULTIMATE,SERIES FIVE,15,'+15% ON MONTH PASS,'+15% ON MONTH PASS,1.26M,4.5M,15,15,True,False,2026-12-25T03:08:22+10:00,no movement confirmed,not requested,Windows accessibility labels
+573,LAMB,ULTIMATE,SERIES FIVE,15,'+50% vUSD ON SECTOR OVERTAKES,'+50% vUSD ON SECTOR OVERTAKES,1.28M,4.57M,15,15,True,False,2026-12-25T03:12:35+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+574,TULIP,ULTIMATE,SERIES FIVE,15,'-2 SECONDS ON MINER,'-2 SECONDS ON MINER,1.06M,3.78M,15,15,True,False,2026-12-25T03:15:10+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+575,CANDLE,ULTIMATE,SERIES FIVE,15,'+15% ON PACKAGES,'+15% ON PACKAGES,640K,2.28M,15,15,True,False,2026-12-25T03:08:27+10:00,no movement confirmed,not requested,Windows accessibility labels
+576,GROWTH,EPIC,SERIES FIVE,50,"2 LP / DAY, 3% OFF ON LOYALTY SHOP, +20% ON vTC PACKAGES","2 LP / DAY, 3% OFF ON LOYALTY SHOP, +20% ON vTC PACKAGES",1.01M,3.6M,50,50,True,False,2026-12-25T03:27:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+577,GROWTH,ULTIMATE,SERIES FIVE,15,"5 LP / DAY, 6% OFF ON LOYALTY SHOP, +30% ON vTC PACKAGES","5 LP / DAY, 6% OFF ON LOYALTY SHOP, +30% ON vTC PACKAGES",350K,10M,15,15,True,False,2026-12-25T03:10:43+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+578,BURRITO,ULTIMATE,SERIES FIVE,10,'-10% vTC COSTS,'-10% vTC COSTS,350K,10M,10,10,True,False,2026-12-25T03:08:21+10:00,fits owner panel,not requested,Windows accessibility labels
+579,CANDY BAR,ULTIMATE,SERIES FIVE,15,'+30% vTC FROM PACKAGES,'+30% vTC FROM PACKAGES,1.05M,3.75M,15,15,True,False,2026-12-25T03:08:29+10:00,no movement confirmed,not requested,Windows accessibility labels
+580,ENERGY DRINK,LEGENDARY,SERIES FIVE,5,"'+50% ON MONTH PASS, -10% vTC COSTS, +25% vTC ON PACKAGES","'+50% ON MONTH PASS, -10% vTC COSTS, +25% vTC ON PACKAGES",1.5M,20M,5,5,True,False,2026-12-25T03:05:19+10:00,supply limit reached,not requested,Windows accessibility labels
+581,GUMMIES,ULTIMATE,SERIES FIVE,15,'+15M vTC / DAY,'+15M vTC / DAY,3.48M,12.4M,15,15,True,False,2026-12-25T03:10:44+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+582,INSTANT NOODLES,ULTIMATE,SERIES FIVE,15,'+15K vUSD / DAY,'+15K vUSD / DAY,2.35M,8.4M,15,15,True,False,2026-12-25T03:10:50+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+583,BURRITO,UNIQUE,SERIES FIVE,1,'-15% vTC COSTS,'-15% vTC COSTS,2M,10M,1,1,True,False,2026-12-25T03:16:52+10:00,fits owner panel,not requested,Windows accessibility labels
+584,CANDY BAR,UNIQUE,SERIES FIVE,1,'+45% vTC FROM PACKAGES,'+45% vTC FROM PACKAGES,2M,10M,1,1,True,False,2026-12-25T03:17:03+10:00,fits owner panel,not requested,Windows accessibility labels
+585,ENERGY DRINK,UNIQUE,SERIES FIVE,1,"'+65% ON MONTH PASS, -12% vTC COSTS, +40% vTC ON PACKAGES","'+65% ON MONTH PASS, -12% vTC COSTS, +40% vTC ON PACKAGES",2M,10M,1,1,True,False,2026-12-25T03:17:52+10:00,fits owner panel,not requested,Windows accessibility labels
+586,GUMMIES,UNIQUE,SERIES FIVE,1,'+20M vTC / DAY,'+20M vTC / DAY,2M,10M,1,1,True,False,2026-12-25T03:18:15+10:00,fits owner panel,not requested,Windows accessibility labels
+587,INSTANT NOODLES,UNIQUE,SERIES FIVE,1,'+20K vUSD / DAY,'+20K vUSD / DAY,2M,10M,1,1,True,False,2026-12-25T03:18:32+10:00,fits owner panel,not requested,Windows accessibility labels
+588,CRYSTAL BALL,UNIQUE,SERIES FIVE,1,"'+60% vTC ON WHEEL/SLOT, +1 vUSD / BLOCK","'+60% vTC ON WHEEL/SLOT, +1 vUSD / BLOCK",2M,10M,1,1,True,False,2026-12-25T03:17:31+10:00,fits owner panel,not requested,Windows accessibility labels
+589,CRYSTAL BALL,EPIC,SERIES FIVE,50,"'+40% vTC ON WHEEL/SLOT, +1 vUSD / BLOCK","'+40% vTC ON WHEEL/SLOT, +1 vUSD / BLOCK",1.55M,5.53M,50,50,True,False,2026-12-25T03:25:21+10:00,end of loaded rows,not requested,Windows accessibility labels
+590,PKG-SPECIALIST,LEGENDARY,SERIES FIVE,5,ALL vTC PACKAGES EFFECTS,ALL vTC PACKAGES EFFECTS,1.5M,20M,6,6,True,False,2026-12-25T03:06:05+10:00,supply limit reached,not requested,Windows accessibility labels
+591,LOYALTY CARD,LEGENDARY,SERIES FIVE,5,ALL LP EFFECTS,ALL LP EFFECTS,1.5M,20M,6,6,True,False,2026-12-25T03:05:59+10:00,supply limit reached,not requested,Windows accessibility labels
+592,GOLDEN COIN,LEGENDARY,SERIES FIVE,5,ALL SPINS EFFECTS,ALL SPINS EFFECTS,17.6M,63M,6,6,True,False,2026-12-25T03:05:33+10:00,supply limit reached,not requested,Windows accessibility labels
+593,GAMING CONSOLE,EPIC,SERIES FIVE,50,"'-8% vTC COSTS, 1 ULTIMATE PACK / MONTH (AUTO CONSUME)","'-8% vTC COSTS, 1 ULTIMATE PACK / MONTH (AUTO CONSUME)",1.24M,4.45M,50,50,True,False,2026-12-25T03:26:30+10:00,end of loaded rows,not requested,Windows accessibility labels
+594,GAMING CONSOLE,ULTIMATE,SERIES FIVE,10,"'-10% vTC COSTS, 1 LEGENDARY PACK / MONTH (AUTO CONSUME)","'-10% vTC COSTS, 1 LEGENDARY PACK / MONTH (AUTO CONSUME)",350K,10M,10,10,True,False,2026-12-25T03:09:31+10:00,fits owner panel,not requested,Windows accessibility labels
+595,BOMBv3,LEGENDARY,SERIES FIVE,10,ALL WEBSHOP EFFECTS,ALL WEBSHOP EFFECTS,2.42M,8.65M,20,10,True,False,2026-12-25T03:23:50+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+596,FINGERPRINT,LEGENDARY,SERIES FIVE,5,"'-5% ON LOYALTY SHOP, +5 LP ON DAILY COMMAND","'-5% ON LOYALTY SHOP, +5 LP ON DAILY COMMAND",1.5M,20M,5,5,True,False,2026-12-25T03:05:25+10:00,supply limit reached,not requested,Windows accessibility labels
+597,CT-1,ULTIMATE,SERIES FIVE,20,VIP TIER 4,VIP TIER 4,350K,875K,20,20,True,False,2026-12-25T03:08:53+10:00,end of loaded rows,not requested,Windows accessibility labels
+598,SMARTGLASSES,EPIC,SERIES FIVE,50,"'+10 TR.TRANSFER, +5 LP ON DAILY MISSION COMPLETION, +20% ON PACKAGES","'+10 TR.TRANSFER, +5 LP ON DAILY MISSION COMPLETION, +20% ON PACKAGES",2.12M,7.56M,50,50,True,False,2026-12-25T03:33:31+10:00,end of loaded rows,not requested,Windows accessibility labels
+599,    ,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:18+10:00,fits owner panel,not requested,Windows accessibility labels
+600,CABLE,EPIC,SERIES FIVE,50,"'+20% ON MONTH PASS, DOUBLE vUSD ON SECTORS, +10 CONNECTIONS","'+20% ON MONTH PASS, DOUBLE vUSD ON SECTORS, +10 CONNECTIONS",1.62M,5.78M,50,50,True,False,2026-12-25T03:21:16+10:00,end of loaded rows,not requested,Windows accessibility labels
+601,CASSETTE,ULTIMATE,SERIES FIVE,10,BOUNTY REWARDS X2,BOUNTY REWARDS X2,2.5M,8.93M,10,10,True,False,2026-12-25T03:08:37+10:00,fits owner panel,not requested,Windows accessibility labels
+603,SMARTGLASSES,UNIQUE,SERIES FIVE,1,"'+12 TR.TRANSFER, +6 LP ON DAILY MISSIONS, +25% ON PACKAGES","'+12 TR.TRANSFER, +6 LP ON DAILY MISSIONS, +25% ON PACKAGES",2M,10M,1,1,True,False,2026-12-25T03:19:50+10:00,fits owner panel,not requested,Windows accessibility labels
+604,GAMING CONSOLE,UNIQUE,SERIES FIVE,1,"'-12% vTC COSTS, 1 LEGENDARY PACK / MONTH (AUTO CONSUME)","'-12% vTC COSTS, 1 LEGENDARY PACK / MONTH (AUTO CONSUME)",2M,10M,1,1,True,False,2026-12-25T03:18:09+10:00,fits owner panel,not requested,Windows accessibility labels
+606,CASSETTE,UNIQUE,SERIES FIVE,1,BOUNTY REWARDS X2.5,BOUNTY REWARDS X2.5,2M,10M,1,1,True,False,2026-12-25T03:17:11+10:00,fits owner panel,not requested,Windows accessibility labels
+608,COMPUTER,LEGENDARY,SERIES FIVE,10,NETCOIN MINER REWARDS X2,NETCOIN MINER REWARDS X2,1.93M,6.88M,20,10,True,False,2026-12-25T03:24:00+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+609,CABLE,UNIQUE,SERIES FIVE,1,"'+25% ON MONTH PASS, DOUBLE vUSD ON SECTOR, +12 CONNECTIONS","'+25% ON MONTH PASS, DOUBLE vUSD ON SECTOR, +12 CONNECTIONS",2M,10M,1,1,True,False,2026-12-25T03:16:53+10:00,fits owner panel,not requested,Windows accessibility labels
+610,3D PRINTER,UNIQUE,SERIES FIVE,1,PRINTING ONE RANDOM vTC PACKAGE PER DAY,PRINTING ONE RANDOM vTC PACKAGE PER DAY,2M,10M,1,1,True,False,2026-12-25T03:16:21+10:00,fits owner panel,not requested,Windows accessibility labels
+612,BEACH,ULTIMATE,SERIES FIVE,50,"'-10% vTC COSTS, SAFE REWARDS X2","'-10% vTC COSTS, SAFE REWARDS X2",3.12M,11.1M,50,50,True,False,2026-12-25T03:08:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+613,CARABINER,UNIQUE,SERIES FIVE,1,"'+20% ON WEBSHOP, +35% ON vTC PACKAGES, +3 LP ON JACKPOT BLOCKS","'+20% ON WEBSHOP, +35% ON vTC PACKAGES, +3 LP ON JACKPOT BLOCKS",2M,10M,1,1,True,False,2026-12-25T03:17:07+10:00,fits owner panel,not requested,Windows accessibility labels
+614,           ,LEGENDARY,SERIES FIVE,1,'-10% vTC COSTS,'-10% vTC COSTS,1.5M,20M,2,1,True,False,2026-12-25T03:23:42+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+615,SUMMER,UNIQUE,SERIES FIVE,1,1 ULTIMATE PACKAGE ON WEEKLY RESET (AUTO CONSUME),1 ULTIMATE PACKAGE ON WEEKLY RESET (AUTO CONSUME),2M,10M,1,1,True,False,2026-12-25T03:19:57+10:00,fits owner panel,not requested,Windows accessibility labels
+616,GRAVEROBBER,ULTIMATE,SERIES FIVE,15,50% MORE vNFTs FROM THE GRAVEYARD ON PURCHASES,50% MORE vNFTs FROM THE GRAVEYARD ON PURCHASES,455K,1.63M,15,15,True,False,2026-12-25T03:10:36+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+617,SAFE SPECIALIST,LEGENDARY,SERIES FIVE,10,ALL SAFE EFFECTS,ALL SAFE EFFECTS,3.25M,11.6M,10,10,True,False,2026-12-25T03:07:20+10:00,fits owner panel,not requested,Windows accessibility labels
+618,X / DAY,LEGENDARY,SERIES FIVE,10,ALL / DAY EFFECTS,ALL / DAY EFFECTS,1.5M,20M,10,10,True,False,2026-12-25T03:07:51+10:00,fits owner panel,not requested,Windows accessibility labels
+619,TELEPHONE,LEGENDARY,SERIES FIVE,15,"'+20% ON MONTH PASS, +35% ON VOUCHER, -10% vTC COSTS","'+20% ON MONTH PASS, +35% ON VOUCHER, -10% vTC COSTS",1.77M,6.32M,15,15,True,False,2026-12-25T03:07:32+10:00,no movement confirmed,not requested,Windows accessibility labels
+620,SuPaToLL,LEGENDARY,SERIES FIVE,1,"'-10% vTC COSTS, X-NET","'-10% vTC COSTS, X-NET",1.5M,20M,1,1,True,False,2026-12-25T03:07:31+10:00,fits owner panel,not requested,Windows accessibility labels
+621,TELEVISION,EPIC,SERIES FIVE,50,"SAFE REWARDS X1.5, -5% vTC COSTS, +25% ON VOUCHER","SAFE REWARDS X1.5, -5% vTC COSTS, +25% ON VOUCHER",1.2M,4.29M,50,50,True,False,2026-12-25T03:34:30+10:00,end of loaded rows,not requested,Windows accessibility labels
+622,USB STICK,UNIQUE,SERIES FIVE,1,'-8% vTC COSTS,'-8% vTC COSTS,2M,10M,1,1,True,False,2026-12-25T03:20:21+10:00,fits owner panel,not requested,Windows accessibility labels
+623,56K MODEM,UNIQUE,SERIES FIVE,1,"'-10% vTC COSTS, +4B BANK MAX","'-10% vTC COSTS, +4B BANK MAX",2M,10M,1,1,True,False,2026-12-25T03:16:23+10:00,fits owner panel,not requested,Windows accessibility labels
+624,PKG-DEALER,UNIQUE,SERIES FIVE,1,ALL vTC PACKAGES EFFECTS,ALL vTC PACKAGES EFFECTS,2M,10M,1,1,True,False,2026-12-25T03:19:22+10:00,fits owner panel,not requested,Windows accessibility labels
+625,POPCORN,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:24+10:00,fits owner panel,not requested,Windows accessibility labels
+626,NOSTRO,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:07+10:00,fits owner panel,not requested,Windows accessibility labels
+627,ALWAYS,LEGENDARY,SERIES FIVE,1,'-10% vTC COSTS,'-10% vTC COSTS,1.5M,20M,2,1,True,False,2026-12-25T03:23:45+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+628,HANDCUFFS,EPIC,SERIES FIVE,50,"'-5% vTC COSTS, X2 vUSD ON SECTORS, +1 LP ON MTs (100K+ SCORE)","'-5% vTC COSTS, X2 vUSD ON SECTORS, +1 LP ON MTs (100K+ SCORE)",1.24M,4.43M,51,51,True,False,2026-12-25T03:28:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+629,PARCEL LOCKER,LEGENDARY,SERIES FIVE,10,"'+33% vTC ON PACKAGES, +33% ON VOUCHER, +33% ON SAFES","'+33% vTC ON PACKAGES, +33% ON VOUCHER, +33% ON SAFES",4.08M,14.6M,10,10,True,False,2026-12-25T03:06:04+10:00,supply limit reached,not requested,Windows accessibility labels
+630,HAUNTED CHEST,EPIC,SERIES FIVE,5000,OPEN TO GET 3 RANDOM HALLOWEEN vNFTs,OPEN TO GET 3 RANDOM HALLOWEEN vNFTs,1.12M,3.99M,2500,2500,True,True,2026-12-25T03:28:15+10:00,end of loaded rows,not requested,Windows accessibility labels
+631,JOYSTICK,EPIC,SERIES FIVE,50,"5M vTC / DAY, 50K vUSD / WEEK, 100 LP / MONTH","5M vTC / DAY, 50K vUSD / WEEK, 100 LP / MONTH",2.71M,9.68M,50,50,True,False,2026-12-25T03:29:14+10:00,end of loaded rows,not requested,Windows accessibility labels
+632,JOYSTICK,LEGENDARY,SERIES FIVE,15,"7.5M vTC / DAY, 75K vUSD / WEEK, 200 LP / MONTH","7.5M vTC / DAY, 75K vUSD / WEEK, 200 LP / MONTH",2.9M,10.4M,15,15,True,False,2026-12-25T03:05:46+10:00,supply limit reached,not requested,Windows accessibility labels
+633,KEYPAD,ULTIMATE,SERIES FIVE,25,SAFE REWARDS X1.5,SAFE REWARDS X1.5,844K,3.01M,25,25,True,False,2026-12-25T03:12:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+634,MICROPHONE,ULTIMATE,SERIES FIVE,25,'+25% vTC ON BOTNET CHAPTERS,'+25% vTC ON BOTNET CHAPTERS,962K,3.43M,25,25,True,False,2026-12-25T03:13:51+10:00,end of loaded rows,not requested,Windows accessibility labels
+635,CAMERA,ULTIMATE,SERIES FIVE,25,1 DROPLET / MONTH,1 DROPLET / MONTH,1.28M,4.56M,25,25,True,False,2026-12-25T03:08:25+10:00,end of loaded rows,not requested,Windows accessibility labels
+636,GRAMOPHONE,ULTIMATE,SERIES FIVE,30,"'-10% vTC COSTS, +30% vTC ON BOTNET","'-10% vTC COSTS, +30% vTC ON BOTNET",2.82M,10.1M,30,30,True,False,2026-12-25T03:09:44+10:00,end of loaded rows,not requested,Windows accessibility labels
+637,VINYL NO.1,LEGENDARY,SERIES FIVE,10,"LONG TAP TO GET 10 LP ONCE A DAY (GRAMOPHONE REQUIRED), GRAMOPHONE EFFECTS DOUBLED","LONG TAP TO GET 10 LP ONCE A DAY (GRAMOPHONE REQUIRED), GRAMOPHONE EFFECTS DOUBLED",1.5M,20M,10,10,True,False,2026-12-25T03:07:43+10:00,fits owner panel,not requested,Windows accessibility labels
+638,FOUNTAIN,LEGENDARY,SERIES FIVE,10,1 DROPLET AND 15 LP ON WEEKLY RESET,1 DROPLET AND 15 LP ON WEEKLY RESET,7.99M,28.6M,10,10,True,False,2026-12-25T03:05:29+10:00,supply limit reached,not requested,Windows accessibility labels
+639,FAUCET,ULTIMATE,SERIES FIVE,50,"1 DROPLET / WEEK, vTC MINER X2, +30% SAFE REWARDS","1 DROPLET / WEEK, vTC MINER X2, +30% SAFE REWARDS",3.68M,13.2M,50,50,True,False,2026-12-25T03:09:18+10:00,end of loaded rows,not requested,Windows accessibility labels
+640,LOYALTY PACKAGE,EPIC,SERIES FIVE,5000,LONG TAP TO GET 20 LP,LONG TAP TO GET 20 LP,200K,713K,2500,2500,True,True,2026-12-25T03:29:33+10:00,end of loaded rows,not requested,Windows accessibility labels
+641,SWISS KNIFE,EPIC,SERIES FIVE,50,"'+30% vTC ON SLOT/WHEEL, 1 LOYALTY PACK / WEEK, +10% ON LOYALTY PACKS","'+30% vTC ON SLOT/WHEEL, 1 LOYALTY PACK / WEEK, +10% ON LOYALTY PACKS",3.73M,13.3M,50,50,True,False,2026-12-25T03:34:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+642,GASOLINE,LEGENDARY,SERIES FIVE,15,"'+30% vTC ON SAFES, +30% ON vTC PACKAGES, +30% vTC ON BOTNET","'+30% vTC ON SAFES, +30% ON vTC PACKAGES, +30% vTC ON BOTNET",2.59M,9.25M,15,15,True,False,2026-12-25T03:05:31+10:00,supply limit reached,not requested,Windows accessibility labels
+643,DJ-BOT,ULTIMATE,SERIES FIVE,15,PLAY VINYLS AUTOMATICALLY,PLAY VINYLS AUTOMATICALLY,1.8M,6.43M,15,15,True,False,2026-12-25T03:08:55+10:00,no movement confirmed,not requested,Windows accessibility labels
+644,BULLSEYE,ULTIMATE,SERIES FIVE,10,"'+2 LP ON BOUNTIES, +2 LP ON JACKPOT BLOCKS","'+2 LP ON BOUNTIES, +2 LP ON JACKPOT BLOCKS",3.31M,11.8M,10,10,True,False,2026-12-25T03:08:19+10:00,fits owner panel,not requested,Windows accessibility labels
+645,HACKER,LEGENDARY,SERIES FIVE,10,"'+50% ON SAFES, +25% ON MONTH PASS, +25% ON vTC PACKAGES","'+50% ON SAFES, +25% ON MONTH PASS, +25% ON vTC PACKAGES",11.2M,40.1M,10,10,True,False,2026-12-25T03:05:35+10:00,supply limit reached,not requested,Windows accessibility labels
+646,EXPRESS,ULTIMATE,SERIES FIVE,50,'-1 SEC ON MINER,'-1 SEC ON MINER,2.53M,9.05M,50,50,True,False,2026-12-25T03:09:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+647,RANSOMWARE,ULTIMATE,SERIES FIVE,15,'+30% vTC ON BOTNET,'+30% vTC ON BOTNET,4.45M,15.9M,15,15,True,False,2026-12-25T03:14:42+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+648,DIVIDEND,LEGENDARY,SERIES FIVE,10,'+10% vTC CASHBACK,'+10% vTC CASHBACK,1.5M,4.98M,10,10,True,False,2026-12-25T03:04:58+10:00,supply limit reached,not requested,Windows accessibility labels
+649,MONEY BAG,EPIC,SERIES FIVE,50,"X2 vUSD ON HEISTS, X2 vUSD ON SECTORS","X2 vUSD ON HEISTS, X2 vUSD ON SECTORS",2.27M,8.09M,50,50,True,False,2026-12-25T03:32:08+10:00,end of loaded rows,not requested,Windows accessibility labels
+650,SATELLITE,EPIC,SERIES FIVE,50,"'-8% vTC COSTS, 1 LP PACKAGE / WEEK","'-8% vTC COSTS, 1 LP PACKAGE / WEEK",3.07M,11M,50,50,True,False,2026-12-25T03:33:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+651,WIFI6,EPIC,SERIES FIVE,50,"'-8% vTC COSTS, +25% ON VOUCHER, +25% ON SECTORS","'-8% vTC COSTS, +25% ON VOUCHER, +25% ON SECTORS",1.29M,4.62M,50,50,True,False,2026-12-25T03:35:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+652,WIFI6,UNIQUE,SERIES FIVE,1,"'-10% vTC COSTS, +30% ON VOUCHER, +30% ON SECTORS","'-10% vTC COSTS, +30% ON VOUCHER, +30% ON SECTORS",2M,10M,1,1,True,False,2026-12-25T03:20:28+10:00,fits owner panel,not requested,Windows accessibility labels
+653,REFRESH,LEGENDARY,SERIES FIVE,10,"'+5% CASHBACK, +20% vTC FROM PACKAGES, +1 DROPLET / WEEK","'+5% CASHBACK, +20% vTC FROM PACKAGES, +1 DROPLET / WEEK",7.42M,26.5M,10,10,True,False,2026-12-25T03:07:19+10:00,fits owner panel,not requested,Windows accessibility labels
+654,VIP 4,ULTIMATE,SERIES FIVE,15,VIP TIER 4,VIP TIER 4,3.12M,11.1M,15,15,True,False,2026-12-25T03:15:28+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+655,SECTORS,LEGENDARY,SERIES FIVE,10,ALL SECTORS EFFECTS,ALL SECTORS EFFECTS,1.5M,20M,10,10,True,False,2026-12-25T03:07:22+10:00,fits owner panel,not requested,Windows accessibility labels
+656,DOLLAR BILL,LEGENDARY,SERIES FIVE,10,'+2 vUSD / BLOCK,'+2 vUSD / BLOCK,5.63M,20.1M,10,10,True,False,2026-12-25T03:05:15+10:00,supply limit reached,not requested,Windows accessibility labels
+657,INSTANTWHEEL,ULTIMATE,SERIES FIVE,15,ENABLES THE /INSTANTSPIN COMMAND,ENABLES THE /INSTANTSPIN COMMAND,2.8M,10M,15,15,True,False,2026-12-25T03:10:56+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+658,CLUSTER,LEGENDARY,SERIES FIVE,10,'+30% ON BOTNET,'+30% ON BOTNET,1.5M,3.77M,20,10,True,False,2026-12-25T03:23:59+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+659,UMBRELLA,EPIC,SERIES FIVE,50,"1 DROPLET / WEEK, +30% ON VOUCHER","1 DROPLET / WEEK, +30% ON VOUCHER",5.17M,18.5M,50,50,True,False,2026-12-25T03:34:57+10:00,end of loaded rows,not requested,Windows accessibility labels
+660,UNIQUE TOKEN,UNIQUE,SERIES FIVE,40,CREATE A CUSTOM UNIQUE,CREATE A CUSTOM UNIQUE,9.74M,34.8M,30,30,True,False,2026-12-25T03:20:18+10:00,end of loaded rows,not requested,Windows accessibility labels
+661,HEADSET,UNIQUE,SERIES FIVE,1,"'+30% vUSD ON SECTORS, +35% vTC ON VOUCHER, +8 BORROW/LENDING SLOTS","'+30% vUSD ON SECTORS, +35% vTC ON VOUCHER, +8 BORROW/LENDING SLOTS",2M,10M,1,1,True,False,2026-12-25T03:18:19+10:00,fits owner panel,not requested,Windows accessibility labels
+662,HEADSET,LEGENDARY,SERIES FIVE,10,"'+25% vUSD ON SECTORS, +30% vTC ON VOUCHER, +5 BORROW/LENDING SLOTS","'+25% vUSD ON SECTORS, +30% vTC ON VOUCHER, +5 BORROW/LENDING SLOTS",9.1M,32.5M,10,10,True,False,2026-12-25T03:05:37+10:00,supply limit reached,not requested,Windows accessibility labels
+663,UPDATE,BASIC,SERIES FIVE,0,COMBINED vTC COSTS REDUCTION - COMBINES 25% OF THE STRENGTH OF ALL vTC REDUCTION vNFTs,COMBINED vTC COSTS REDUCTION - COMBINES 25% OF THE STRENGTH OF ALL vTC REDUCTION vNFTs,0,0,1012,1012,True,False,2026-12-25T04:30:12+10:00,end of loaded rows,not requested,Windows accessibility labels
+664,BUNKER,EPIC,SERIES FIVE,50,"'-6% vTC COSTS, +25% ON BOTNET, +25 SECTOR CREDITS DAILY","'-6% vTC COSTS, +25% ON BOTNET, +25 SECTOR CREDITS DAILY",2.4M,8.59M,50,50,True,False,2026-12-25T03:21:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+665,GHOST FACE,RARE,SERIES FIVE,250,"'-1 SECOND ON MINER, +1 vUSD / BLOCK","'-1 SECOND ON MINER, +1 vUSD / BLOCK",467K,1.67M,269,250,True,False,2026-12-25T03:43:08+10:00,end of loaded rows,not requested,Windows accessibility labels
+666,BAT,COMMON,SERIES FIVE,3200,'-5% vTC COSTS,'-5% vTC COSTS,24K,85.6K,2500,2500,True,True,2026-12-25T03:58:58+10:00,end of loaded rows,not requested,Windows accessibility labels
+667,FRANKENSTEIN,UNCOMMON,SERIES FIVE,1000,'+20% vTC FROM ON VOUCHER,'+20% vTC FROM ON VOUCHER,99.8K,356K,1000,1000,True,False,2026-12-25T03:51:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+668,GARLAND,COMMON,SERIES FIVE,3200,'+10% vTC FROM SAFES,'+10% vTC FROM SAFES,18.2K,65K,2500,2500,True,True,2026-12-25T04:04:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+669,EYEBALL,EPIC,SERIES FIVE,100,"'+20% ON MONTH PASS, +10% vTC FROM PACKAGES","'+20% ON MONTH PASS, +10% vTC FROM PACKAGES",925K,3.3M,100,100,True,False,2026-12-25T03:26:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+670,MUMMY,COMMON,SERIES FIVE,3200,'+1 LP ON BOUNTIES,'+1 LP ON BOUNTIES,13.9K,49.6K,2500,2500,True,True,2026-12-25T04:08:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+671,HORROR BOOK,RARE,SERIES FIVE,250,'+15% vTC ON BOTNET,'+15% vTC ON BOTNET,497K,1.77M,269,250,True,False,2026-12-25T03:43:29+10:00,end of loaded rows,not requested,Windows accessibility labels
+672,SCARECROW,COMMON,SERIES FIVE,3550,'+1 LP FROM DAILY MISSIONS,'+1 LP FROM DAILY MISSIONS,20.5K,73.1K,2500,2500,True,True,2026-12-25T04:12:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+673,GRIM REAPER,ULTIMATE,SERIES FIVE,15,"'+20% vTC ON VOUCHER, +5 LP ON DAILY COMMAND","'+20% vTC ON VOUCHER, +5 LP ON DAILY COMMAND",4.02M,14.4M,15,15,True,False,2026-12-25T03:10:38+10:00,"rows match supply, no further movement",not requested,Windows accessibility labels
+674,BLOODY AXE,LEGENDARY,SERIES FIVE,5,"'+15% LP FROM LOYALTY PACKAGES, +25% ON BOTNET, +25% vTC FROM vTC PACKAGES","'+15% LP FROM LOYALTY PACKAGES, +25% ON BOTNET, +25% vTC FROM vTC PACKAGES",1.5M,4.27M,10,5,True,False,2026-12-25T03:23:49+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+675,CHAINSAW,LEGENDARY,SERIES FIVE,10,"'+2 LP ON BOUNTYS, +2 LP ON JACKPOT BLOCKS, +1 LOYALTY PACK / WEEK","'+2 LP ON BOUNTYS, +2 LP ON JACKPOT BLOCKS, +1 LOYALTY PACK / WEEK",17.1M,61.2M,20,10,True,False,2026-12-25T03:23:56+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+676,LEGENDARY TOKEN,LEGENDARY,SERIES FIVE,25,CREATE A CUSTOM LEGENDARY,CREATE A CUSTOM LEGENDARY,9.38M,33.5M,39,20,True,False,2026-12-25T04:31:50+10:00,end of loaded rows,not requested,Windows accessibility labels
+678,UNIVERSAL TOKEN,LEGENDARY,SERIES FIVE,25,COPY ANY vNFT EFFECT TO AN EXISTING CUSTOM vNFT,COPY ANY vNFT EFFECT TO AN EXISTING CUSTOM vNFT,12.3M,43.9M,25,25,True,False,2026-12-25T03:07:38+10:00,end of loaded rows,not requested,Windows accessibility labels
+679,vNFT EFFECT TOKEN,LEGENDARY,SERIES FIVE,50,"PUT ONE OF THE FOLLOWING EFFECTS TO AN EXISTING CUSTOM vNFT: -15% vTC COSTS, VIP TIER 5, +1 DROPLET / WEEK","PUT ONE OF THE FOLLOWING EFFECTS TO AN EXISTING CUSTOM vNFT: -15% vTC COSTS, VIP TIER 5, +1 DROPLET / WEEK",9.51M,34M,50,50,True,False,2026-12-25T03:07:45+10:00,end of loaded rows,not requested,Windows accessibility labels
+680,GHOST FACE,ULTIMATE,SERIES FIVE,25,"'-2 SECONDS ON MINER, +3 vUSD / BLOCK","'-2 SECONDS ON MINER, +3 vUSD / BLOCK",3.4M,12.2M,25,25,True,False,2026-12-25T03:09:39+10:00,end of loaded rows,not requested,Windows accessibility labels
+681,BAT,ULTIMATE,SERIES FIVE,25,'-10% vTC COSTS,'-10% vTC COSTS,2.88M,10.3M,25,25,True,False,2026-12-25T03:08:06+10:00,end of loaded rows,not requested,Windows accessibility labels
+682,FRANKENSTEIN,ULTIMATE,SERIES FIVE,25,'+25% vTC FROM ON VOUCHER,'+25% vTC FROM ON VOUCHER,1.83M,6.52M,25,25,True,False,2026-12-25T03:09:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+683,GARLAND,ULTIMATE,SERIES FIVE,25,'+15% vTC FROM SAFES,'+15% vTC FROM SAFES,2.2M,7.87M,25,25,True,False,2026-12-25T03:09:32+10:00,end of loaded rows,not requested,Windows accessibility labels
+684,EYEBALL,ULTIMATE,SERIES FIVE,25,"'+25% ON MONTH PASS, +15% vTC FROM PACKAGES","'+25% ON MONTH PASS, +15% vTC FROM PACKAGES",1.8M,6.44M,25,25,True,False,2026-12-25T03:09:16+10:00,end of loaded rows,not requested,Windows accessibility labels
+685,MUMMY,ULTIMATE,SERIES FIVE,25,"'+1 LP ON BOUNTIES, +1 LP ON JACKPOT BLOCKS","'+1 LP ON BOUNTIES, +1 LP ON JACKPOT BLOCKS",2.55M,9.12M,25,25,True,False,2026-12-25T03:14:05+10:00,end of loaded rows,not requested,Windows accessibility labels
+686,HORROR BOOK,ULTIMATE,SERIES FIVE,25,'+20% vTC ON BOTNET,'+20% vTC ON BOTNET,2.28M,8.13M,25,25,True,False,2026-12-25T03:10:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+687,SCARECROW,ULTIMATE,SERIES FIVE,25,'+2 LP FROM DAILY MISSIONS,'+2 LP FROM DAILY MISSIONS,2.89M,10.3M,25,25,True,False,2026-12-25T03:14:51+10:00,end of loaded rows,not requested,Windows accessibility labels
+688,BigD[Dynasty],UNIQUE,SERIES FIVE,1,,,4.52M,16.1M,1,1,True,False,2026-12-25T03:16:44+10:00,fits owner panel,not requested,Windows accessibility labels
+689,6FU,LEGENDARY,SERIES FIVE,1,"VIP TIER 5, 1 DROPLET / WEEK","VIP TIER 5, 1 DROPLET / WEEK",1.5M,20M,2,1,True,False,2026-12-25T03:23:43+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+690,Sizilien,LEGENDARY,SERIES FIVE,1,,,700K,20M,1,1,True,False,2026-12-25T03:07:24+10:00,fits owner panel,not requested,Windows accessibility labels
+691,SuPaToLL,LEGENDARY,SERIES FIVE,1,"'-15% vTC COSTS, DIAMOND PASS","'-15% vTC COSTS, DIAMOND PASS",1.5M,20M,1,1,True,False,2026-12-25T03:07:30+10:00,fits owner panel,not requested,Windows accessibility labels
+692,MagicJaden,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:49+10:00,fits owner panel,not requested,Windows accessibility labels
+693,FIREBREACH,LEGENDARY,SERIES FIVE,1,"VIP TIER 5, +1 DROPLET / WEEK, DIAMOND TICKET","VIP TIER 5, +1 DROPLET / WEEK, DIAMOND TICKET",1.5M,20M,1,1,True,False,2026-12-25T03:05:26+10:00,supply limit reached,not requested,Windows accessibility labels
+694,[Nova],UNIQUE,SERIES FIVE,1,1 DROPLET / WEEK,1 DROPLET / WEEK,4.9M,17.5M,1,1,True,False,2026-12-25T03:20:34+10:00,fits owner panel,not requested,Windows accessibility labels
+695,Infinite Void,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:31+10:00,fits owner panel,not requested,Windows accessibility labels
+696,AUTUMN,LEGENDARY,SERIES FIVE,50,"'+25% ON MONTH PASS, +100% ON vTC MINER, +25% ON SAFES","'+25% ON MONTH PASS, +100% ON vTC MINER, +25% ON SAFES",3.4M,12.1M,62,50,True,False,2026-12-25T03:23:46+10:00,end of loaded rows,earlier OCR reading,Windows accessibility labels
+697,CREDIT,LEGENDARY,SERIES FIVE,10,"1 SNFT CREDIT / MONTH, +100 LP / MONTH","1 SNFT CREDIT / MONTH, +100 LP / MONTH",2.1M,7.5M,20,10,True,False,2026-12-25T03:24:01+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+698,JACK IN THE BOX,LEGENDARY,SERIES FIVE,15,"CONSUMABLE DAILY, GET ONE OF THE FOLLOWING PRIZES: 500M vTC, 25 LP, 20K vUSD. 33% CHANCE ON ALL OPTIONS","CONSUMABLE DAILY, GET ONE OF THE FOLLOWING PRIZES: 500M vTC, 25 LP, 20K vUSD. 33% CHANCE ON ALL OPTIONS",1.5M,20M,15,15,True,False,2026-12-25T03:05:38+10:00,supply limit reached,not requested,Windows accessibility labels
+699,GIVEAWAY,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:18:12+10:00,fits owner panel,not requested,Windows accessibility labels
+700,B00TY,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:16:36+10:00,fits owner panel,not requested,Windows accessibility labels
+701,FKiT,UNIQUE,SERIES FIVE,1,'+1 DROPLET / WEEK,'+1 DROPLET / WEEK,12.8M,45.9M,1,1,True,False,2026-12-25T03:17:59+10:00,fits owner panel,not requested,Windows accessibility labels
+702,ULTRA,UNIQUE,SERIES FIVE,1,"VIP TIER 5, CREDIT","VIP TIER 5, CREDIT",2M,10M,1,1,True,False,2026-12-25T03:20:17+10:00,fits owner panel,not requested,Windows accessibility labels
+703,AREUKIDDING,UNIQUE,SERIES FIVE,1,"'-15% vTC COSTS, CREDIT","'-15% vTC COSTS, CREDIT",2M,10M,1,1,True,False,2026-12-25T03:16:32+10:00,fits owner panel,not requested,Windows accessibility labels
+704,CROWN,LEGENDARY,SERIES FIVE,10,VIP TIER 5,VIP TIER 5,11.2M,40M,20,10,True,False,2026-12-25T03:24:03+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+705,CLAIM,LEGENDARY,SERIES FIVE,20,'+20% vTC FROM VOUCHER,'+20% vTC FROM VOUCHER,4.2M,15M,32,20,True,False,2026-12-25T03:23:57+10:00,end of loaded rows,earlier OCR reading,Windows accessibility labels
+706,C4,LEGENDARY,SERIES FIVE,20,'+20% vTC FROM SAFES,'+20% vTC FROM SAFES,1.5M,20M,32,20,True,False,2026-12-25T03:23:51+10:00,end of loaded rows,earlier OCR reading,Windows accessibility labels
+707,FAST DELIVERY,LEGENDARY,SERIES FIVE,20,'+20% vTC FROM PACKAGES,'+20% vTC FROM PACKAGES,4.37M,15.6M,20,20,True,False,2026-12-25T03:05:23+10:00,supply limit reached,not requested,Windows accessibility labels
+708,GIFT PACK,EPIC,SERIES FIVE,2500,OPEN ON CHRISTMAS,OPEN ON CHRISTMAS,1.3M,4.63M,2500,2500,True,False,2026-12-25T03:26:41+10:00,end of loaded rows,not requested,Windows accessibility labels
+709,SNOW ANGEL,ULTIMATE,SERIES FIVE,50,'-8% vTC COSTS,'-8% vTC COSTS,2.29M,8.18M,50,50,True,False,2026-12-25T03:14:57+10:00,end of loaded rows,not requested,Windows accessibility labels
+710,MANDALA,ULTIMATE,SERIES FIVE,50,'+15% vTC ON VOUCHER,'+15% vTC ON VOUCHER,2.61M,9.32M,50,50,True,False,2026-12-25T03:13:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+711,GRINCH,ULTIMATE,SERIES FIVE,50,'+2 LP ON MISSIONS,'+2 LP ON MISSIONS,1.6M,5.72M,50,50,True,False,2026-12-25T03:10:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+712,ORNAMENT,ULTIMATE,SERIES FIVE,50,'+20% FROM PACKAGES,'+20% FROM PACKAGES,1.41M,5.02M,50,50,True,False,2026-12-25T03:14:11+10:00,end of loaded rows,not requested,Windows accessibility labels
+713,SANTA DRESS,ULTIMATE,SERIES FIVE,50,'+35% vUSD ON SECTORS,'+35% vUSD ON SECTORS,1.08M,3.84M,50,50,True,False,2026-12-25T03:14:47+10:00,end of loaded rows,not requested,Windows accessibility labels
+714,CHIMNEY,ULTIMATE,SERIES FIVE,50,'+65% vUSD ON HEISTS,'+65% vUSD ON HEISTS,894K,3.19M,50,50,True,False,2026-12-25T03:08:39+10:00,end of loaded rows,not requested,Windows accessibility labels
+715,XMAS BELL,ULTIMATE,SERIES FIVE,50,'-12% vTC COSTS,'-12% vTC COSTS,2.26M,8.07M,50,50,True,False,2026-12-25T03:15:42+10:00,end of loaded rows,not requested,Windows accessibility labels
+716,GIFT BAG,ULTIMATE,SERIES FIVE,50,'+30% vTC ON BOTNET,'+30% vTC ON BOTNET,1.98M,7.06M,50,50,True,False,2026-12-25T03:09:41+10:00,end of loaded rows,not requested,Windows accessibility labels
+717,SNOW ANGEL,COMMON,SERIES FIVE,2180,'-5% vTC COSTS,'-5% vTC COSTS,34.6K,124K,2180,2180,True,False,2026-12-25T04:14:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+718,MANDALA,COMMON,SERIES FIVE,2180,'+10% vTC ON VOUCHER,'+10% vTC ON VOUCHER,41.4K,148K,2180,2180,True,False,2026-12-25T04:07:35+10:00,end of loaded rows,not requested,Windows accessibility labels
+719,GRINCH,UNCOMMON,SERIES FIVE,1000,'+1 LP ON MISSIONS,'+1 LP ON MISSIONS,61.5K,220K,1000,1000,True,False,2026-12-25T03:51:58+10:00,end of loaded rows,not requested,Windows accessibility labels
+720,ORNAMENT,UNCOMMON,SERIES FIVE,1000,'+10% vTC FROM PACKAGES,'+10% vTC FROM PACKAGES,84.6K,302K,1000,1000,True,False,2026-12-25T03:54:13+10:00,end of loaded rows,not requested,Windows accessibility labels
+721,SANTA DRESS,RARE,SERIES FIVE,250,'+20% vUSD ON SECTORS,'+20% vUSD ON SECTORS,396K,1.41M,250,250,True,False,2026-12-25T03:45:41+10:00,end of loaded rows,not requested,Windows accessibility labels
+722,CHIMNEY,RARE,SERIES FIVE,250,'+50% vUSD ON HEISTS,'+50% vUSD ON HEISTS,355K,1.27M,250,250,True,False,2026-12-25T03:37:39+10:00,end of loaded rows,not requested,Windows accessibility labels
+723,XMAS BELL,EPIC,SERIES FIVE,100,'-8% vTC COSTS,'-8% vTC COSTS,694K,2.48M,100,100,True,False,2026-12-25T03:35:44+10:00,end of loaded rows,not requested,Windows accessibility labels
+724,GIFT BAG,EPIC,SERIES FIVE,100,'+20% vTC ON BOTNET,'+20% vTC ON BOTNET,635K,2.27M,100,100,True,False,2026-12-25T03:26:36+10:00,end of loaded rows,not requested,Windows accessibility labels
+725,THEFT,EPIC,SERIES FIVE,50,"'-1 SECOND ON LOG EDITING, +50% vUSD ON HEISTS","'-1 SECOND ON LOG EDITING, +50% vUSD ON HEISTS",1.5M,5.36M,50,50,True,False,2026-12-25T03:34:37+10:00,end of loaded rows,not requested,Windows accessibility labels
+726,HOURGLASS,EPIC,SERIES FIVE,50,"'+1 LOYALTY PACK / WEEK, MT REWARDS X2, -1 SECOND ON LOG EDITING","'+1 LOYALTY PACK / WEEK, MT REWARDS X2, -1 SECOND ON LOG EDITING",4.47M,16M,50,50,True,False,2026-12-25T03:29:09+10:00,end of loaded rows,not requested,Windows accessibility labels
+727,XMAS CANDLE,LEGENDARY,SERIES FIVE,50,"'+15% LP FROM LOYALTY PACKS, +20% vTC FROM: VOUCHER - PACKAGES - BOTNET","'+15% LP FROM LOYALTY PACKS, +20% vTC FROM: VOUCHER - PACKAGES - BOTNET",3.58M,12.8M,47,47,True,False,2026-12-25T03:07:53+10:00,end of loaded rows,not requested,Windows accessibility labels
+728,AZURILL,UNIQUE,SERIES FIVE,1,'+1 DROPLET / WEEK,'+1 DROPLET / WEEK,2M,10M,1,1,True,False,2026-12-25T03:16:34+10:00,fits owner panel,not requested,Windows accessibility labels
+729,CYBERDRAKE,UNIQUE,SERIES FIVE,1,'+1 DROPLET / WEEK,'+1 DROPLET / WEEK,2M,10M,1,1,True,False,2026-12-25T03:17:33+10:00,fits owner panel,not requested,Windows accessibility labels
+730,CANDY CANE,LEGENDARY,SERIES FIVE,50,"'+5 LP / DAY, +30% vTC FROM PACKAGES, +25% FROM VOUCHER","'+5 LP / DAY, +30% vTC FROM PACKAGES, +25% FROM VOUCHER",6.07M,21.7M,62,50,True,False,2026-12-25T03:23:53+10:00,end of loaded rows,earlier OCR reading,Windows accessibility labels
+731,CANDY CANE,UNIQUE,SERIES FIVE,1,"'+8 LP / DAY, +35% vTC FROM PACKAGES, +30% FROM VOUCHER","'+8 LP / DAY, +35% vTC FROM PACKAGES, +30% FROM VOUCHER",2M,10M,1,1,True,False,2026-12-25T03:17:04+10:00,fits owner panel,not requested,Windows accessibility labels
+732,JALAPENO,LEGENDARY,SERIES FIVE,50,"'+25% FROM vTC PACKAGES, 1 LOYALTY PACKAGE / WEEK, +20% ON LOYALTY PACKAGES","'+25% FROM vTC PACKAGES, 1 LOYALTY PACKAGE / WEEK, +20% ON LOYALTY PACKAGES",4.91M,17.5M,68,34,True,False,2026-12-25T04:31:46+10:00,end of loaded rows,not requested,Windows accessibility labels
+733,REBRAT,UNIQUE,SERIES FIVE,1,,,1M,2.51M,1,1,True,False,2026-12-25T03:19:32+10:00,fits owner panel,not requested,Windows accessibility labels
+734,ETTEN,UNIQUE,SERIES FIVE,1,CREDIT,CREDIT,2M,10M,1,1,True,False,2026-12-25T03:17:54+10:00,fits owner panel,not requested,Windows accessibility labels
+735,TROLLTUBBY,UNIQUE,SERIES FIVE,1,VIP TIER 5,VIP TIER 5,2M,10M,1,1,True,False,2026-12-25T03:20:13+10:00,fits owner panel,not requested,Windows accessibility labels
+736,ENDLESS,UNIQUE,SERIES FIVE,1,"VIP TIER 5, DIAMOND TICKET","VIP TIER 5, DIAMOND TICKET",2M,10M,1,1,True,False,2026-12-25T03:17:51+10:00,fits owner panel,not requested,Windows accessibility labels
+737,RAT KING,LEGENDARY,SERIES FIVE,1,"'+1 DROPLET / WEEK, CREDIT","'+1 DROPLET / WEEK, CREDIT",1.5M,20M,1,1,True,False,2026-12-25T03:06:06+10:00,supply limit reached,not requested,Windows accessibility labels
+738,TOP 50 25,LEGENDARY,SERIES FIVE,50,"VIP TIER 5, +100 LP / MONTH, +10% ON WEBSHOP","VIP TIER 5, +100 LP / MONTH, +10% ON WEBSHOP",7.79M,27.8M,50,50,True,False,2026-12-25T03:07:34+10:00,end of loaded rows,not requested,Windows accessibility labels
+739,SINNER,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:44+10:00,fits owner panel,not requested,Windows accessibility labels
+740,THE MONUMENT,UNIQUE,SERIES FIVE,1,,,10.7M,38.2M,1,1,True,False,2026-12-25T03:20:07+10:00,fits owner panel,not requested,Windows accessibility labels
+741,CUSTARD SELLER,LEGENDARY,SERIES FIVE,1,ONE DOLLAR,ONE DOLLAR,1.5M,20M,2,1,True,False,2026-12-25T03:24:04+10:00,fits owner panel,earlier OCR reading,Windows accessibility labels
+742,ZEZOHH,UNIQUE,SERIES FIVE,1,"'+1 DROPLET / WEEK, CREDIT, -15% vTC COSTS","'+1 DROPLET / WEEK, CREDIT, -15% vTC COSTS",2M,10M,1,1,True,False,2026-12-25T03:20:32+10:00,fits owner panel,not requested,Windows accessibility labels
+743,THE KING,UNIQUE,SERIES FIVE,1,DIAMOND TICKET,DIAMOND TICKET,2M,10M,1,1,True,False,2026-12-25T03:20:05+10:00,fits owner panel,not requested,Windows accessibility labels
+744,ONE DOLLAR,LEGENDARY,SERIES FIVE,10,PERMANENT - $1 UPGRADES FOR 60 MINUTES ONCE A DAY,PERMANENT - $1 UPGRADES FOR 60 MINUTES ONCE A DAY,1.5M,20M,10,10,True,False,2026-12-25T03:06:00+10:00,supply limit reached,not requested,Windows accessibility labels
+745,FLASHLIGHT,LEGENDARY,SERIES FIVE,50,"'-5% vTC COSTS, +20% ON VOUCHER, +15% FROM vTC PACKAGES","'-5% vTC COSTS, +20% ON VOUCHER, +15% FROM vTC PACKAGES",4.89M,17.5M,62,50,True,False,2026-12-25T03:03:36+10:00,Serials 1 to 50 verified,no visible history entries,Windows accessibility labels
+746,BD PAYLOAD,UNIQUE,SERIES FIVE,1,1 DROPLET / WEEK,1 DROPLET / WEEK,2M,10M,1,1,True,False,2026-12-25T03:16:41+10:00,fits owner panel,not requested,Windows accessibility labels
+747,ALGORITHM,UNIQUE,SERIES FIVE,1,"CREDIT, DIAMOND TICKET, -15% vTC COSTS","CREDIT, DIAMOND TICKET, -15% vTC COSTS",2M,10M,1,1,True,False,2026-12-25T03:16:30+10:00,fits owner panel,not requested,Windows accessibility labels
+749,SCHOLAR RAT,LEGENDARY,SERIES FIVE,1,"PKG SPECIALIST, -15% vTC COSTS","PKG SPECIALIST, -15% vTC COSTS",1.5M,20M,1,1,True,False,2026-12-25T03:07:21+10:00,fits owner panel,not requested,Windows accessibility labels
+750,PSYCHO,UNIQUE,SERIES FIVE,1,,,1M,10M,1,1,True,False,2026-12-25T03:19:27+10:00,fits owner panel,not requested,Windows accessibility labels
+751,FLATRATE,LEGENDARY,SERIES FIVE,15,"10% DAILY vTC CASHBACK, +20% ON VOUCHER","10% DAILY vTC CASHBACK, +20% ON VOUCHER",1.5M,20M,15,15,True,False,2026-12-25T03:05:28+10:00,supply limit reached,not requested,Windows accessibility labels
+752,VINYL NO.2,LEGENDARY,SERIES FIVE,10,"5 LP, 10K vUSD, 100M vTC PER PLAY (ONCE A DAY)","5 LP, 10K vUSD, 100M vTC PER PLAY (ONCE A DAY)",1.5M,20M,10,10,True,False,2026-12-25T03:07:44+10:00,fits owner panel,not requested,Windows accessibility labels
+753,WELL,LEGENDARY,SERIES FIVE,50,"'+1 DROPLET / WEEK, +50% HEIST RESET REWARDS, +15% ON VOUCHER","'+1 DROPLET / WEEK, +50% HEIST RESET REWARDS, +15% ON VOUCHER",4.88M,17.4M,38,38,True,False,2026-12-25T03:07:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+754,SERPENTBOUND,LEGENDARY,SERIES FIVE,1,,,700K,20M,1,1,True,False,2026-12-25T03:07:23+10:00,fits owner panel,not requested,Windows accessibility labels
+755,SECTORS,BASIC,SERIES FIVE,0,COMBINED vUSD REWARDS - COMBINES 25% OF THE STRENGTH OF ALL SECTOR vUSD vNFTs,COMBINED vUSD REWARDS - COMBINES 25% OF THE STRENGTH OF ALL SECTOR vUSD vNFTs,0,0,687,687,True,False,2026-12-25T04:29:56+10:00,end of loaded rows,not requested,Windows accessibility labels
+756,PKG-SPECIALIST,BASIC,SERIES FIVE,0,COMBINED vTC PACKAGE MULTIPLIER - COMBINES 25% OF THE STRENGTH OF ALL vTC PACKAGE vNFTs,COMBINED vTC PACKAGE MULTIPLIER - COMBINES 25% OF THE STRENGTH OF ALL vTC PACKAGE vNFTs,0,0,678,678,True,False,2026-12-25T04:27:56+10:00,end of loaded rows,not requested,Windows accessibility labels
+757,LAUNDERING,BASIC,SERIES FIVE,0,COMBINED VOUCHER MULTIPLIER - COMBINES 25% OF THE STRENGTH OF ALL VOUCHER vNFTs,COMBINED VOUCHER MULTIPLIER - COMBINES 25% OF THE STRENGTH OF ALL VOUCHER vNFTs,0,0,685,685,True,False,2026-12-25T04:25:23+10:00,end of loaded rows,not requested,Windows accessibility labels
+758,UPDATE,LEGENDARY,SERIES FIVE,50,ALL vTC COSTS EFFECTS,ALL vTC COSTS EFFECTS,12.3M,43.8M,50,50,True,False,2026-12-25T03:07:40+10:00,end of loaded rows,not requested,Windows accessibility labels
+759,KEYBOARD,LEGENDARY,SERIES FIVE,50,"'-8% vTC COSTS, +15% vTC FROM PACKAGES, 5K BOTNET ENERGY / DAY","'-8% vTC COSTS, +15% vTC FROM PACKAGES, 5K BOTNET ENERGY / DAY",12.4M,44.2M,68,34,True,False,2026-12-25T04:31:48+10:00,end of loaded rows,not requested,Windows accessibility labels
+760,ST.PATRICKS,LEGENDARY,SERIES FIVE,50,"MONTH PASS REWARDS X2, +30% vTC FROM VOUCHER, +20% FROM PACKAGES","MONTH PASS REWARDS X2, +30% vTC FROM VOUCHER, +20% FROM PACKAGES",3.56M,12.7M,47,47,True,False,2026-12-25T03:07:27+10:00,end of loaded rows,not requested,Windows accessibility labels
+761,AEON,UNIQUE,SERIES FIVE,1,'+1 DROPLET / WEEK,'+1 DROPLET / WEEK,2M,10M,1,1,True,False,2026-12-25T03:16:28+10:00,fits owner panel,not requested,Windows accessibility labels
+762,ESSENCE OF TIME,LEGENDARY,SERIES FIVE,1,'+1 DROPLET / WEEK,'+1 DROPLET / WEEK,1.5M,20M,1,1,True,False,2026-12-25T03:05:20+10:00,supply limit reached,not requested,Windows accessibility labels
+763,EASTER2026,ULTIMATE,SERIES FIVE,50,'+1 DROPLET / WEEK,'+1 DROPLET / WEEK,10M,35.8M,50,50,True,False,2026-12-25T03:09:04+10:00,end of loaded rows,not requested,Windows accessibility labels
+764,SPACE SHUTTLE,LEGENDARY,SERIES FIVE,10,"'+25% FROM vTC PACKAGES, +30% FROM VOUCHER, +30% MONTHPASS REWARDS","'+25% FROM vTC PACKAGES, +30% FROM VOUCHER, +30% MONTHPASS REWARDS",1.53M,5.45M,10,10,True,False,2026-12-25T03:07:26+10:00,fits owner panel,not requested,Windows accessibility labels
+765,DDoS,LEGENDARY,SERIES FIVE,50,"'+75% ON BOTNET, +500 BOTNET ENERGY / DAY","'+75% ON BOTNET, +500 BOTNET ENERGY / DAY",1.5M,20M,85,47,True,False,2026-12-25T04:31:44+10:00,end of loaded rows,not requested,Windows accessibility labels

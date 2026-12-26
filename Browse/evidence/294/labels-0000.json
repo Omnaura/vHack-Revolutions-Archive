@@ -1,0 +1,42 @@
+[
+  {
+    "serial": 1,
+    "public_handle": "CJHisMe",
+    "displayed_reference": "#55663",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 2,
+    "public_handle": "Flysha",
+    "displayed_reference": "#55664",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 3,
+    "public_handle": "Volvo_Trucker_92",
+    "displayed_reference": "#55665",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 4,
+    "public_handle": "tequilabar",
+    "displayed_reference": "#55666",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 5,
+    "public_handle": "tankxsy",
+    "displayed_reference": "#55667",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  }
+]

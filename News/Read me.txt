@@ -1,0 +1,24 @@
+vHack Revolutions    /    News    /    25 December 2026
+
+50 posts    /    11,894 likes    /    8,931 dislikes
+
+Open index.html to browse, search and sort all posts. News.txt follows
+the original order and puts both counts below each message. News.csv,
+News.json and the news table in News.sqlite contain the same records.
+
+Coverage
+
+The Windows News tab was read from top to bottom, then in reverse.
+Both passes agreed on order, titles, authors, ages, text and votes.
+Each pass used overlapping screens. Repeated scrolling at each end
+showed no further posts. This snapshot covers the visible News feed.
+Earlier history outside the feed is unknown. Events is a separate tab.
+
+First observation    2026-12-25T21:33:36.680+10:00
+Last verification    2026-12-25T21:34:16.458+10:00
+
+Ages describe the time of capture. The client displayed relative ages
+only. Feed order is a local sequence beginning at 1. Repeated titles
+remain separate. The Windows accessibility labels preserve spelling,
+line breaks and spacing. Personal query strings were removed from shop
+URLs. Links in the messages are archived as plain text.

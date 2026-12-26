@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file: 'sha256-XTvRMf4HEhyX7zDd3ZqnA3sPCN2Xd8bwwlU5137C0Jc='; style-src 'self' file: 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; base-uri 'none'">
+<title>Nametag studio · vHack archive</title>
+<script>
+(() => {
+  const key = 'vhack-archive-theme';
+  const root = document.documentElement;
+  function apply(dark) {
+    root.dataset.theme = dark ? 'dark' : 'light';
+    const toggle = document.getElementById('themeToggle');
+    if (toggle) {
+      toggle.setAttribute('aria-pressed', String(dark));
+      toggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+  }
+  function restore() {
+    try { apply(localStorage.getItem(key) === 'dark'); } catch {}
+  }
+  restore();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(root.dataset.theme === 'dark');
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      apply(root.dataset.theme !== 'dark');
+      try { localStorage.setItem(key, root.dataset.theme); } catch {}
+    });
+  });
+  window.addEventListener('storage', e => {
+    if (e.key === key || e.key === null) restore();
+  });
+  window.addEventListener('pageshow', e => { if (e.persisted) restore(); });
+})();
+</script>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="studio.css">
+<script src="measurements.js" defer></script><script src="nametags.js" defer></script><script src="export.js" defer></script><script src="studio.js" defer></script>
+</head>
+<body>
+<header class="shell"><div class="mast"><div class="word"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="5" rx="1.5"/><path d="M4 8v11q0 2 2 2h12q2 0 2-2V8M9 12h6"/></svg>vHack Archive</div><nav class="sections" aria-label="Archive sections"><a href="../index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 17 5-5 3 3 5-6 5 6"/><circle cx="8" cy="8" r="1"/></svg>NFTs</a><a href="../Crews/index.html#crews"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0M16 5a3.5 3.5 0 0 1 0 6.5M17 14q5 1 5 6"/></svg>Crews</a><a href="../Crews/index.html#users"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Users</a><a href="../News/index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>News</a><a aria-current="page" href="../Nametag%20studio/index.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V4h16v4m-8-4v16m-4 0h8"/></svg>Nametags</a></nav><div class="utility"><a href="Read%20me.txt">Recording notes</a><button type="button" id="themeToggle" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="moon" d="M20.7 14.1A9 9 0 0 1 9.9 3.3a9 9 0 1 0 10.8 10.8Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></div></div></header>
+<main>
+<div class="intro"><h1>Nametags</h1><p>Preview an effect and export a transparent PNG.</p></div>
+<div class="workspace">
+<aside><div class="paneltitle">Effects <span class="count">12</span></div><nav id="effects" aria-label="Effects"></nav></aside>
+<div class="editor">
+<div class="toprow"><div><span class="eyebrow" id="category">Recording</span><h2 id="title">Stars</h2></div>
+<div class="seg" role="group" aria-label="Preview background">
+<button data-bg="dark" aria-label="Dark background" title="Dark" aria-pressed="true"><i></i></button>
+<button data-bg="paper" aria-label="Light background" title="Light" aria-pressed="false"><i></i></button>
+<button data-bg="grid" aria-label="Transparency grid" title="Transparency" aria-pressed="false"><i></i></button>
+</div></div>
+<div class="stage" id="stage" data-tone="dark">
+<canvas id="art" aria-label="Live effect preview"></canvas>
+<div id="error" role="alert">Loading the local recording data…</div>
+</div>
+<div class="transport">
+<button id="play" class="icon" title="Pause" aria-label="Pause">Ⅱ</button>
+<button id="cue" class="icon" title="Jump to the clearest example" aria-label="Key moment">↺</button>
+<input id="position" type="range" value="0" min="0" step="1" aria-label="Animation position">
+<output id="counter">0.00 / 4.32 s</output>
+<select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+</div>
+<div class="controls">
+<label class="name">Your text<input id="text" type="text" autocomplete="off" spellcheck="false" value="Starlight" maxlength="160"></label>
+<label>Typeface<select id="font">
+ <optgroup label="vHack">
+  <option value="Normal">Normal</option>
+  <option value="Unispace">Unispace</option>
+  <option value="Pixel">Pixel</option>
+  <option value="Roboto">Roboto</option>
+  <option value="Oxygen">Oxygen</option>
+  <option value="OpenSans">OpenSans</option>
+ </optgroup>
+ <optgroup label="System fonts"><option value="Consolas">Consolas</option><option value="Segoe UI">Segoe UI</option><option value="Courier New">Courier New</option><option value="Arial">Arial</option><option value="Georgia">Georgia</option><option value="Impact">Impact</option></optgroup>
+</select></label>
+<label>Text colour<input type="color" id="ink" value="#eff4fb"></label>
+</div>
+<div class="options" id="layerOptions">
+<label class="layer">Effect position <select id="layer"><option value="auto">Estimated</option><option value="behind">Behind text</option><option value="front">In front</option></select></label>
+<label class="check"><input type="checkbox" id="hide"> Effect only</label>
+</div>
+<div class="options" id="waveOptions" hidden>
+<button type="button" id="blue">Use recorded blue</button>
+<span>White hides the highlight. Try a darker text colour.</span>
+</div>
+<p id="note"></p>
+<div class="download">
+<label>Size <select id="scale"><option value="1">1×</option><option value="2" selected>2×</option><option value="3">3×</option></select></label>
+<span class="dim" id="dim"></span>
+<button id="png">Save frame</button><button id="anim">Save animated PNG</button>
+</div>
+<div role="status" id="message"></div>
+</div>
+</div>
+<footer><span>Effects menu and chat recordings · 25 Dec 2026</span><span>12 animated previews · 8 transparent layers</span></footer>
+</main>
+</body></html>

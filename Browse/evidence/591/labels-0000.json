@@ -1,0 +1,50 @@
+[
+  {
+    "serial": 1,
+    "public_handle": "FireBros",
+    "displayed_reference": "#152556",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 2,
+    "public_handle": "glitherXT",
+    "displayed_reference": "#152557",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 3,
+    "public_handle": "Flysha",
+    "displayed_reference": "#152549",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 4,
+    "public_handle": "Archangel_Azrael",
+    "displayed_reference": "#152548",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 5,
+    "public_handle": "Bandit",
+    "displayed_reference": "#152550",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 1337,
+    "public_handle": "bossberg",
+    "displayed_reference": "#152553",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  }
+]

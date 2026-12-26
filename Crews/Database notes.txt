@@ -1,0 +1,51 @@
+Community database    /    vHack Revolutions
+
+Open index.html with the whole folder extracted. Select Users to search
+all saved handles, including those without a saved crew. Open a user for
+their recorded copies, then open any card for its serials and references.
+The CSV button on a profile exports the complete inventory for that handle.
+
+Card frames
+
+The edge labels show the card name, rarity, series and serial / supply.
+Inventory tiles use the first listed serial for each design. Open the tile
+for every recorded copy. A question mark means the value was unavailable.
+The original nine frame images are preserved. Only Legendary, Ultimate
+and Unique have animated corners and scrolling words, reconstructed
+from the screen recording. Reduced motion keeps those layers still.
+
+Coverage
+
+7,539 distinct public handles across rosters and the ownership scan
+524 roster profiles, including 334 with matching copies
+132,915 copies linked to named users, including 2 seen only in a card header
+15,634 rows labelled null and 9,053 rows labelled vHack_System kept separately
+
+The ownership scan and crew visits happened at different times. Handles
+match exactly, including punctuation and letter case. A name match cannot
+prove account identity, present ownership, or what a player equipped.
+No match means no linked copy in this snapshot. Crew totals group copies
+by the recorded roster. A missing roster has unknown totals.
+
+The latest list has one row per card ID and serial. A selected header
+without a matching list entry is marked header. Repeated observations
+and earlier OCR stay in the full archive's data folder. Earlier readings
+do not inflate the counts here. Two cards lacked a detail screen and
+12 lists may have reached their display limit. No missing values were
+predicted. For the roster coverage see Read me.txt.
+
+Files
+
+Users.csv covers named handles. Players.csv retains the roster-only export.
+User NFTs.csv gives one row per linked copy. Crew totals.csv summarises
+members and holdings. CSVs protect formula-like text with an apostrophe.
+Community.sqlite stores the original strings. Schema.sql defines the tables
+and views. Use username as an exact key. For artwork use art/ in the
+standalone edition or ../images/ in a gallery. Nametag paths start here.
+
+Example SQLite queries
+
+SELECT * FROM user_summary WHERE username = 'julienhimself';
+SELECT * FROM user_nfts WHERE username = 'julienhimself' ORDER BY card_id, serial;
+SELECT * FROM crew_summary WHERE initial = '2GO';
+SELECT other_label, count(*) FROM copies WHERE username IS NULL GROUP BY other_label;

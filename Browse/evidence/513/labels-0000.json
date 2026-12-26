@@ -1,0 +1,42 @@
+[
+  {
+    "serial": 1,
+    "public_handle": "WiZaRD",
+    "displayed_reference": "#138561",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 2,
+    "public_handle": "HaRo00",
+    "displayed_reference": "#142943",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 3,
+    "public_handle": "Emmanuel",
+    "displayed_reference": "#137749",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 4,
+    "public_handle": "MrDreBryan",
+    "displayed_reference": "#137759",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  },
+  {
+    "serial": 5,
+    "public_handle": "fishchunks",
+    "displayed_reference": "#143138",
+    "needs_review": false,
+    "alternative": null,
+    "source": "Windows accessibility labels"
+  }
+]

@@ -1,0 +1,202 @@
+{
+  "id": 745,
+  "name": "FLASHLIGHT",
+  "rarity": "LEGENDARY",
+  "series": "SERIES FIVE",
+  "supply_limit": 50,
+  "image": "745.png",
+  "observed_at": "2026-12-25T03:03:35+10:00",
+  "header": {
+    "name": "FLASHLIGHT",
+    "selected_serial": 1,
+    "selected_handle": "xXxG4NJ4M4NNxXx",
+    "effect": "-5% vTC COSTS, +20% ON VOUCHER, +15% FROM vTC PACKAGES",
+    "minimum": "4.89M",
+    "maximum": "17.5M",
+    "source": "Windows accessibility labels"
+  },
+  "archive_effect": "-5% vTC COSTS, +20% ON VOUCHER, +15% FROM vTC PACKAGES",
+  "owners": [
+    {
+      "serial": 18,
+      "public_handle": "_Vinicius_",
+      "displayed_reference": "#203357",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 19,
+      "public_handle": "Dimply",
+      "displayed_reference": "#203358",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 20,
+      "public_handle": "Loc_dog",
+      "displayed_reference": "#203359",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 21,
+      "public_handle": "[omfg]",
+      "displayed_reference": "#203360",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 22,
+      "public_handle": "zEzohh",
+      "displayed_reference": "#203361",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 23,
+      "public_handle": "Ceifador_",
+      "displayed_reference": "#203362",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 24,
+      "public_handle": "M1ch1k0",
+      "displayed_reference": "#203363",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 25,
+      "public_handle": "HaRo00",
+      "displayed_reference": "#203364",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 26,
+      "public_handle": "julienhimself",
+      "displayed_reference": "#203365",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 27,
+      "public_handle": "rebrat",
+      "displayed_reference": "#203366",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 28,
+      "public_handle": "E1NiN0",
+      "displayed_reference": "#203367",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 29,
+      "public_handle": "XNASH",
+      "displayed_reference": "#203368",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 30,
+      "public_handle": "__xAwaKeNx__",
+      "displayed_reference": "#203369",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 31,
+      "public_handle": "Lifeclock824",
+      "displayed_reference": "#203370",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 32,
+      "public_handle": "Cheek0377",
+      "displayed_reference": "#203371",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 33,
+      "public_handle": "[Nova]",
+      "displayed_reference": "#203372",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 34,
+      "public_handle": "PurpleNurple",
+      "displayed_reference": "#203373",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 35,
+      "public_handle": "MrDreBryan",
+      "displayed_reference": "#203374",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 36,
+      "public_handle": "tankxsy",
+      "displayed_reference": "#203375",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 37,
+      "public_handle": "WiZaRD",
+      "displayed_reference": "#203376",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 38,
+      "public_handle": "RyokuMatoi",
+      "displayed_reference": "#203377",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    },
+    {
+      "serial": 39,
+      "public_handle": "MADELINE",
+      "displayed_reference": "#203378",
+      "needs_review": false,
+      "alternative": null,
+      "source": "Windows accessibility labels"
+    }
+  ],
+  "notes": [],
+  "history_pages": [],
+  "history_status": "not displayed",
+  "chart": "not collected",
+  "owners_status": "loaded rows only"
+}

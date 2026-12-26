@@ -1,27 +1,37 @@
 # vHack Revolutions community archive
 
-An unofficial offline snapshot of vHack Revolutions, assembled on 25 and 26 December 2026 to preserve the game as players saw it.
+An unofficial snapshot of the game as players saw it on 25 and 26 December 2026.
 
-## Open the archive
+**[Browse all files](Browse/README.md)** &nbsp; &middot; &nbsp; **[Download the offline archive](https://github.com/Omnaura/vHack-Revolutions-Archive/releases/tag/archive-2026-12-26)**
 
-1. Go to [Releases](https://github.com/Omnaura/vHack-Revolutions-Archive/releases/latest) and download **vHack-Revolutions-Archive-2026-12-26.zip**.
-2. Extract the entire ZIP. Keep the folders together.
-3. Open `Preserved collection/index.html` in a recent version of Chrome or Edge.
+## Explore on GitHub
 
-No game client, server or login is required. The green Code button downloads the repository files only. The full collection is attached to the release.
+| Collection | Open |
+| --- | --- |
+| 755 NFT designs | By card ID &nbsp; [1-200](Browse/Cards-1.md) &middot; [201-400](Browse/Cards-2.md) &middot; [401-600](Browse/Cards-3.md) &middot; [601-765](Browse/Cards-4.md) |
+| Card details | [Catalogue](data/Cards.csv) &middot; [Coverage](data/Coverage.csv) &middot; [477 price charts](charts) &middot; [Recorded labels](Browse/evidence) |
+| 833 still images | By filename &nbsp; [61-64](Browse/Stills-1.md) &middot; [65-66](Browse/Stills-2.md) &middot; [67-6f](Browse/Stills-3.md) &middot; [A-Z](Browse/Stills-4.md) |
+| Animations | [133 animated images](Browse/Animations.md) &middot; [Transparent layers](Nametag%20studio/Transparent%20layers) |
+| Ownership | [Latest scan](data/Latest%20scan.csv) &middot; [Earlier and latest records](data/Owners.csv) &middot; [Collection notes](data/Read%20me.txt) |
+| Crews and players | [143 crews](Crews/Crews.csv) &middot; [524 roster entries](Crews/Players.csv) &middot; [Nametags by crew](Browse/Nametags.md) |
+| Users and inventories | [User directory](Crews/Users.csv) &middot; [NFTs by user](Crews/User%20NFTs.csv) &middot; [Database notes](Crews/Database%20notes.txt) |
+| News | [Read 50 posts](News/News.txt) &middot; [Posts and reactions](News/News.csv) |
+| Nametag Studio | [Files](Nametag%20studio) &middot; [How the effects were measured](Nametag%20studio/Read%20me.txt) &middot; [Font credits](Nametag%20studio/Font%20notices.txt) |
 
-## What's inside
+Each card table links to the original PNG, the smaller WebP preview and any recorded price chart or source labels. For example, open [FLASHLIGHT artwork](images/745.png) or its [recorded labels](Browse/evidence/745).
 
-- 755 NFT designs with recorded effects, ownership observations and 477 chart captures
-- 833 still images and 133 animations
-- Crew rosters, player profiles, recorded inventories and a local SQLite database
-- News posts and recorded reactions
-- Nametag Studio with 12 reconstructed effects, font choices and PNG exports
+## Run the gallery offline
 
-The latest ownership scan contains 157,600 rows. Observations were captured at different times and some lists were incomplete. They cannot establish current ownership or verify anyone's identity. See `README.txt` and the coverage notes inside the download for details.
+1. Open [the release](https://github.com/Omnaura/vHack-Revolutions-Archive/releases/tag/archive-2026-12-26) and download **vHack-Revolutions-Archive-2026-12-26.zip**.
+2. Extract the whole ZIP, keeping the folders together.
+3. Open `Preserved collection/index.html` in Chrome or Edge.
 
-## Preservation notes
+If you cloned this repository, open the top-level `index.html`. The gallery, search and Nametag Studio run locally without a game login. For large data files, use the offline gallery or open the downloaded file in a suitable viewer.
 
-The ZIP has a companion SHA-256 checksum. The collection also includes checksums for individual files.
+## About the records
 
-This archive contains player handles and game assets. Keep the snapshot private while reviewing permissions and player privacy. Credit for the original game and artwork belongs to their creators. Font credits are in `Nametag studio/Font notices.txt`.
+The latest scan contains 157,600 ownership observations. Lists were captured at different times and some were incomplete. An observation cannot establish current ownership or verify a player's identity. See the [archive notes](README.txt) for details.
+
+[SHA256SUMS.txt](SHA256SUMS.txt) covers the original collection. The [file index](Browse/README.md) and extracted source records under `Browse/` are additional navigation aids. The original [source-label ZIP](data/Source%20labels.zip) is preserved.
+
+This snapshot includes player handles and original game assets. Keep it private while reviewing permissions and player privacy. Credit for the game, artwork and typefaces belongs to their creators.

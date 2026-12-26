@@ -1,0 +1,49 @@
+vHack Revolutions    /    Crews and nametags
+
+Open index.html after extracting the full folder. The directory works offline.
+Search by crew name, initial or player name. Choose Users to filter by league
+and role, or open a crew to see its members. Click a name to inspect a profile.
+
+The Windows game showed 100 ranked crews in Rank > Show Crews.
+Public crew badges on player profiles yielded 43 additional crews.
+For these crews, the Via field identifies the ranking used to open a profile.
+No list position or score was visible for them. Their crew panels still
+showed a rank. The directory places these crews after the ranked list.
+The saved rosters contain 524 memberships and 524 nametag stills.
+2 crews have ranking data only. Their rosters were unavailable.
+Missing counts and registration days are unknown.
+
+#19 Undefined (Unity)
+#20 ShingekiNoKyojin (AOT)
+
+For each saved public member row, the reader checked the
+profile level against the selected row and the crew badge against the roster.
+The list ended at the last visible rank after repeated scrolling. Other crews
+or players outside this ranking may exist.
+
+Observations span 2026-12-25T19:32:00.197+10:00 to 2026-12-25T19:59:22.991+10:00.
+The local clock uses Brisbane time. The ranking, rosters and profiles were
+read in sequence. Scores, roles and membership can change after capture.
+
+Crews.csv contains the ranking, crew name and initial, displayed score,
+reward text where shown, registration days, members and capacity. Rank
+on detail preserves the rank printed in the crew panel. Ties can give crews
+the same detail rank. The ranking list numbers each row. Scores retain their
+displayed precision. A score abbreviated to 12.4K might be rounded.
+
+Players.csv has a row for each membership. Member days counts time in the
+crew. Registered days on the player row counts time since account registration.
+Position is the displayed crew role. A blank position or status means there
+was no label in that field. Distinction holds an extra profile title, when
+present. These fields come from the public game labels. Crews.json keeps the
+original strings in nested records. Spreadsheet exports protect formula-like
+values with a leading apostrophe.
+
+The Review column flags 11 memberships with conflicting day counts.
+The source values are preserved. In 2 rosters no player was labelled
+Leader. No leader was inferred from the order of the names.
+
+Each nametag image is a single moment in the game. Effects may hide letters
+or extend outside the strip. Use username for the full text. These pictures
+do not establish the equipped effects or items. No equipped NFT list, chat,
+account credentials or raw screen recordings are included.

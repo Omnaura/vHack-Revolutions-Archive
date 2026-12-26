@@ -1,0 +1,73 @@
+{
+  "blue": {
+    "samples": 81,
+    "median": 0.332,
+    "p90": 0.78
+  },
+  "pink": {
+    "samples": 81,
+    "median": 0.452,
+    "p90": 0.885
+  },
+  "purple": {
+    "samples": 83,
+    "median": 0.382,
+    "p90": 0.867
+  },
+  "matrix": {
+    "samples": 215016,
+    "emptyRMSE": 0.1201,
+    "estimateRMSE": 0.0416,
+    "bright": 11723,
+    "recovered": 10365,
+    "falsePositive": 443
+  },
+  "waves": {
+    "check": "Second pass, relative to first illuminated letter",
+    "stepErrorsMs": [
+      0.0,
+      4.0,
+      0.333,
+      21.333,
+      17.0,
+      4.333,
+      1.667
+    ],
+    "maxTimingErrorMs": 21.333,
+    "predictedRGB": [
+      [
+        50,
+        155,
+        233
+      ],
+      [
+        95,
+        177,
+        238
+      ],
+      [
+        140,
+        199,
+        243
+      ]
+    ],
+    "measuredRGB": [
+      [
+        49.81,
+        154.66,
+        232.64
+      ],
+      [
+        94.71,
+        177.29,
+        236.37
+      ],
+      [
+        139.03,
+        201.02,
+        244.81
+      ]
+    ],
+    "maxChannelError": 2.02
+  }
+}
