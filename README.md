@@ -34,4 +34,4 @@ The latest scan contains 157,600 ownership observations. Lists were captured at 
 
 [SHA256SUMS.txt](SHA256SUMS.txt) covers the original collection. The [file index](Browse/README.md) and extracted source records under `Browse/` are additional navigation aids. The original [source-label ZIP](data/Source%20labels.zip) is preserved.
 
-This snapshot includes player handles and original game assets. Keep it private while reviewing permissions and player privacy. Credit for the game, artwork and typefaces belongs to their creators.
+This snapshot includes player handles and original game assets. Please respect players' privacy when using or sharing these records. Credit for the game, artwork and typefaces belongs to their creators.
